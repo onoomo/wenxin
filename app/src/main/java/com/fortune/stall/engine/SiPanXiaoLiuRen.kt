@@ -12,6 +12,8 @@ import java.time.LocalDateTime
  */
 object SiPanXiaoLiuRen {
     val GONGS = arrayOf("大安", "留连", "速喜", "赤口", "小吉", "空亡")
+    // 网页前端固定盘面顺序（195/195 样本验证，与落宫无关）：留连 速喜 赤口 / 大安 空亡 小吉
+    val DISPLAY_ORDER = intArrayOf(1, 2, 3, 0, 5, 4)
     private val GONG_WUXING = mapOf("大安" to "木", "留连" to "土", "速喜" to "火",
         "赤口" to "金", "小吉" to "水", "空亡" to "土")
     // 六神：宫地支固定映射（与落宫、时间无关）
@@ -153,7 +155,8 @@ object SiPanXiaoLiuRen {
         return Chart(
             mode = mode, inputs = inputs,
             monthPalace = monthPalace, dayPalace = dayPalace, selfPalace = selfPalace,
-            cells = cells,
+            // 盘面按网页前端固定布局 [留连,速喜,赤口,大安,空亡,小吉] 排列；cell.index 保留原宫序供断语查询
+            cells = DISPLAY_ORDER.map { cells[it] },
             solarText = "${dt.month}月${dt.dayOfMonth}日 ${lun.hourZhi}时",
             lunarText = "农历${LunarCalendar.cnNumber(kotlin.math.abs(lun.month))}月${LunarCalendar.cnNumber(lun.day)}日 ${lun.hourZhi}时",
             ganzhiText = "${lun.yearGanZhi}年 ${lun.monthGanZhi}月 ${lun.dayGanZhi}日 ${lun.hourGanZhi}时",

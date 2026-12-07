@@ -78,7 +78,6 @@ fun SiPanXiaoLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
     var result by remember { mutableStateOf<SiPanXiaoLiuRen.Chart?>(null) }
     var showDate by remember { mutableStateOf(false) }
     var showTime by remember { mutableStateOf(false) }
-    var showGuide by remember { mutableStateOf(false) }
     var detailCell by remember { mutableStateOf<SiPanXiaoLiuRen.Cell?>(null) }
 
     fun doCast() {
@@ -250,8 +249,6 @@ fun SiPanXiaoLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
                             if (question.isBlank()) "" else "\n\n我所问之事：$question")
                     }
                 )
-                Spacer(Modifier.height(8.dp))
-                SPGuideCard(showGuide) { showGuide = !showGuide }
             }
             Spacer(Modifier.height(40.dp))
         }
@@ -319,14 +316,22 @@ private fun SPRender(c: SiPanXiaoLiuRen.Chart, question: String, detail: SiPanXi
                         .clickable { onDetail(cell) }.padding(horizontal = 7.dp, vertical = 8.dp)) {
                         Column(Modifier.fillMaxWidth()) {
                             Row(Modifier.fillMaxWidth()) {
-                                Text("${cell.index + 1}", color = Color(0xFF9A8E7A), fontSize = 8.sp, modifier = Modifier.weight(1f))
+                                Spacer(Modifier.weight(1f))
                                 if (cell.mark.isNotEmpty()) Text(cell.mark, color = SP_RED, fontSize = 10.sp, fontWeight = FontWeight.Bold)
                             }
-                            Text(cell.gong, color = tint, fontSize = 16.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                            // 宫名 + 宫注（对齐前端 slot-gong）
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text(cell.gong, color = tint, fontSize = 15.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                                if (cell.gongNote.isNotEmpty()) Text(" ${cell.gongNote}", color = Color(0xFF9A8E7A), fontSize = 8.sp)
+                            }
                             Text("${cell.stem}${cell.branch}($wx)", color = Color(0xFF6B5F4E), fontSize = 10.sp)
                             Spacer(Modifier.height(3.dp))
+                            // 五星 + 气盛气弱
                             Text("${cell.star} ${cell.starStatus}", color = Color(0xFF7A6C58), fontSize = 9.sp)
-                            Text("${cell.deadGod} · ${cell.relative}", color = SP_RED, fontSize = 9.5.sp)
+                            // 六神 + 六神注
+                            Text("${cell.deadGod}·${cell.deadGodNote}", color = Color(0xFF8A6E4A), fontSize = 9.sp)
+                            // 六亲 + 六亲注
+                            Text("${cell.relative}·${cell.relativeNote}", color = SP_RED, fontSize = 9.5.sp)
                         }
                     }
                 }
@@ -397,34 +402,6 @@ private fun SPButton(text: String, modifier: Modifier, onClick: () -> Unit) {
 }
 
 @Composable
-private fun SPGuideCard(expanded: Boolean, onToggle: () -> Unit) {
-    SPCard {
-        Row(Modifier.fillMaxWidth().clickable(onClick = onToggle), verticalAlignment = Alignment.CenterVertically) {
-            Text("断 课 思 路", color = SP_GOLD, fontSize = 13.sp, fontFamily = FontFamily.Serif,
-                modifier = Modifier.weight(1f))
-            Text(if (expanded) "收起 ▲" else "展开 ▼", color = SP_RED, fontSize = 11.sp)
-        }
-        if (expanded) {
-            Spacer(Modifier.height(10.dp))
-            SPGuideSec("体系介绍", "四盘小六壬以六亲为核心判断吉凶。六亲以自身为中心，按五行生克划分出另外五种符号，对应具体的人、事、物。解卦时先定用神，再结合自身宫，配合六宫六神五星的吉凶综合判断。")
-            SPGuideSec("六亲用法", "按问题定用神：问消息看父母，财运看妻财，问病看官鬼，感情男问看妻财、女问看官鬼。确定核心六亲后结合自身宫判断——简单问题看这两个即可，复杂问题再结合其余六亲。")
-            SPGuideSec("六亲象类", "自身：自己、整体\n父母：长辈、老师、房屋、消息、文书、合同、学历\n兄弟：兄弟姐妹、朋友、同事、竞争者、另一面\n子孙：子女、学生、下属、医药、娱乐、宠物、收获\n妻财：妻子、钱财、资产、饮食、状态、过程、资历\n官鬼：丈夫、上司、官职、工作、疾病、灾祸、阻碍、官方")
-            SPGuideSec("六宫用法", "六宫是小六壬的根本，把事情分为六种状态、阶段，类似八卦类象。一个宫位的吉凶主要参考六宫，占比最大。")
-            SPGuideSec("六神用法", "六神对应事情的外在表现，是六宫的补充信息。六神凶而六宫吉则整体小吉，六神吉而六宫凶则整体小凶。六神地支与五星相生则宫内气盛为吉，相克则气弱为凶。")
-        }
-    }
-}
-
-@Composable
-private fun SPGuideSec(title: String, text: String) {
-    Column(Modifier.fillMaxWidth().padding(vertical = 5.dp)) {
-        Text(title, color = SP_RED, fontSize = 12.sp, fontWeight = FontWeight.Bold)
-        Spacer(Modifier.height(3.dp))
-        Text(text, color = Color(0xFF5A5044), fontSize = 11.sp, lineHeight = 17.sp)
-    }
-}
-
-@Composable
 private fun SPDetailDialog(cell: SiPanXiaoLiuRen.Cell, onClose: () -> Unit) {
     Dialog(onDismissRequest = onClose) {
         Column(Modifier.clip(RoundedCornerShape(16.dp)).background(SP_CARD)
@@ -432,8 +409,10 @@ private fun SPDetailDialog(cell: SiPanXiaoLiuRen.Cell, onClose: () -> Unit) {
             Text("${cell.gong} · ${cell.relative}临${cell.deadGod}", color = SP_RED,
                 fontSize = 16.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(6.dp))
-            Text("${cell.stem}${cell.branch}　${cell.star}${cell.starStatus}　${cell.gongNote}",
+            Text("${cell.stem}${cell.branch}　${cell.star}${cell.starStatus}",
                 color = Color(0xFF6B5F4E), fontSize = 12.sp)
+            Text("${cell.relative}（${cell.relativeNote}）　${cell.deadGod}（${cell.deadGodNote}）　${cell.gongNote}",
+                color = Color(0xFF6B5F4E), fontSize = 11.sp)
             Spacer(Modifier.height(12.dp))
             val note = SiPanXiaoLiuRenNotes.SYMBOLS[cell.relative]
             if (note != null) {
