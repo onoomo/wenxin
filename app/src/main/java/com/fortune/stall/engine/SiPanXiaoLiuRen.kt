@@ -1,6 +1,7 @@
 package com.fortune.stall.engine
 
 import com.fortune.stall.util.LunarCalendar
+import com.fortune.stall.engine.jishiyu.AlmanacData.NAYIN
 import java.time.LocalDateTime
 
 /**
@@ -56,6 +57,15 @@ object SiPanXiaoLiuRen {
     private val ZHI = LunarCalendar.DIZHI
     private val GANZHI60 = List(60) { LunarCalendar.ganZhi(it) }
 
+    /** 旬空：按该柱所在旬（甲子/甲戌/甲申/甲午/甲辰/甲寅）查空亡二支 */
+    private val XUN_KONG = mapOf("甲子" to "戌亥", "甲戌" to "申酉", "甲申" to "午未",
+        "甲午" to "辰巳", "甲辰" to "寅卯", "甲寅" to "子丑")
+    private fun xunkong(gz: String): String {
+        val idx = GANZHI60.indexOf(gz)
+        if (idx < 0) return ""
+        return (XUN_KONG[GANZHI60[(idx / 10) * 10]] ?: "") + "空"
+    }
+
     enum class Mode(val label: String) { TIME("时间起课"), THREE("三数起课"), SINGLE("单数起课") }
 
     /** 单宫数据 */
@@ -68,6 +78,9 @@ object SiPanXiaoLiuRen {
         val isSelf: Boolean, val mark: String
     )
 
+    /** 四柱：干支 + 空亡 + 纳音（对齐网页前端四柱卡） */
+    data class Pillar(val name: String, val gz: String, val xk: String, val ny: String)
+
     /** 整盘 */
     data class Chart(
         val mode: Mode, val inputs: List<Int>,
@@ -75,6 +88,7 @@ object SiPanXiaoLiuRen {
         val cells: List<Cell>,
         val solarText: String, val lunarText: String, val ganzhiText: String,
         val yearGz: String, val monthGz: String, val dayGz: String, val hourGz: String,
+        val pillars: List<Pillar>,
         val noteMode: String = "default"
     )
 
@@ -152,16 +166,25 @@ object SiPanXiaoLiuRen {
             )
         }
 
+        // 四柱展示数据：干支 + 空亡 + 纳音（对齐网页前端 renderFourPillars）
+        val pillars = listOf(
+            Pillar("年", lun.yearGanZhi, xunkong(lun.yearGanZhi), NAYIN[lun.yearGanZhi] ?: ""),
+            Pillar("月", lun.monthGanZhi, xunkong(lun.monthGanZhi), NAYIN[lun.monthGanZhi] ?: ""),
+            Pillar("日", lun.dayGanZhi, xunkong(lun.dayGanZhi), NAYIN[lun.dayGanZhi] ?: ""),
+            Pillar("时", lun.hourGanZhi, xunkong(lun.hourGanZhi), NAYIN[lun.hourGanZhi] ?: "")
+        )
+
         return Chart(
             mode = mode, inputs = inputs,
             monthPalace = monthPalace, dayPalace = dayPalace, selfPalace = selfPalace,
             // 盘面按网页前端固定布局 [留连,速喜,赤口,大安,空亡,小吉] 排列；cell.index 保留原宫序供断语查询
             cells = DISPLAY_ORDER.map { cells[it] },
-            solarText = "${dt.month}月${dt.dayOfMonth}日 ${lun.hourZhi}时",
+            solarText = "${dt.monthValue}月${dt.dayOfMonth}日 ${lun.hourZhi}时",
             lunarText = "农历${LunarCalendar.cnNumber(kotlin.math.abs(lun.month))}月${LunarCalendar.cnNumber(lun.day)}日 ${lun.hourZhi}时",
             ganzhiText = "${lun.yearGanZhi}年 ${lun.monthGanZhi}月 ${lun.dayGanZhi}日 ${lun.hourGanZhi}时",
             yearGz = lun.yearGanZhi, monthGz = lun.monthGanZhi,
             dayGz = lun.dayGanZhi, hourGz = lun.hourGanZhi,
+            pillars = pillars,
             noteMode = noteMode
         )
     }

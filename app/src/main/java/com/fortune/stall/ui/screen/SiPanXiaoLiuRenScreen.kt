@@ -299,11 +299,31 @@ private fun SPRender(c: SiPanXiaoLiuRen.Chart, question: String, detail: SiPanXi
         SPInfo("起课", "${c.mode.label} · ${c.solarText}")
         SPInfo("注释", SiPanXiaoLiuRen.NOTE_MODE_LABELS[c.noteMode] ?: "默认")
         SPInfo("农历", c.lunarText)
-        SPInfo("四柱", c.ganzhiText)
         SPInfo("三传", c.inputs.joinToString(" / ") +
             (c.monthPalace?.let { "　月→${SiPanXiaoLiuRen.GONGS[it]}" } ?: "　无月传") +
             "　日→${SiPanXiaoLiuRen.GONGS[c.dayPalace]}" +
             "　时→${SiPanXiaoLiuRen.GONGS[c.selfPalace]}(自身)")
+    }
+    Spacer(Modifier.height(10.dp))
+    // 四柱卡片（对齐网页前端 renderFourPillars：干支 + 空亡 + 纳音）
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        for (p in c.pillars) {
+            Column(Modifier.weight(1f).clip(RoundedCornerShape(10.dp))
+                .background(Color(0xFFFFFFFF)).border(1.dp, SP_LINE, RoundedCornerShape(10.dp))
+                .padding(vertical = 12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                // 干支（按天干/地支五行分别着色）
+                Row {
+                    Text(p.gz[0].toString(), color = SP_WX_COLOR[ganWuxing(p.gz[0].toString())] ?: SP_GOLD,
+                        fontSize = 20.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                    Text(p.gz[1].toString(), color = SP_WX_COLOR[com.fortune.stall.util.LunarCalendar.ZHI_WUXING[p.gz[1].toString()] ?: ""] ?: SP_GOLD,
+                        fontSize = 20.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                }
+                Spacer(Modifier.height(6.dp))
+                Text(p.xk, color = Color(0xFF8A8478), fontSize = 11.sp)
+                Spacer(Modifier.height(3.dp))
+                Text(p.ny, color = Color(0xFF8A8478), fontSize = 11.sp)
+            }
+        }
     }
     Spacer(Modifier.height(12.dp))
     SPCard {
