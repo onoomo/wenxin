@@ -26,8 +26,16 @@ object SiPanXiaoLiuRen {
         "柱金" to "金", "蓬水" to "水", "任空" to "")
     private val SHENG = mapOf("木" to "火", "火" to "土", "土" to "金", "金" to "水", "水" to "木")
     private val KE = mapOf("木" to "土", "土" to "水", "水" to "火", "火" to "金", "金" to "木")
-    private val REL_NOTE = mapOf("自身" to "整体", "父母" to "贵人", "兄弟" to "同我",
-        "子孙" to "结果", "妻财" to "状态", "官鬼" to "阻碍")
+    // 六亲注释模式（API 采样验证）：key=模式，value=(六亲 → 注解词)
+    val NOTE_MODE_LABELS = linkedMapOf(
+        "default" to "默认", "love_male" to "感情（男问）", "love_female" to "感情（女问）",
+        "career" to "事业", "fortune" to "运势")
+    private val NOTE_MODES = mapOf(
+        "default" to mapOf("自身" to "整体", "父母" to "贵人", "兄弟" to "同我", "子孙" to "结果", "妻财" to "状态", "官鬼" to "阻碍"),
+        "love_male" to mapOf("自身" to "整体", "父母" to "联系", "兄弟" to "同我", "子孙" to "结果", "妻财" to "女方", "官鬼" to "状态"),
+        "love_female" to mapOf("自身" to "整体", "父母" to "联系", "兄弟" to "同我", "子孙" to "结果", "妻财" to "状态", "官鬼" to "男方"),
+        "career" to mapOf("自身" to "整体", "父母" to "公司", "兄弟" to "同事", "子孙" to "工资", "妻财" to "状态", "官鬼" to "领导"),
+        "fortune" to mapOf("自身" to "整体", "父母" to "贵人", "兄弟" to "同伴", "子孙" to "心情", "妻财" to "钱财", "官鬼" to "阻碍"))
     // 六亲完整映射：自身宫地支五行 → 他宫具体地支 → 六亲（52 条，API 采样 100% 验证）。
     // 关键：土宫必须区分丑辰未戌，不能只用五行（土宫"兄弟"特例按具体地支分配）。
     private val LIUQIN = mapOf(
@@ -64,7 +72,8 @@ object SiPanXiaoLiuRen {
         val monthPalace: Int?, val dayPalace: Int, val selfPalace: Int,
         val cells: List<Cell>,
         val solarText: String, val lunarText: String, val ganzhiText: String,
-        val yearGz: String, val monthGz: String, val dayGz: String, val hourGz: String
+        val yearGz: String, val monthGz: String, val dayGz: String, val hourGz: String,
+        val noteMode: String = "default"
     )
 
     /** 时辰序号：子=1 ... 亥=12（23点或0点均子时） */
@@ -77,8 +86,10 @@ object SiPanXiaoLiuRen {
      * @param numbers 三数起课的三个数（1-99）
      * @param single 单数起课的数（1-99）
      */
-    fun cast(mode: Mode, dt: LocalDateTime, numbers: List<Int> = emptyList(), single: Int = 0): Chart {
+    fun cast(mode: Mode, dt: LocalDateTime, numbers: List<Int> = emptyList(), single: Int = 0,
+             noteMode: String = "default"): Chart {
         val lun = LunarCalendar.fromDateTime(dt)
+        val notes = NOTE_MODES[noteMode] ?: NOTE_MODES["default"]!!
         val inputs: List<Int>
         val monthPalace: Int?
         val dayPalace: Int
@@ -132,7 +143,7 @@ object SiPanXiaoLiuRen {
             Cell(
                 index = i, gong = GONGS[i], gongNote = gongNote(GONGS[i]),
                 stem = stem, branch = branch,
-                relative = relative, relativeNote = REL_NOTE[relative] ?: "",
+                relative = relative, relativeNote = notes[relative] ?: "",
                 deadGod = god, deadGodNote = GOD_NOTE[god] ?: "",
                 star = star, starStatus = status,
                 isSelf = i == selfPalace, mark = marks.joinToString("")
@@ -147,7 +158,8 @@ object SiPanXiaoLiuRen {
             lunarText = "农历${LunarCalendar.cnNumber(kotlin.math.abs(lun.month))}月${LunarCalendar.cnNumber(lun.day)}日 ${lun.hourZhi}时",
             ganzhiText = "${lun.yearGanZhi}年 ${lun.monthGanZhi}月 ${lun.dayGanZhi}日 ${lun.hourGanZhi}时",
             yearGz = lun.yearGanZhi, monthGz = lun.monthGanZhi,
-            dayGz = lun.dayGanZhi, hourGz = lun.hourGanZhi
+            dayGz = lun.dayGanZhi, hourGz = lun.hourGanZhi,
+            noteMode = noteMode
         )
     }
 

@@ -58,6 +58,10 @@ private val SP_WX_COLOR = mapOf(
     "木" to Color(0xFF3E7A4E), "火" to Color(0xFFC0392B), "土" to Color(0xFF9A6F2E),
     "金" to Color(0xFF7A7A80), "水" to Color(0xFF2E5C8A)
 )
+// 六亲注释模式短标签（与引擎 NOTE_MODE_LABELS 对应）
+private val SP_NOTE_SHORT = listOf(
+    "default" to "默认", "love_male" to "男问", "love_female" to "女问",
+    "career" to "事业", "fortune" to "运势")
 
 /** 四盘小六壬 · 六宫全排页（小六壬传承分支之一） */
 @Composable
@@ -70,24 +74,26 @@ fun SiPanXiaoLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
     var numC by remember { mutableStateOf("") }
     var single by remember { mutableStateOf("") }
     var question by remember { mutableStateOf("") }
+    var noteMode by remember { mutableStateOf("default") }
     var result by remember { mutableStateOf<SiPanXiaoLiuRen.Chart?>(null) }
     var showDate by remember { mutableStateOf(false) }
     var showTime by remember { mutableStateOf(false) }
+    var showGuide by remember { mutableStateOf(false) }
     var detailCell by remember { mutableStateOf<SiPanXiaoLiuRen.Cell?>(null) }
 
     fun doCast() {
         try {
             result = when (mode) {
-                SiPanXiaoLiuRen.Mode.TIME -> SiPanXiaoLiuRen.cast(mode, dt)
+                SiPanXiaoLiuRen.Mode.TIME -> SiPanXiaoLiuRen.cast(mode, dt, noteMode = noteMode)
                 SiPanXiaoLiuRen.Mode.THREE -> {
                     val a = numA.toIntOrNull(); val b = numB.toIntOrNull(); val c = numC.toIntOrNull()
                     require(a != null && b != null && c != null && a in 1..99 && b in 1..99 && c in 1..99) { "请填入三个 1–99 的数" }
-                    SiPanXiaoLiuRen.cast(mode, dt, numbers = listOf(a, b, c))
+                    SiPanXiaoLiuRen.cast(mode, dt, numbers = listOf(a, b, c), noteMode = noteMode)
                 }
                 SiPanXiaoLiuRen.Mode.SINGLE -> {
                     val n = single.toIntOrNull()
                     require(n != null && n in 1..99) { "请填入一个 1–99 的数" }
-                    SiPanXiaoLiuRen.cast(mode, dt, single = n)
+                    SiPanXiaoLiuRen.cast(mode, dt, single = n, noteMode = noteMode)
                 }
             }
         } catch (e: Exception) {
@@ -195,6 +201,24 @@ fun SiPanXiaoLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
                         }
                     }
                 }
+                Spacer(Modifier.height(12.dp))
+                SPCard {
+                    Text("六亲注释", color = SP_GOLD, fontSize = 13.sp, fontFamily = FontFamily.Serif)
+                    Spacer(Modifier.height(10.dp))
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                        SP_NOTE_SHORT.forEach { (key, label) ->
+                            val sel = noteMode == key
+                            Box(Modifier.weight(1f).clip(RoundedCornerShape(8.dp))
+                                .background(if (sel) SP_GOLD else Color(0x12000000))
+                                .clickable { noteMode = key }.padding(vertical = 8.dp),
+                                contentAlignment = Alignment.Center) {
+                                Text(label, color = if (sel) Color.White else Color(0xFF6B6258), fontSize = 11.sp)
+                            }
+                        }
+                    }
+                    Spacer(Modifier.height(6.dp))
+                    Text("按注释切换六亲象意（不影响排盘落宫）", color = Color(0xFF9A8E7A), fontSize = 10.sp)
+                }
                 Spacer(Modifier.height(18.dp))
                 Box(Modifier.fillMaxWidth().height(50.dp).clip(RoundedCornerShape(12.dp))
                     .background(Brush.horizontalGradient(listOf(Color(0xFFC0532B), Color(0xFFD4703E))))
@@ -226,6 +250,8 @@ fun SiPanXiaoLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
                             if (question.isBlank()) "" else "\n\n我所问之事：$question")
                     }
                 )
+                Spacer(Modifier.height(8.dp))
+                SPGuideCard(showGuide) { showGuide = !showGuide }
             }
             Spacer(Modifier.height(40.dp))
         }
@@ -268,6 +294,7 @@ private fun SPRender(c: SiPanXiaoLiuRen.Chart, question: String, detail: SiPanXi
         Spacer(Modifier.height(10.dp))
         SPInfo("事项", if (question.isNotBlank()) question else "未填")
         SPInfo("起课", "${c.mode.label} · ${c.solarText}")
+        SPInfo("注释", SiPanXiaoLiuRen.NOTE_MODE_LABELS[c.noteMode] ?: "默认")
         SPInfo("农历", c.lunarText)
         SPInfo("四柱", c.ganzhiText)
         SPInfo("三传", c.inputs.joinToString(" / ") +
@@ -366,6 +393,34 @@ private fun SPButton(text: String, modifier: Modifier, onClick: () -> Unit) {
         .border(1.dp, SP_LINE, RoundedCornerShape(10.dp))
         .clickable(onClick = onClick).padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
         Text(text, color = SP_GOLD, fontSize = 13.sp, fontFamily = FontFamily.Serif)
+    }
+}
+
+@Composable
+private fun SPGuideCard(expanded: Boolean, onToggle: () -> Unit) {
+    SPCard {
+        Row(Modifier.fillMaxWidth().clickable(onClick = onToggle), verticalAlignment = Alignment.CenterVertically) {
+            Text("断 课 思 路", color = SP_GOLD, fontSize = 13.sp, fontFamily = FontFamily.Serif,
+                modifier = Modifier.weight(1f))
+            Text(if (expanded) "收起 ▲" else "展开 ▼", color = SP_RED, fontSize = 11.sp)
+        }
+        if (expanded) {
+            Spacer(Modifier.height(10.dp))
+            SPGuideSec("体系介绍", "四盘小六壬以六亲为核心判断吉凶。六亲以自身为中心，按五行生克划分出另外五种符号，对应具体的人、事、物。解卦时先定用神，再结合自身宫，配合六宫六神五星的吉凶综合判断。")
+            SPGuideSec("六亲用法", "按问题定用神：问消息看父母，财运看妻财，问病看官鬼，感情男问看妻财、女问看官鬼。确定核心六亲后结合自身宫判断——简单问题看这两个即可，复杂问题再结合其余六亲。")
+            SPGuideSec("六亲象类", "自身：自己、整体\n父母：长辈、老师、房屋、消息、文书、合同、学历\n兄弟：兄弟姐妹、朋友、同事、竞争者、另一面\n子孙：子女、学生、下属、医药、娱乐、宠物、收获\n妻财：妻子、钱财、资产、饮食、状态、过程、资历\n官鬼：丈夫、上司、官职、工作、疾病、灾祸、阻碍、官方")
+            SPGuideSec("六宫用法", "六宫是小六壬的根本，把事情分为六种状态、阶段，类似八卦类象。一个宫位的吉凶主要参考六宫，占比最大。")
+            SPGuideSec("六神用法", "六神对应事情的外在表现，是六宫的补充信息。六神凶而六宫吉则整体小吉，六神吉而六宫凶则整体小凶。六神地支与五星相生则宫内气盛为吉，相克则气弱为凶。")
+        }
+    }
+}
+
+@Composable
+private fun SPGuideSec(title: String, text: String) {
+    Column(Modifier.fillMaxWidth().padding(vertical = 5.dp)) {
+        Text(title, color = SP_RED, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(3.dp))
+        Text(text, color = Color(0xFF5A5044), fontSize = 11.sp, lineHeight = 17.sp)
     }
 }
 
