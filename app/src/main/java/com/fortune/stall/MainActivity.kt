@@ -48,6 +48,7 @@ import com.fortune.stall.ui.screen.LenormandScreen
 import com.fortune.stall.ui.screen.YinpanQimenCastScreen
 import com.fortune.stall.ui.screen.MingliQimenCastScreen
 import com.fortune.stall.ui.screen.QianxuScreen
+import com.fortune.stall.ui.screen.SiPanXiaoLiuRenScreen
 import com.fortune.stall.ui.screen.SettingsScreen
 import com.fortune.stall.ui.screen.SkillsScreen
 import com.fortune.stall.ui.components.Starfield
@@ -92,7 +93,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, DAOJIA_LIUREN, BAZI, JISHUYU_HUB, JISHUYU_CAST, LIUYAO_PAI, WANNIANLI, LAOHUANGLI, SHANXIANG, FEIXING, YIZHANG, QIDUWENG, CHUANREN, DALIUREN, MEIHUA, YINPAN, MINGLI, ZIWEI, HEMING, QIANXU, LENORMAND, ARCHIVE, LEDGER, FAVORITES, SETTINGS, SKILLS, AI_CHAT }
+private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, DAOJIA_LIUREN, SIPAN_LIUREN, BAZI, JISHUYU_HUB, JISHUYU_CAST, LIUYAO_PAI, WANNIANLI, LAOHUANGLI, SHANXIANG, FEIXING, YIZHANG, QIDUWENG, CHUANREN, DALIUREN, MEIHUA, YINPAN, MINGLI, ZIWEI, HEMING, QIANXU, LENORMAND, ARCHIVE, LEDGER, FAVORITES, SETTINGS, SKILLS, AI_CHAT }
 
 @Composable
 private fun AppNavigation(
@@ -196,6 +197,7 @@ private fun AppNavigation(
                 when (lin.key) {
                     "daojia" -> replaceTop(Route.DAOJIA_LIUREN)
                     "jiang" -> replaceTop(Route.JIANG)
+                    "sipan" -> replaceTop(Route.SIPAN_LIUREN)
                     "liuyupaipan" -> replaceTop(Route.LIUYAO_PAI)
                     else -> replaceTop(Route.CAST)
                 }
@@ -203,6 +205,7 @@ private fun AppNavigation(
         )
         Route.JIANG -> JiangScreen(db = db)
         Route.DAOJIA_LIUREN -> DaoJiaLiuRenScreen(db = db, onBack = { back() })
+        Route.SIPAN_LIUREN -> SiPanXiaoLiuRenScreen(db = db, onBack = { back() })
         Route.BAZI -> BaziCastScreen(db = db, onBack = { back() })
         Route.LIUYAO_PAI -> LiuyaoCastScreen(db = db, onBack = { back() })
         Route.JISHUYU_HUB -> JishiyuHubScreen(
