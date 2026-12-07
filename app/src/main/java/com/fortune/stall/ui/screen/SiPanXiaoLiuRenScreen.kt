@@ -63,6 +63,12 @@ private val SP_NOTE_SHORT = listOf(
     "default" to "默认", "love_male" to "男问", "love_female" to "女问",
     "career" to "事业", "fortune" to "运势")
 
+// 天干五行（用于宫格干支着色，对齐前端 stemClass）
+private fun ganWuxing(gan: String): String = when (gan) {
+    "甲", "乙" -> "木"; "丙", "丁" -> "火"; "戊", "己" -> "土"
+    "庚", "辛" -> "金"; "壬", "癸" -> "水"; else -> ""
+}
+
 /** 四盘小六壬 · 六宫全排页（小六壬传承分支之一） */
 @Composable
 fun SiPanXiaoLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
@@ -310,29 +316,49 @@ private fun SPRender(c: SiPanXiaoLiuRen.Chart, question: String, detail: SiPanXi
                     val cell = c.cells[row * 3 + col]
                     val wx = com.fortune.stall.util.LunarCalendar.ZHI_WUXING[cell.branch] ?: ""
                     val tint = SP_WX_COLOR[wx] ?: SP_GOLD
-                    Box(Modifier.weight(1f).heightIn(min = 128.dp).clip(RoundedCornerShape(10.dp))
+                    Box(Modifier.weight(1f).height(152.dp).clip(RoundedCornerShape(10.dp))
                         .background(if (cell.isSelf) Color(0xFFFFF3E0) else Color(0xFFF4EEE1))
                         .border(1.dp, if (cell.isSelf) SP_RED else SP_LINE, RoundedCornerShape(10.dp))
                         .clickable { onDetail(cell) }.padding(horizontal = 7.dp, vertical = 8.dp)) {
-                        Column(Modifier.fillMaxWidth()) {
-                            Row(Modifier.fillMaxWidth()) {
-                                Spacer(Modifier.weight(1f))
-                                if (cell.mark.isNotEmpty()) Text(cell.mark, color = SP_RED, fontSize = 10.sp, fontWeight = FontWeight.Bold)
-                            }
-                            // 宫名 + 宫注（对齐前端 slot-gong）
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Text(cell.gong, color = tint, fontSize = 15.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
-                                if (cell.gongNote.isNotEmpty()) Text(" ${cell.gongNote}", color = Color(0xFF9A8E7A), fontSize = 8.sp)
-                            }
-                            Text("${cell.stem}${cell.branch}($wx)", color = Color(0xFF6B5F4E), fontSize = 10.sp)
-                            Spacer(Modifier.height(3.dp))
-                            // 五星 + 气盛气弱
-                            Text("${cell.star} ${cell.starStatus}", color = Color(0xFF7A6C58), fontSize = 9.sp)
-                            // 六神 + 六神注
-                            Text("${cell.deadGod}·${cell.deadGodNote}", color = Color(0xFF8A6E4A), fontSize = 9.sp)
-                            // 六亲 + 六亲注
-                            Text("${cell.relative}·${cell.relativeNote}", color = SP_RED, fontSize = 9.5.sp)
+                        // 对齐前端 grid-template-areas：左上六神 / 右上五星+气 / 左中干支 / 正中宫名 / 右下六亲 / 左下标记
+                        // 六神 + 神注（左上）
+                        Column(Modifier.align(Alignment.TopStart)) {
+                            Text(cell.deadGod, color = Color(0xFF8A6E4A), fontSize = 13.sp,
+                                fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                            if (cell.deadGodNote.isNotEmpty())
+                                Text(cell.deadGodNote, color = Color(0xFF8A8478), fontSize = 9.sp)
                         }
+                        // 五星 + 气盛气弱（右上）
+                        Column(Modifier.align(Alignment.TopEnd), horizontalAlignment = Alignment.End) {
+                            Text(cell.star, color = Color(0xFF7A6C58), fontSize = 12.sp)
+                            if (cell.starStatus.isNotEmpty())
+                                Text(cell.starStatus, color = Color(0xFF9A6F2E), fontSize = 9.sp)
+                        }
+                        // 天干 + 地支（左中，各按五行着色）
+                        Column(Modifier.align(Alignment.CenterStart)) {
+                            Text(cell.stem, color = SP_WX_COLOR[ganWuxing(cell.stem)] ?: SP_GOLD,
+                                fontSize = 13.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                            Text(cell.branch, color = tint,
+                                fontSize = 13.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                        }
+                        // 宫名 + 宫注（正中）
+                        Column(Modifier.align(Alignment.Center), horizontalAlignment = Alignment.CenterHorizontally) {
+                            Text(cell.gong, color = tint, fontSize = 20.sp,
+                                fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                            if (cell.gongNote.isNotEmpty())
+                                Text(cell.gongNote, color = Color(0xFF9A8E7A), fontSize = 9.sp)
+                        }
+                        // 六亲 + 亲注（右下）
+                        Column(Modifier.align(Alignment.BottomEnd), horizontalAlignment = Alignment.End) {
+                            Text(cell.relative, color = SP_RED, fontSize = 13.sp,
+                                fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
+                            if (cell.relativeNote.isNotEmpty())
+                                Text(cell.relativeNote, color = Color(0xFF8A8478), fontSize = 9.sp)
+                        }
+                        // 月/日/时标记（左下）
+                        if (cell.mark.isNotEmpty())
+                            Text(cell.mark, color = SP_RED, fontSize = 10.sp, fontWeight = FontWeight.Bold,
+                                modifier = Modifier.align(Alignment.BottomStart))
                     }
                 }
             }
