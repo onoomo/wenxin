@@ -32,6 +32,8 @@ val HOME_TILES = listOf(
         "七十八张牌照心象，单张、三牌或凯尔特十字多种牌阵，随问随翻，照见当下心境与走向。"),
     HomeTile("雷诺曼", "lenormand", Glyph.LENORMAND, "三 十 六 牌",
         "三十六张雷诺曼牌，单牌、三牌、九宫到大桌多种牌阵，以牌位与相邻合读照见事情来龙去脉。"),
+    HomeTile("五行占", "wuxingzhan", Glyph.WUXING, "四 象 五 行",
+        "报四数与主位，排主客介辅四象，配五行、六亲、旺衰长生与基本生克关系，直看主客格局。"),
     HomeTile("小六壬", "xiaoliuren", Glyph.XIAOLIUREN, "掐 指 快 卦",
         "掐指三宫，问急事小事。按时起课或摇骰报数，一掐即得答案，是随身携带的快捷占法。"),
     HomeTile("戚都翁", "qiduweng", Glyph.QIDU, "未 卜 先 知",
@@ -54,7 +56,7 @@ val HOME_TILES = listOf(
 
 /** 图标类型 */
 enum class Glyph {
-    BAZI, MINGLI, YINPAN, QIMEN, ZIWEI, LIUYAO, MEIHUA, DALIUREN, XIAOLIUREN,
+    BAZI, MINGLI, YINPAN, QIMEN, ZIWEI, LIUYAO, MEIHUA, DALIUREN, XIAOLIUREN, WUXING,
     QIDU, CHUANREN, SHANXIANG, FEIXING, YIZHANG, WANNIANLI, LAOHUANGLI, HEHUN, PHONE, TAROT, QIANXU, LENORMAND
 }
 
@@ -69,6 +71,7 @@ fun glyphRes(g: Glyph): Int = when (g) {
     Glyph.MEIHUA -> R.drawable.ic_g_meihua
     Glyph.DALIUREN -> R.drawable.ic_g_daliuren
     Glyph.XIAOLIUREN -> R.drawable.ic_g_xiaoliuren
+    Glyph.WUXING -> R.drawable.ic_g_wuxing
     Glyph.QIDU -> R.drawable.ic_g_qidu
     Glyph.CHUANREN -> R.drawable.ic_g_chuanren
     Glyph.SHANXIANG -> R.drawable.ic_g_shanxiang

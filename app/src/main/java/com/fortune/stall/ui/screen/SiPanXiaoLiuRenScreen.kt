@@ -480,7 +480,7 @@ private fun SPDetailDialog(cell: SiPanXiaoLiuRen.Cell, onClose: () -> Unit) {
 }
 
 @Composable
-private fun SPDateDialog(initial: LocalDate, onDismiss: () -> Unit, onConfirm: (LocalDate) -> Unit) {
+fun SPDateDialog(initial: LocalDate, onDismiss: () -> Unit, onConfirm: (LocalDate) -> Unit) {
     var y by remember { mutableStateOf(initial.year) }
     var m by remember { mutableStateOf(initial.monthValue) }
     var d by remember { mutableStateOf(initial.dayOfMonth) }
@@ -506,7 +506,7 @@ private fun SPDateDialog(initial: LocalDate, onDismiss: () -> Unit, onConfirm: (
 }
 
 @Composable
-private fun SPTimeDialog(initial: LocalTime, onDismiss: () -> Unit, onConfirm: (LocalTime) -> Unit) {
+fun SPTimeDialog(initial: LocalTime, onDismiss: () -> Unit, onConfirm: (LocalTime) -> Unit) {
     var h by remember { mutableStateOf(initial.hour) }
     var mi by remember { mutableStateOf(initial.minute) }
     Dialog(onDismissRequest = onDismiss) {

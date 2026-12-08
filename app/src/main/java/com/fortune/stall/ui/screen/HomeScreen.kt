@@ -705,6 +705,12 @@ private fun DrawScope.drawGlyph(glyph: Glyph) {
             }
             drawLine(white, Offset(w * 0.28f, h * 0.58f), Offset(w * 0.72f, h * 0.58f), stroke.width)
         }
+        Glyph.WUXING -> { // 五行占：五点连成五行阵
+            val pts = listOf(Offset(w * 0.5f, h * 0.18f), Offset(w * 0.8f, h * 0.4f),
+                Offset(w * 0.68f, h * 0.78f), Offset(w * 0.32f, h * 0.78f), Offset(w * 0.2f, h * 0.4f))
+            for (i in 0..4) drawLine(white, pts[i], pts[(i + 1) % 5], stroke.width * 0.7f)
+            pts.forEach { drawCircle(white, radius = w * 0.055f, center = it) }
+        }
         Glyph.LENORMAND -> { // 雷诺曼：三张小牌并排（区别于塔罗单卡）
             val cw = w * 0.2f
             val top = h * 0.28f
