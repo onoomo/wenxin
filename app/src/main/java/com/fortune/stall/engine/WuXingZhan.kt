@@ -136,12 +136,19 @@ object WuXingZhan {
         )
     }
 
+    /** 时间起课主位：(农历日 + 时辰序号 + 3) mod 4 + 1，网页后端口径，63 组采样全中 */
+    private fun timeZhu(dt: LocalDateTime): Int {
+        val lun = LunarCalendar.fromDateTime(dt)
+        val hz = SiPanXiaoLiuRen.hourIndex(dt.hour)
+        return (lun.day + hz + 3) % 4 + 1
+    }
+
     fun cast(mode: Mode, dt: LocalDateTime, digits: List<Int> = emptyList(), zhu: Int = 0): Chart {
         val gz = BaziChart.fourPillars(dt) // 年柱立春界、月柱节气界、时柱晚子换日干
         val dayGz = gz[2]
         val ds = if (mode == Mode.TIME) timeDigits(dt) else digits
         require(ds.size == 4 && ds.all { it in 0..9 }) { "请完整选择起课四数（0-9）" }
-        val recommended = recommendZhu(ds)
+        val recommended = if (mode == Mode.TIME) timeZhu(dt) else recommendZhu(ds)
         val z = if (zhu in 1..4) zhu else recommended
         val display = (1..4).map { displayValue(it, ds[it - 1]) }
         val types = TYPES[z - 1]
