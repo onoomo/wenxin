@@ -117,26 +117,29 @@ object WuXingZhan {
         else -> "克"
     }
 
-    /** 时间起课四数：农历年/月/日 + 日干 + 时支，模 5 取 1-5 */
-    private fun timeDigits(dt: LocalDateTime, dayGz: String): List<Int> {
+    /** 时间起课四数：网页口径 —— 前两位用「年干支+农历日+时支」，后两位用「农历年/月/日(+时支)」 */
+    private fun timeDigits(dt: LocalDateTime): List<Int> {
         val lun = LunarCalendar.fromDateTime(dt)
         val ly = lun.year % 5
         val lm = lun.month % 5
         val ld = lun.day % 5
         val hz = SiPanXiaoLiuRen.hourIndex(dt.hour) % 5
-        val dg = (GAN.indexOf(dayGz[0].toString()) + 1) % 5
+        val yearGz = BaziChart.fourPillars(dt)[0]
+        val yg = (GAN.indexOf(yearGz[0].toString()) + 1) % 5
+        val yz = (ZHI.indexOf(yearGz[1].toString()) + 1) % 5
+        val yearPart = (4 * yg + yz) % 5
         return listOf(
-            (ly + hz + dg) % 5 + 1,
-            (lm + ly + hz + dg) % 5 + 1,
-            (lm + ld + ly) % 5 + 1,
-            (lm + ld + ly + hz) % 5 + 1
+            (ld + hz + yearPart) % 5 + 1,
+            (lm + ld + hz + yearPart) % 5 + 1,
+            (ly + lm + ld) % 5 + 1,
+            (ly + lm + ld + hz) % 5 + 1
         )
     }
 
     fun cast(mode: Mode, dt: LocalDateTime, digits: List<Int> = emptyList(), zhu: Int = 0): Chart {
         val gz = BaziChart.fourPillars(dt) // 年柱立春界、月柱节气界、时柱晚子换日干
         val dayGz = gz[2]
-        val ds = if (mode == Mode.TIME) timeDigits(dt, dayGz) else digits
+        val ds = if (mode == Mode.TIME) timeDigits(dt) else digits
         require(ds.size == 4 && ds.all { it in 0..9 }) { "请完整选择起课四数（0-9）" }
         val recommended = recommendZhu(ds)
         val z = if (zhu in 1..4) zhu else recommended
