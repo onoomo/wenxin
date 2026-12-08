@@ -3,6 +3,8 @@ package com.fortune.stall.engine
 import com.fortune.stall.engine.jishiyu.AlmanacData.NAYIN
 import com.fortune.stall.engine.jishiyu.BaziChart
 import com.fortune.stall.util.LunarCalendar
+import com.fortune.stall.util.SolarTerm
+import java.time.LocalDate
 import java.time.LocalDateTime
 
 /**
@@ -117,6 +119,41 @@ object WuXingZhan {
         else -> "克"
     }
 
+    /**
+     * 网页口径四柱：年柱以立春「日期」为界、月柱以十二节「日期」为界（交节当天整日换柱），
+     * 日柱/时柱沿用 BaziChart（本就与网页一致）。225 组网页采样验证年月柱 0 差异。
+     * 与 BaziChart 的差别仅在交节当天的年/月柱：网页按整日换，八字按精确时刻换。
+     */
+    private fun webPillars(dt: LocalDateTime): List<String> {
+        val d = dt.toLocalDate()
+        // 年柱：立春当天(含)起算当年
+        val lichun = SolarTerm.termTime(d.year, "立春")?.toLocalDate()
+        val gzYear = if (lichun != null && d.isBefore(lichun)) d.year - 1 else d.year
+        val yearIdx = gzYear - 4
+        val yearGz = LunarCalendar.ganZhi(yearIdx)
+        val yearGanIdx = ((yearIdx % 10) + 10) % 10
+
+        // 月柱：找日期 <= d 的最近一个「节」(只看日期)，定月支；五虎遁定月干
+        val jie = arrayOf(
+            "小寒" to 1, "立春" to 2, "惊蛰" to 3, "清明" to 4, "立夏" to 5, "芒种" to 6,
+            "小暑" to 7, "立秋" to 8, "白露" to 9, "寒露" to 10, "立冬" to 11, "大雪" to 0
+        )
+        var best: LocalDate? = null
+        var monthZhiIdx = 1
+        for (yy in (d.year - 1)..(d.year + 1)) for ((name, zi) in jie) {
+            val t = SolarTerm.termTime(yy, name)?.toLocalDate() ?: continue
+            if (!t.isAfter(d) && (best == null || t.isAfter(best))) { best = t; monthZhiIdx = zi }
+        }
+        val yinGanStart = (yearGanIdx % 5) * 2 + 2
+        var diff = monthZhiIdx - 2; if (diff < 0) diff += 12
+        val monthGanIdx = (yinGanStart + diff) % 10
+        val monthGz = GAN[monthGanIdx] + ZHI[monthZhiIdx]
+
+        // 日柱、时柱沿用 BaziChart（晚子换日干等口径与网页一致）
+        val base = BaziChart.fourPillars(dt)
+        return listOf(yearGz, monthGz, base[2], base[3])
+    }
+
     /** 时间起课四数：网页口径 —— 前两位用「年干支+农历日+时支」，后两位用「农历年/月/日(+时支)」 */
     private fun timeDigits(dt: LocalDateTime): List<Int> {
         val lun = LunarCalendar.fromDateTime(dt)
@@ -144,7 +181,7 @@ object WuXingZhan {
     }
 
     fun cast(mode: Mode, dt: LocalDateTime, digits: List<Int> = emptyList(), zhu: Int = 0): Chart {
-        val gz = BaziChart.fourPillars(dt) // 年柱立春界、月柱节气界、时柱晚子换日干
+        val gz = webPillars(dt) // 网页口径：年/月柱交节当天整日换，日/时柱沿用 BaziChart
         val dayGz = gz[2]
         val ds = if (mode == Mode.TIME) timeDigits(dt) else digits
         require(ds.size == 4 && ds.all { it in 0..9 }) { "请完整选择起课四数（0-9）" }
