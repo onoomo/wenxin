@@ -45,7 +45,7 @@ object WuXingZhan {
     private val NUM_WX = arrayOf("水", "火", "木", "金", "土") // 1/6水 2/7火 3/8木 4/9金 5/10土
     private val CHANGSHENG = arrayOf("长生", "沐浴", "冠带", "临官", "帝旺", "衰", "病", "死", "墓", "绝", "胎", "养")
     // 五行长生十二宫起点地支索引：木亥、火寅、金巳、水/土申
-    private val CS_START = mapOf("木" to 10, "火" to 2, "金" to 5, "水" to 8, "土" to 8)
+    private val CS_START = mapOf("木" to 11, "火" to 2, "金" to 5, "水" to 8, "土" to 8)
     // 主位 1-4 → 四个数位的四象（网页 API 采样固定表）
     private val TYPES = arrayOf(
         arrayOf("主", "介", "客", "辅"),
