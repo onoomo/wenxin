@@ -28,7 +28,6 @@ import com.fortune.stall.ui.screen.CastResultScreen
 import com.fortune.stall.ui.screen.HomeScreen
 import com.fortune.stall.ui.screen.AiChatScreen
 import com.fortune.stall.ui.screen.DaoJiaLiuRenScreen
-import com.fortune.stall.ui.screen.BaziCastScreen
 import com.fortune.stall.ui.screen.JiangScreen
 import com.fortune.stall.ui.screen.JishiyuCastScreen
 import com.fortune.stall.ui.screen.JishiyuHubScreen
@@ -42,11 +41,7 @@ import com.fortune.stall.ui.screen.QiduwengCastScreen
 import com.fortune.stall.ui.screen.CompositeCastScreen
 import com.fortune.stall.ui.screen.LiuRenCastScreen
 import com.fortune.stall.ui.screen.MeiHuaCastScreen
-import com.fortune.stall.ui.screen.ZiweiCastScreen
-import com.fortune.stall.ui.screen.ZiweiHemingScreen
 import com.fortune.stall.ui.screen.LenormandScreen
-import com.fortune.stall.ui.screen.YinpanQimenCastScreen
-import com.fortune.stall.ui.screen.MingliQimenCastScreen
 import com.fortune.stall.ui.screen.QianxuScreen
 import com.fortune.stall.ui.screen.SiPanXiaoLiuRenScreen
 import com.fortune.stall.ui.screen.WuXingZhanScreen
@@ -59,7 +54,6 @@ import com.fortune.stall.util.DisplaySettings
 import com.fortune.stall.util.HomeTilesSettings
 import com.fortune.stall.util.Immersive
 import com.fortune.stall.util.TarotSettings
-import com.fortune.stall.util.ZiweiSettings
 
 class MainActivity : ComponentActivity() {
     // 当前页面是否需要显示系统导航栏（仅首页全屏隐藏，其余页面都显示）
@@ -76,7 +70,6 @@ class MainActivity : ComponentActivity() {
         DisplaySettings.init(this)
         HomeTilesSettings.init(this)
         AiSettings.init(this)
-        ZiweiSettings.init(this)
 
         setContent {
             FortuneTheme {
@@ -94,7 +87,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, BAZI, JISHUYU_HUB, JISHUYU_CAST, LIUYAO_PAI, WANNIANLI, LAOHUANGLI, SHANXIANG, FEIXING, YIZHANG, QIDUWENG, CHUANREN, DALIUREN, MEIHUA, YINPAN, MINGLI, ZIWEI, HEMING, QIANXU, LENORMAND, ARCHIVE, LEDGER, FAVORITES, SETTINGS, SKILLS, AI_CHAT }
+private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, JISHUYU_HUB, JISHUYU_CAST, LIUYAO_PAI, WANNIANLI, LAOHUANGLI, SHANXIANG, FEIXING, YIZHANG, QIDUWENG, CHUANREN, DALIUREN, MEIHUA, QIANXU, LENORMAND, ARCHIVE, LEDGER, FAVORITES, SETTINGS, SKILLS, AI_CHAT }
 
 @Composable
 private fun AppNavigation(
@@ -142,12 +135,9 @@ private fun AppNavigation(
             "qiduweng" -> go(Route.QIDUWENG)
             "chuanren" -> go(Route.CHUANREN)
             "taiyi3shi", "taiyi72", "taiyishenshu" -> go(Route.JISHUYU_HUB)
-            "bazi-paipan", "bazi-analysis", "bazi" -> go(Route.BAZI)
+            "bazi-analysis" -> go(Route.JISHUYU_CAST)
             "daliuren" -> go(Route.DALIUREN)
             "meihua", "meihua-time", "meihua-num" -> go(Route.MEIHUA)
-            "yinpanqimen" -> go(Route.YINPAN)
-            "mingliqimen" -> go(Route.MINGLI)
-            "ziwei" -> go(Route.ZIWEI)
             "qianxu" -> go(Route.QIANXU)
             "lenormand" -> go(Route.LENORMAND)
             else -> go(Route.JISHUYU_CAST)
@@ -164,7 +154,6 @@ private fun AppNavigation(
     val sheetRoutes = setOf(
         Route.SHANXIANG, Route.FEIXING, Route.YIZHANG, Route.QIDUWENG,
         Route.CHUANREN, Route.DALIUREN, Route.MEIHUA,
-        Route.YINPAN, Route.MINGLI, Route.ZIWEI, Route.HEMING,
         Route.LENORMAND, Route.JISHUYU_CAST
     )
     Box(Modifier.fillMaxSize()) {
@@ -209,7 +198,6 @@ private fun AppNavigation(
         Route.DAOJIA_LIUREN -> DaoJiaLiuRenScreen(db = db, onBack = { back() })
         Route.SIPAN_LIUREN -> SiPanXiaoLiuRenScreen(db = db, onBack = { back() })
         Route.WUXINGZHAN -> WuXingZhanScreen(db = db, onBack = { back() })
-        Route.BAZI -> BaziCastScreen(db = db, onBack = { back() })
         Route.LIUYAO_PAI -> LiuyaoCastScreen(db = db, onBack = { back() })
         Route.JISHUYU_HUB -> JishiyuHubScreen(
             onOpen = { key -> openJishiyuModule(key) },
@@ -225,14 +213,6 @@ private fun AppNavigation(
         Route.CHUANREN -> CompositeCastScreen(db = db, kind = "chuanren", onBack = { back() })
         Route.DALIUREN -> LiuRenCastScreen(db = db, onBack = { back() })
         Route.MEIHUA -> MeiHuaCastScreen(db = db, onBack = { back() })
-        Route.YINPAN -> YinpanQimenCastScreen(db = db, onBack = { back() })
-        Route.MINGLI -> MingliQimenCastScreen(db = db, onBack = { back() })
-        Route.ZIWEI -> ZiweiCastScreen(db = db, onBack = { back() },
-            onAskAi = { ctx -> aiDirectContext = ctx; aiSession = null; go(Route.AI_CHAT) },
-            onHeming = { go(Route.HEMING) })
-        Route.HEMING -> ZiweiHemingScreen(
-            onBack = { back() },
-            onAskAi = { ctx -> aiDirectContext = ctx; aiSession = null; go(Route.AI_CHAT) })
         Route.QIANXU -> QianxuScreen(db = db, onBack = { back() })
         Route.LENORMAND -> LenormandScreen(db = db, onBack = { back() })
         Route.CAST -> CastScreen(

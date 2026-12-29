@@ -541,42 +541,6 @@ private fun DrawScope.drawGlyph(glyph: Glyph) {
     val stroke = Stroke(width = w * 0.075f)
     val white = Color.White
     when (glyph) {
-        Glyph.BAZI -> { // 八字排盘：栅格窗
-            val r = w * 0.62f
-            val l = (w - r) / 2
-            drawRoundRect(white, topLeft = Offset(l, h * 0.18f), size = Size(r, h * 0.64f),
-                cornerRadius = CornerRadius(w * 0.06f), style = stroke)
-            drawLine(white, Offset(l + r * 0.33f, h * 0.18f), Offset(l + r * 0.33f, h * 0.82f), stroke.width)
-            drawLine(white, Offset(l + r * 0.67f, h * 0.18f), Offset(l + r * 0.67f, h * 0.82f), stroke.width)
-            drawLine(white, Offset(l, h * 0.5f), Offset(l + r, h * 0.5f), stroke.width)
-        }
-        Glyph.MINGLI -> { // 命理奇门：终身盘网格带点
-            val r = w * 0.6f; val l = (w - r) / 2; val t = h * 0.2f; val b = h * 0.8f
-            drawRoundRect(white, topLeft = Offset(l, t), size = Size(r, b - t),
-                cornerRadius = CornerRadius(w * 0.05f), style = stroke)
-            drawLine(white, Offset(l + r / 2, t), Offset(l + r / 2, b), stroke.width)
-            drawLine(white, Offset(l, t + (b - t) / 2), Offset(l + r, t + (b - t) / 2), stroke.width)
-            drawCircle(white, radius = w * 0.045f, center = Offset(l + r / 2, t + (b - t) / 2))
-        }
-        Glyph.YINPAN -> { // 阴盘奇门：月牙
-            val cx = w / 2; val cy = h / 2; val r = w * 0.32f
-            drawCircle(white, radius = r, center = Offset(cx, cy), style = stroke)
-            drawCircle(white, radius = r * 0.62f, center = Offset(cx + r * 0.42f, cy - r * 0.16f))
-        }
-        Glyph.QIMEN -> { // 九宫格
-            val r = w * 0.66f; val l = (w - r) / 2; val t = h * 0.17f; val b = h * 0.83f
-            drawRect(white, topLeft = Offset(l, t), size = Size(r, b - t), style = stroke)
-            drawLine(white, Offset(l + r / 3, t), Offset(l + r / 3, b), stroke.width)
-            drawLine(white, Offset(l + 2 * r / 3, t), Offset(l + 2 * r / 3, b), stroke.width)
-            drawLine(white, Offset(l, t + (b - t) / 3), Offset(l + r, t + (b - t) / 3), stroke.width)
-            drawLine(white, Offset(l, t + 2 * (b - t) / 3), Offset(l + r, t + 2 * (b - t) / 3), stroke.width)
-        }
-        Glyph.ZIWEI -> { // 紫微斗数：星点连线
-            val pts = listOf(Offset(w * 0.24f, h * 0.3f), Offset(w * 0.5f, h * 0.2f),
-                Offset(w * 0.76f, h * 0.3f), Offset(w * 0.68f, h * 0.62f), Offset(w * 0.32f, h * 0.62f))
-            for (i in pts.indices) drawLine(white, pts[i], pts[(i + 1) % pts.size], stroke.width)
-            pts.forEach { drawCircle(white, radius = w * 0.06f, center = it) }
-        }
         Glyph.LIUYAO -> { // 六爻：六条横纹
             for (i in 0 until 6) {
                 val y = h * (0.22f + i * 0.112f)

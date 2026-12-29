@@ -10,16 +10,6 @@ data class HomeTile(
 
 /** 首页术法清单（默认顺序）。图标/详细两种模式、排序与隐藏设置共用这一份。 */
 val HOME_TILES = listOf(
-    HomeTile("八字命理", "bazi-paipan", Glyph.BAZI, "四 柱 命 理",
-        "以生辰八字排定年月日时四柱，配十神藏干、五行旺衰、神煞纳音与大运流年，看一生格局起伏与喜用取舍。"),
-    HomeTile("命理奇门", "mingliqimen", Glyph.MINGLI, "终 身 奇 门",
-        "以生辰起终身奇门盘，配大运流年逐限推移，看一生富贵吉凶与关键时刻的天地人三才格局。"),
-    HomeTile("阴盘奇门", "yinpanqimen", Glyph.YINPAN, "阴 盘 起 局",
-        "阴盘奇门时盘起局，布三奇六仪、八神九星八门，隐干、马星、空亡一并排出，用于占断当下事体。"),
-    HomeTile("奇门遁甲", "qimen", Glyph.QIMEN, "九 宫 时 盘",
-        "按时辰起局，拆补、置闰、茅山定阴阳遁局数，值符值使、天盘地盘九宫齐备，问事择方的经典术数。"),
-    HomeTile("紫微斗数", "ziwei", Glyph.ZIWEI, "十 八 飞 星",
-        "以生辰安命身宫，布十四主星、辅弼魁钺与四化，十二宫逐格推演，细看性情、事业、姻缘与财运。"),
     HomeTile("六爻", "liuyao", Glyph.LIUYAO, "纳 甲 装 卦",
         "铜钱摇卦、纳甲装卦，六亲六神、世应动变、伏神神煞俱全，大事慢问，一爻一爻看事体成败。"),
     HomeTile("梅花易数", "meihua-time", Glyph.MEIHUA, "观 象 起 卦",
@@ -56,17 +46,12 @@ val HOME_TILES = listOf(
 
 /** 图标类型 */
 enum class Glyph {
-    BAZI, MINGLI, YINPAN, QIMEN, ZIWEI, LIUYAO, MEIHUA, DALIUREN, XIAOLIUREN, WUXING,
+    LIUYAO, MEIHUA, DALIUREN, XIAOLIUREN, WUXING,
     QIDU, CHUANREN, SHANXIANG, FEIXING, YIZHANG, WANNIANLI, LAOHUANGLI, HEHUN, PHONE, TAROT, QIANXU, LENORMAND
 }
 
 /** 原版 ji.js.cn 的 SVG 图标资源（1:1 移植） */
 fun glyphRes(g: Glyph): Int = when (g) {
-    Glyph.BAZI -> R.drawable.ic_g_bazi
-    Glyph.MINGLI -> R.drawable.ic_g_mingli
-    Glyph.YINPAN -> R.drawable.ic_g_yinpan
-    Glyph.QIMEN -> R.drawable.ic_g_qimen
-    Glyph.ZIWEI -> R.drawable.ic_g_ziwei
     Glyph.LIUYAO -> R.drawable.ic_g_liuyao
     Glyph.MEIHUA -> R.drawable.ic_g_meihua
     Glyph.DALIUREN -> R.drawable.ic_g_daliuren

@@ -14,7 +14,7 @@ object JishiyuRegistry {
 
     /** 全部模块（按移植批次与难度排序） */
     val modules: List<ModuleDef> = listOf(
-        chenggu(), shuZi(), shiShen(), yiZhangJing(), meiHuaTime(), meiHuaNum(), liuYao(), nineStar(), shensha(), daLiuRen(), qimen(), shanXiangQimen(), ziwei(),
+        chenggu(), shuZi(), shiShen(), yiZhangJing(), meiHuaTime(), meiHuaNum(), liuYao(), nineStar(), shensha(), daLiuRen(), shanXiangQimen(),
         wanNianLi(), laoHuangLi()
     )
 
@@ -255,62 +255,6 @@ object JishiyuRegistry {
             ))
         }
         CastResult("八 字 合 婚", subtitle = "${r.grade.grade} · 通过${r.passCount}/${r.totalRules}条", sections = secs)
-    }
-
-    // ===== 紫微斗数 =====
-    private fun ziwei() = ModuleDef(
-        key = "ziwei", name = "紫微斗数", eyebrow = "十 八 飞 星",
-        desc = "命宫身宫、五行局、十二宫天干、十四主星安星与亮度、四化。时辰索引0早子1丑2寅...11亥12晚子，留空按当前时辰。",
-        fields = listOf(
-            InputField("dt", "出生时间(公历)", FieldType.DATETIME, LocalDateTime.now().format(fmt)),
-            InputField("isman", "性别", FieldType.GENDER, "男"),
-            InputField("ti", "时辰索引(0-12,留空自动)", FieldType.NUMBER, ""),
-            InputField("lon", "出生地经度(真太阳时,留空用钟表时)", FieldType.TEXT, "", "如 116.4 北京 / 121.5 上海")
-        )
-    ) { m ->
-        val ti = (m["ti"] ?: "").trim().toIntOrNull()?.takeIf { it in 0..12 } ?: -1
-        val lon = (m["lon"] ?: "").trim().toDoubleOrNull()
-        val r = Ziwei.paipan(parseDt(m["dt"] ?: ""), m["isman"] != "女", ti, lon)
-        val secs = mutableListOf<CastSection>()
-        secs.add(CastSection("命盘", rows = listOf(
-            "公历" to r.solarDate, "农历" to r.lunarDate, "干支" to r.chineseDate,
-            "命宫" to r.ebSoul, "身宫" to r.ebBody, "命主" to r.soul, "身主" to r.body,
-            "五行局" to r.juName, "年干" to r.yearGan
-        ) + (if (r.solarInfo.isNotBlank()) listOf("时间校正" to r.solarInfo) else emptyList()), highlighted = true))
-        secs.add(CastSection("十二宫", rows = r.rows))
-        CastResult("紫 微 斗 数", subtitle = "命宫${r.ebSoul} · ${r.juName}", sections = secs)
-    }
-
-    // ===== 奇门遁甲 =====
-    private fun qimen() = ModuleDef(
-        key = "qimen", name = "奇门遁甲", eyebrow = "阴 盘 奇 门",
-        desc = "时盘排局：地盘三奇六仪、旬首值符、八神九星八门、隐干马星空亡。局数0自动。",
-        fields = listOf(
-            InputField("dt", "起局时间", FieldType.DATETIME, LocalDateTime.now().format(fmt)),
-            InputField("isman", "性别", FieldType.GENDER, "男"),
-            InputField("jushu", "局数(0自动,正阳遁负阴遁)", FieldType.NUMBER, "0")
-        )
-    ) { m ->
-        val r = Qimen.paipan(
-            parseDt(m["dt"] ?: ""), m["isman"] != "女",
-            (m["jushu"] ?: "0").trim().toIntOrNull() ?: 0
-        )
-        val gongRows = QimenData._8GUA_S.map { g ->
-            val c = r.pan[g]!!
-            g to "天盘:${c.tianpan} 九星:${c.jiuxing} 八门:${c.men} 八神:${c.bashen} 地盘:${c.dipan} 隐干:${c.yingan}"
-        }
-        CastResult("奇 门 遁 甲", subtitle = "${if (r.yangDun) "阳遁" else "阴遁"}${r.jushu}局 · ${r.xunhead}",
-            sections = listOf(
-                CastSection("局式", rows = listOf(
-                    "时间" to r.date, "四柱" to r.siZhu.joinToString(" "),
-                    "节气" to r.jieqi, "局式" to "${if (r.yangDun) "阳遁" else "阴遁"}${r.jushu}局",
-                    "月将" to "${r.yueJiang}(${r.yueJiangName})", "旬首" to r.xunhead, "空亡" to r.kongwang,
-                    "值符" to r.zhifu + "(" + r.zhifuGong + ")", "值使" to r.zhishi + "(" + r.zhishiGong + ")",
-                    "马星" to r.maxing
-                ), highlighted = true),
-                CastSection("九宫(天盘/九星/八门/八神/地盘)", rows = gongRows),
-                CastSection("洛书九宫图", rows = r.rows)
-            ))
     }
 
     // ===== 大六壬 =====

@@ -119,9 +119,6 @@ fun JishiyuCastScreen(moduleKey: String, db: FortuneDb, onBack: () -> Unit) {
     // 六爻使用专用起卦页（手动指定/自动摇卦/手动摇卦）
     if (moduleKey == "liuyao") { LiuyaoCastScreen(db = db, onBack = onBack); return }
 
-    // 奇门遁甲使用专用起卦页 + 仿原版九宫格详情
-    if (moduleKey == "qimen") { QimenCastScreen(db = db, onBack = onBack); return }
-
     // 山向奇门 / 玄空飞星 / 达摩一掌经：专用起卦页 + 仿原版详情
     when (moduleKey) {
         "shanxiangqimen" -> { ShanxiangCastScreen(db = db, onBack = onBack); return }
