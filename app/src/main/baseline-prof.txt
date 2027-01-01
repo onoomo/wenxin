@@ -11,7 +11,7 @@ HSPLcom/fortune/stall/MainActivity;->**(**)**
 # ---- 主题组合 ----
 HSPLcom/fortune/stall/ui/theme/ThemeKt;->**(**)**
 
-# ---- 首页首帧（图标网格 + 星空） ----
+# ---- 首页首帧（图标网格） ----
 HSPLcom/fortune/stall/ui/screen/HomeScreenKt;->**(**)**
 HSPLcom/fortune/stall/ui/components/StarfieldKt;->**(**)**
 

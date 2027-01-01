@@ -18,7 +18,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -37,7 +37,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.engine.jishiyu.MeiHua
-import com.fortune.stall.ui.theme.AppColors
 import java.time.LocalDate
 import java.time.LocalDateTime
 import java.time.LocalTime
@@ -84,11 +83,6 @@ fun MeiHuaCastScreen(db: FortuneDb, onBack: () -> Unit) {
             }
             result = g
             castDt = dt
-            try {
-                val id = db.insert(dt.format(dtFmt), "梅花易数 · $question", "meihua", "梅花易数",
-                    mhFaceText(g, question, castDesc), "梅花卦")
-                Toast.makeText(ctx, "已存入存档 · 卦账 #$id", Toast.LENGTH_SHORT).show()
-            } catch (e: Exception) { }
         }) {
             JiChipLine("起卦方式：", listOf("时间起卦", "数字起卦", "手动起卦"), method) { method = it }
             Spacer(Modifier.height(14.dp))
@@ -123,32 +117,14 @@ fun MeiHuaCastScreen(db: FortuneDb, onBack: () -> Unit) {
             onConfirm = { dt -> date = dt.toLocalDate(); time = dt.toLocalTime().withSecond(0).withNano(0); showDate = false }
         )
     } else {
-        MeiHuaDetailScreen(result!!, question, castDesc, castDt, onBack)
-    }
-}
-
-@Composable
-private fun MHPick(label: String, items: List<String>, selected: Int, onSelect: (Int) -> Unit) {
-    Column(Modifier.fillMaxWidth()) {
-        Text(label, color = AppColors.Paper, fontSize = 14.sp)
-        Spacer(Modifier.height(6.dp))
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-            items.forEachIndexed { i, s ->
-                Box(Modifier.clip(RoundedCornerShape(8.dp)).weight(1f)
-                    .background(if (i == selected) Color(0x2AD9A441) else BoardTheme.CARD)
-                    .then(if (i == selected) Modifier.border(1.dp, BoardTheme.GOLD, RoundedCornerShape(8.dp)) else Modifier)
-                    .clickable { onSelect(i) }.padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
-                    Text(s, color = if (i == selected) BoardTheme.GOLD else AppColors.Paper, fontSize = 15.sp)
-                }
-            }
-        }
+        MeiHuaDetailScreen(db, result!!, question, castDesc, castDt, onBack)
     }
 }
 
 // ==================== 详情页：六爻图 + 体用 + 点击卦身看解读 ====================
 
 @Composable
-private fun MeiHuaDetailScreen(g: MeiHua.GuaData, question: String, desc: String, dt: java.time.LocalDateTime, onBack: () -> Unit) {
+private fun MeiHuaDetailScreen(db: FortuneDb, g: MeiHua.GuaData, question: String, desc: String, dt: java.time.LocalDateTime, onBack: () -> Unit) {
     val ctx = LocalContext.current
     // 选中查看的卦（默认本卦）
     var selKey by remember { mutableIntStateOf(0) } // 0本 1互 2变 3错 4综
@@ -160,14 +136,8 @@ private fun MeiHuaDetailScreen(g: MeiHua.GuaData, question: String, desc: String
         Triple("【综卦】", g.zong, 0)
     )
     val selBits = guas[selKey].second
-    // 从 assets 读取对应卦的解读文本（按 6 位卦码命名）
-    val detailText = remember(selBits) {
-        try {
-            ctx.assets.open("gua64/$selBits.txt").bufferedReader().use { it.readText() }
-        } catch (e: Exception) {
-            "（暂无此卦解读文本）"
-        }
-    }
+    // 从合并资源读取对应卦的解读文本（按 6 位卦码）
+    val detailText = remember(selBits) { com.fortune.stall.util.TextPack.gua64Text(selBits) }
     // 农历、四柱、节气
     val lun = remember(dt) { com.fortune.stall.util.LunarCalendar.fromDateTime(dt) }
     val dateText = remember(dt, lun) {
@@ -247,7 +217,14 @@ private fun MeiHuaDetailScreen(g: MeiHua.GuaData, question: String, desc: String
             MhInfoLine("体用", g.relation)
         }
         Spacer(Modifier.height(12.dp))
-        com.fortune.stall.ui.components.ResultActionBar(faceText = mhFaceText(g, question, desc))
+        com.fortune.stall.ui.components.ResultActionBar(
+            faceText = mhFaceText(g, question, desc),
+            onSave = {
+                db.insert(dt.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")),
+                    "梅花易数 · $question", "meihua", "梅花易数",
+                    mhFaceText(g, question, desc), "梅花卦")
+            }
+        )
         Spacer(Modifier.height(16.dp))
     }
 }

@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace = "com.fortune.stall"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.fortune.stall"
         minSdk = 24
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 1
         versionName = "1.0.0"
 
@@ -63,15 +63,24 @@ android {
         abortOnError = false
     }
 
-    // AGP 9.x：将 assets 中的技能包资料带入（默认已包含 assets，此处声明确保）
-    androidResources {
-        noCompress += listOf("md", "py")
+    // 极简打包：排除运行时不使用的构建元数据与 kotlin 反射内置信息
+    packagingOptions {
+        resources {
+            excludes += listOf(
+                "assets/dexopt/baseline.prof",
+                "assets/dexopt/baseline.profm",
+                "DebugProbesKt.bin",
+                "kotlin/**",
+                "META-INF/*.version",
+                "META-INF/version-control-info.textproto",
+                "META-INF/com/android/build/gradle/app-metadata.properties"
+            )
+        }
     }
 }
 
-// 用户指定 compileSdk/targetSdk = 36。
-// 最新 Compose BOM 会拉取 androidx.core 1.19+（要求 compileSdk 37），
-// 这里强制锁定到兼容 API 36 的 core 版本，避免 SDK 版本被抬高。
+// compileSdk/targetSdk = 37（Android 17）、minSdk = 24（Android 7.0）。
+// 固定 core 版本，避免传递依赖把 core 拉到要求更高 compileSdk 的版本。
 configurations.all {
     resolutionStrategy {
         force("androidx.core:core:1.16.0")
@@ -80,14 +89,22 @@ configurations.all {
 }
 
 dependencies {
-    implementation(libs.androidx.core.ktx)
+    implementation("androidx.core:core:1.16.0")
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.lifecycle.runtime.ktx)
 
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.ui)
     implementation(libs.androidx.ui.graphics)
-    implementation(libs.androidx.ui.tooling.preview)
-    implementation(libs.androidx.material3)
-    // material-icons-extended 未使用（图标都用文字符号），移除以免打入数千图标 dex
+    implementation(libs.androidx.compose.foundation)
+    implementation(libs.androidx.compose.foundation.layout)
+    // material3 已移除：少量标准控件由 ui/components/MaterialLite.kt 基于 foundation 实现
+}
+
+// Compose 1.6.8 中部分 Foundation / Layout API 仍标记实验性，统一 opt-in
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    compilerOptions.freeCompilerArgs.addAll(
+        "-opt-in=androidx.compose.foundation.ExperimentalFoundationApi",
+        "-opt-in=androidx.compose.foundation.layout.ExperimentalLayoutApi"
+    )
 }

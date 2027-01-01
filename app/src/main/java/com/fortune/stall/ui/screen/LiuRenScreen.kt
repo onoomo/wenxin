@@ -21,7 +21,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -39,7 +39,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.engine.jishiyu.DaLiuRen
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import java.time.LocalDate
 import java.time.LocalDateTime
@@ -73,11 +73,6 @@ fun LiuRenCastScreen(db: FortuneDb, onBack: () -> Unit) {
                 val dt = LocalDateTime.parse(dtText.trim(), dtFmt)
                 castDt = dt
                 result = DaLiuRen.paipan(dt, isMan, birthYear, yueJiangMethod, guiMethod, guiSunni, zhanTime)
-                try {
-                    val id = db.insert(dt.format(dtFmt), "大六壬 · $question", "daliuren", "大六壬",
-                        lrFaceText(result!!, question), "六壬课")
-                    Toast.makeText(ctx, "已存入存档 · 卦账 #$id", Toast.LENGTH_SHORT).show()
-                } catch (e: Exception) { }
             } catch (e: Exception) {
                 Toast.makeText(ctx, "排盘失败：${e.message}", Toast.LENGTH_SHORT).show()
             }
@@ -127,45 +122,7 @@ private fun LrInfoRow(label: String, value: String, head: Boolean = false) {
     }
 }
 
-@Composable
-internal fun LRRow(label: String, content: @Composable () -> Unit) {
-    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Text(label, color = AppColors.Paper, fontSize = 14.sp, modifier = Modifier.width(78.dp))
-        content()
-    }
-}
 
-@Composable
-internal fun LRSeg(options: List<String>, selected: Int, onSelect: (Int) -> Unit) {
-    Row {
-        options.forEachIndexed { i, s ->
-            Box(Modifier.clip(RoundedCornerShape(8.dp)).background(if (i == selected) BoardTheme.RED else BoardTheme.CARD)
-                .clickable { onSelect(i) }.padding(horizontal = 14.dp, vertical = 8.dp)) {
-                Text(s, color = Color.White, fontSize = 13.sp)
-            }
-            if (i < options.size - 1) Spacer(Modifier.width(6.dp))
-        }
-    }
-}
-
-@Composable
-private fun LRChipRow(label: String, items: List<String>, selected: Int, onSelect: (Int) -> Unit) {
-    Column(Modifier.fillMaxWidth()) {
-        Text(label, color = AppColors.Paper, fontSize = 14.sp)
-        Spacer(Modifier.height(6.dp))
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            items.forEachIndexed { i, s ->
-                Box(Modifier.clip(RoundedCornerShape(8.dp)).weight(1f)
-                    .background(if (i == selected) Color(0x2AD9A441) else BoardTheme.CARD)
-                    .then(if (i == selected) Modifier.border(1.dp, BoardTheme.GOLD, RoundedCornerShape(8.dp)) else Modifier)
-                    .clickable { onSelect(i) }.padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
-                    Text(s, color = if (i == selected) BoardTheme.GOLD else AppColors.Paper, fontSize = 12.sp,
-                        maxLines = 1)
-                }
-            }
-        }
-    }
-}
 
 private fun LRYearGanzhi(year: Int): String {
     val g = "甲乙丙丁戊己庚辛壬癸"
@@ -211,7 +168,7 @@ private fun LiuRenDetailScreen(
 ) {
     fun repaipan(nd: LocalDateTime) = DaLiuRen.paipan(nd, isMan, birthYear, yueJiangMethod, guiMethod, guiSunni, zhanTime)
     Box(Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        Backdrop(Modifier.fillMaxSize())
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 14.dp)
             .padding(bottom = 40.dp)) {
             Spacer(Modifier.height(24.dp))
@@ -288,7 +245,14 @@ private fun LiuRenDetailScreen(
                 }
             }
             Spacer(Modifier.height(12.dp))
-            com.fortune.stall.ui.components.ResultActionBar(faceText = lrFaceText(r, question), dark = true)
+            com.fortune.stall.ui.components.ResultActionBar(
+                faceText = lrFaceText(r, question), dark = true,
+                onSave = {
+                    db.insert(dt.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")),
+                        "大六壬 · $question", "daliuren", "大六壬",
+                        lrFaceText(r, question), "六壬课")
+                }
+            )
         }
     }
 }
@@ -384,4 +348,25 @@ private fun lrFaceText(r: DaLiuRen.Result, q: String): String = buildString {
     append("年命：${r.yearGanzhi} ${if (r.isMan) "男" else "女"}\n")
     append("四课：${r.fourKe.joinToString(" / ") { it.joinToString("") }}\n")
     append("三传：${r.threeChuan.joinToString(" / ") { it.joinToString("") }}\n")
+}
+
+/** 四课三传（大六壬详情页共用） */
+@Composable
+internal fun LiuRenKeChuan(lr: DaLiuRen.Result) {
+    Column(Modifier.fillMaxWidth().padding(horizontal = 14.dp)
+        .clip(RoundedCornerShape(8.dp)).background(Color.White).padding(12.dp)) {
+        Text("四课", color = BoardTheme.GOLD, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+        for (ke in lr.fourKe) {
+            Row(Modifier.fillMaxWidth().padding(vertical = 2.dp)) {
+                for (c in ke) Text(c, color = QD_TEXT, fontSize = 13.sp, modifier = Modifier.weight(1f), textAlign = TextAlign.Center)
+            }
+        }
+        Spacer(Modifier.height(8.dp))
+        Text("三传", color = BoardTheme.GOLD, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+        for (ch in lr.threeChuan) {
+            Row(Modifier.fillMaxWidth().padding(vertical = 2.dp)) {
+                for (c in ch) Text(c, color = BoardTheme.NIAN, fontSize = 13.sp, modifier = Modifier.weight(1f), textAlign = TextAlign.Center)
+            }
+        }
+    }
 }

@@ -12,14 +12,13 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -40,7 +39,7 @@ import androidx.compose.ui.window.Dialog
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.engine.SiPanXiaoLiuRen
 import com.fortune.stall.engine.SiPanXiaoLiuRenNotes
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import com.fortune.stall.util.AiBridge
 import java.time.LocalDate
@@ -49,7 +48,6 @@ import java.time.LocalTime
 import java.time.format.DateTimeFormatter
 
 private val SP_DT_FMT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")
-private val SP_BG = Color(0xFFF5F1E8)
 private val SP_CARD = Color(0xFFFBF8F1)
 private val SP_LINE = Color(0x33B89B6A)
 private val SP_GOLD = Color(0xFFA8843E)
@@ -107,7 +105,7 @@ fun SiPanXiaoLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
     }
 
     Box(Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        Backdrop(Modifier.fillMaxSize())
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
             Spacer(Modifier.height(25.dp))
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
@@ -130,11 +128,11 @@ fun SiPanXiaoLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
                 SPCard {
                     Text("预测事项", color = SP_GOLD, fontSize = 13.sp, fontFamily = FontFamily.Serif)
                     Spacer(Modifier.height(8.dp))
-                    androidx.compose.material3.OutlinedTextField(
+                    com.fortune.stall.ui.components.OutlinedTextField(
                         value = question, onValueChange = { question = it.take(120) },
                         modifier = Modifier.fillMaxWidth(),
                         placeholder = { Text("输入你所问之事…", color = Color(0xFFAAA39A), fontSize = 13.sp) },
-                        colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+                        colors = com.fortune.stall.ui.components.OutlinedTextFieldDefaults.colors(
                             focusedContainerColor = Color.White, unfocusedContainerColor = Color.White,
                             focusedTextColor = Color(0xFF3A3226), unfocusedTextColor = Color(0xFF3A3226),
                             cursorColor = SP_GOLD, focusedBorderColor = SP_GOLD, unfocusedBorderColor = SP_LINE
@@ -276,11 +274,11 @@ private fun SPNumBox(label: String, value: String, onChange: (String) -> Unit) {
     Column(Modifier.width(88.dp)) {
         Text(label, color = SP_GOLD, fontSize = 10.5.sp)
         Spacer(Modifier.height(5.dp))
-        androidx.compose.material3.OutlinedTextField(
+        com.fortune.stall.ui.components.OutlinedTextField(
             value = value, onValueChange = { if (it.isEmpty() || (it.all { c -> c.isDigit() } && it.length <= 2)) onChange(it) },
             modifier = Modifier.fillMaxWidth(),
             placeholder = { Text("1-99", color = Color(0xFFAAA39A), fontSize = 12.sp) },
-            colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+            colors = com.fortune.stall.ui.components.OutlinedTextFieldDefaults.colors(
                 focusedContainerColor = Color.White, unfocusedContainerColor = Color.White,
                 focusedTextColor = Color(0xFF3A3226), unfocusedTextColor = Color(0xFF3A3226),
                 cursorColor = SP_GOLD, focusedBorderColor = SP_GOLD, unfocusedBorderColor = SP_LINE

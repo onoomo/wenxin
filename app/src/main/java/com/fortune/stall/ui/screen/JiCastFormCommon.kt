@@ -22,7 +22,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -43,7 +43,6 @@ import java.time.LocalDateTime
 /** 原版弹窗表单配色（ji.js.cn） */
 internal object JiForm {
     val RED = Color(0xFFC0392B)
-    val RED_DARK = Color(0xFFA93226)
     val WHITE = Color(0xFFFFFFFF)
     val TEXT = Color(0xFF333333)
     val SUB = Color(0xFF888888)
@@ -52,22 +51,6 @@ internal object JiForm {
     val SELECT_BG = Color(0xFFF5F5F5)
 }
 
-@Composable
-internal fun JiSwitch(
-    checked: Boolean, onChecked: (Boolean) -> Unit, label: String,
-    accent: Color = JiForm.RED, trackOff: Color = JiForm.LINE, labelColor: Color = JiForm.SUB
-) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.width(38.dp).height(22.dp).clip(RoundedCornerShape(11.dp))
-            .background(if (checked) accent else trackOff)
-            .clickable { onChecked(!checked) }.padding(2.dp),
-            contentAlignment = if (checked) Alignment.CenterEnd else Alignment.CenterStart) {
-            Box(Modifier.size(18.dp).clip(RoundedCornerShape(50)).background(Color.White))
-        }
-        Spacer(Modifier.width(5.dp))
-        Text(label, color = labelColor, fontSize = 12.sp)
-    }
-}
 
 @Composable
 internal fun JiSeg(options: List<String>, selected: Int, onSelect: (Int) -> Unit) =

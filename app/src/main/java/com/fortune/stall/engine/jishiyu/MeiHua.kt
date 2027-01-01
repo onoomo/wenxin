@@ -6,16 +6,6 @@ import java.time.LocalDateTime
 /** 梅花易数 —— 1:1 移植自吉时雨 meihua.js (AGPL-3.0, xianbo.chen@gmail.com) */
 object MeiHua {
     val GUA8 = arrayOf("乾", "兑", "离", "震", "巽", "坎", "艮", "坤")
-    val GUA_CHAR = mapOf(
-        "乾" to "☰",
-        "坎" to "☵",
-        "艮" to "☶",
-        "震" to "☳",
-        "巽" to "☴",
-        "离" to "☲",
-        "坤" to "☷",
-        "兑" to "☱",
-    )
     val DIZHI_NUM = mapOf(
         "子" to 1, "丑" to 2, "寅" to 3, "卯" to 4, "辰" to 5, "巳" to 6,
         "午" to 7, "未" to 8, "申" to 9, "酉" to 10, "戌" to 11, "亥" to 12
@@ -101,7 +91,6 @@ object MeiHua {
         val base: String, val hu: String, val bian: String, val cuo: String, val zong: String,
         val tiGua: String, val yongGua: String, val tiWx: String, val yongWx: String, val relation: String)
 
-    private fun trigramOf(hex3: String): String = HEX.entries.firstOrNull { it.value==hex3 }?.key ?: ""
     private fun wxOf(gua: String): String = when(gua){"乾","兑"->"金";"震","巽"->"木";"坎"->"水";"离"->"火";"艮","坤"->"土";else->""}
     private fun shengKe(ti: String, yong: String): String {
         if (ti==yong) return "体用比和，吉"

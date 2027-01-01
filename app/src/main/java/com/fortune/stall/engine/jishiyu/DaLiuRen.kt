@@ -123,10 +123,7 @@ object DaLiuRen {
     ): Result {
         val t = if (longitude != null) dt.plusMinutes(((longitude - 120.0) * 4.0).toLong()) else dt
         val lun = LunarCalendar.fromDateTime(t)
-        val nianZhu = arrayOf(lun.yearGanZhi[0].toString(), lun.yearGanZhi[1].toString())
-        val yueZhu = arrayOf(lun.monthGanZhi[0].toString(), lun.monthGanZhi[1].toString())
         val riZhu = arrayOf(lun.dayGanZhi[0].toString(), lun.dayGanZhi[1].toString())
-        val shiZhu = arrayOf(lun.hourGanZhi[0].toString(), lun.hourGanZhi[1].toString())
         val zhanTime = zhanbuTime.ifEmpty { lun.hourZhi }
 
         // 行年

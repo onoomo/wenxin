@@ -7,9 +7,6 @@ package com.fortune.stall.engine
  * 与 [XiaoLiuRen]（传统马前课）是两套体系，独立使用。
  */
 object SiPanXiaoLiuRenNotes {
-    val GONG_NOTES = mapOf(
-        "大安" to "保持", "留连" to "反复", "速喜" to "迅速", "赤口" to "破碎", "小吉" to "发展", "空亡" to "无果")
-
     data class SymbolNote(val intro: String, val gongs: Map<String, List<String>>, val gods: Map<String, List<String>>)
 
     val SYMBOLS: Map<String, SymbolNote> = mapOf(

@@ -1,6 +1,8 @@
 package com.fortune.stall.ui.screen
 
 import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.BorderStroke
@@ -14,12 +16,11 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Switch
-import androidx.compose.material3.SwitchDefaults
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -37,25 +38,24 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
-import com.fortune.stall.util.DisplaySettings
 import com.fortune.stall.util.TarotImageLoader
 import com.fortune.stall.util.TarotSettings
+import com.fortune.stall.util.TextPack
 import kotlinx.coroutines.launch
 
-/** 容器页通用骨架：星幕背景 + 顶栏返回 + 标题 + 一列可点击条 */
+/** 容器页通用骨架：纯黑背景 + 顶栏返回 + 标题 + 一列可点击条 */
 @Composable
 private fun MenuShell(
     title: String,
     subtitle: String,
     onBack: () -> Unit,
     topGap: Dp = 28.dp,
-    actions: @Composable () -> Unit = {},
     content: @Composable () -> Unit
 ) {
     Box(Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        Backdrop(Modifier.fillMaxSize())
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)
         ) {
@@ -67,11 +67,6 @@ private fun MenuShell(
             Spacer(Modifier.height(22.dp))
             content()
             Spacer(Modifier.height(60.dp))
-        }
-        // 右上角快捷按钮区：必须放在 Column 之后(Box 中后绘制在上层)，
-        // 否则 fillMaxSize+verticalScroll 的 Column 会拦截点击导致按钮点不到。
-        Box(Modifier.align(Alignment.TopEnd).padding(end = 16.dp, top = topGap - 12.dp)) {
-            actions()
         }
     }
 }
@@ -88,17 +83,14 @@ private fun MenuRow(
     Row(
         modifier = Modifier.fillMaxWidth()
             .clip(RoundedCornerShape(14.dp))
-            .border(BorderStroke(1.dp, AppColors.GoldLine), RoundedCornerShape(14.dp))
-            .background(androidx.compose.ui.graphics.Brush.verticalGradient(
-                listOf(androidx.compose.ui.graphics.Color(0xB8232330), androidx.compose.ui.graphics.Color(0xB81C1C22))
-            ))
+            .border(BorderStroke(1.dp, AppColors.BlueLine), RoundedCornerShape(14.dp))
             .clickable(onClick = onClick)
             .padding(15.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Box(
             Modifier.padding(end = 13.dp).clip(RoundedCornerShape(9.dp))
-                .border(BorderStroke(1.dp, AppColors.GoldLine), RoundedCornerShape(9.dp)),
+                .border(BorderStroke(1.dp, AppColors.BlueLine), RoundedCornerShape(9.dp)),
             contentAlignment = Alignment.Center
         ) {
             Text(glyph, color = AppColors.Lantern, fontSize = 16.sp, fontFamily = FontFamily.Serif,
@@ -136,11 +128,11 @@ fun ArchiveScreen(
     }
 }
 
-/** 设置页 —— 显示牌面开关 + 下载牌图 + 技能包（可点击条） */
+/** 设置页 —— 牌图下载、牌面开关、AI 设置与术法管理 */
 @Composable
 fun SettingsScreen(
     onBack: () -> Unit,
-    onOpenSkills: () -> Unit,
+    onOpenArchive: () -> Unit,
     onManageTiles: () -> Unit,
     onOpenAi: () -> Unit
 ) {
@@ -151,32 +143,31 @@ fun SettingsScreen(
     var cachedCount by remember { mutableStateOf(0) }
     // 扫目录移到 IO 线程，避免进入设置页时主线程阻塞
     LaunchedEffect(Unit) { cachedCount = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { TarotImageLoader.downloadedCount(context) } }
+    var textImported by remember { mutableStateOf(TextPack.hasImported()) }
+    val textPackLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            val msg = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                TextPack.importZip(context, uri).fold({ it }, { "导入失败：${it.message}" })
+            }
+            textImported = TextPack.hasImported()
+            Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
+        }
+    }
 
     MenuShell(
-        title = "设 置", subtitle = "摊面上用具与心法", onBack = onBack, topGap = 28.dp,
-        actions = {
-            Column(
-                horizontalAlignment = Alignment.End,
-                verticalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                SettingQuickChip(
-                    glyph = "✦", label = "动效", active = DisplaySettings.introAnim.value
-                ) {
-                    val next = !DisplaySettings.introAnim.value
-                    DisplaySettings.setIntroAnim(next)
-                    Toast.makeText(context, if (next) "已开启开场动画" else "已隐藏开场动画", Toast.LENGTH_SHORT).show()
-                }
-                SettingQuickChip(
-                    glyph = "▦", label = "图标", active = DisplaySettings.iconMode.value
-                ) {
-                    val next = !DisplaySettings.iconMode.value
-                    DisplaySettings.setIconMode(next)
-                    Toast.makeText(context, if (next) "已切换：图标网格" else "已切换：详细摊面", Toast.LENGTH_SHORT).show()
-                }
-            }
-        }
+        title = "设 置", subtitle = "摊面上用具与设置", onBack = onBack, topGap = 28.dp,
     ) {
-        // 固定两列：① 下载塔罗牌 ② 显示塔罗牌面 ③ 技能包 ④ AI设置 ⑤ 术法
+        // 存档入口（原首页底部「存档」按钮移入设置）
+        MenuRow(
+            glyph = "▤", eyebrow = "存 档", title = "存档",
+            desc = "查看落过的印：卦账与星标收藏都收在这里。",
+            onClick = onOpenArchive
+        )
+        Spacer(Modifier.height(2.dp))
+        // 固定两列：① 下载塔罗牌 ② 显示塔罗牌面 ③ AI设置 ④ 术法
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             SettingCard(
                 eyebrow = "牌 图",
@@ -219,25 +210,24 @@ fun SettingsScreen(
         Spacer(Modifier.height(10.dp))
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             SettingCard(
-                eyebrow = "心 法", title = "技能包",
-                desc = "小六壬 · 六爻 · 塔罗 的断卦工作流与分册资料。",
-                modifier = Modifier.weight(1f), onClick = onOpenSkills
-            ) { CardArrow() }
-            SettingCard(
                 eyebrow = "智 能", title = "AI 设置",
                 desc = "配置 OpenAI 兼容接口的密钥与提示词，卦账里「问 AI」即可解读排盘。",
                 modifier = Modifier.weight(1f), onClick = onOpenAi
             ) { CardArrow() }
-        }
-        Spacer(Modifier.height(10.dp))
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             SettingCard(
                 eyebrow = "术 法", title = "隐藏 / 排序术法",
                 desc = "进入首页编辑态：拖动调整术法顺序，点 × 隐藏不用的术法。",
                 modifier = Modifier.weight(1f), onClick = onManageTiles
             ) { CardArrow() }
-            Spacer(Modifier.weight(1f))
         }
+        Spacer(Modifier.height(10.dp))
+        SettingCard(
+            eyebrow = "解 读",
+            title = if (textImported) "已导入解读文本" else "导入解读文本",
+            desc = "选择解读文本 zip，导入 64 卦典籍解读与六爻持世解读；可重复导入覆盖。",
+            modifier = Modifier.fillMaxWidth(),
+            onClick = { textPackLauncher.launch(arrayOf("*/*")) }
+        ) { CardArrow() }
     }
 }
 
@@ -255,10 +245,7 @@ private fun SettingCard(
     Column(
         modifier = modifier
             .clip(RoundedCornerShape(14.dp))
-            .border(BorderStroke(1.dp, AppColors.GoldLine), RoundedCornerShape(14.dp))
-            .background(androidx.compose.ui.graphics.Brush.verticalGradient(
-                listOf(androidx.compose.ui.graphics.Color(0xB8232330), androidx.compose.ui.graphics.Color(0xB81C1C22))
-            ))
+            .border(BorderStroke(1.dp, AppColors.BlueLine), RoundedCornerShape(14.dp))
             .clickable(onClick = onClick)
             .padding(horizontal = 13.dp, vertical = 12.dp)
     ) {
@@ -278,31 +265,6 @@ private fun SettingCard(
 }
 
 /** 设置页右上角快捷胶囊：金色图标 + 文字，active 高亮描边 */
-@Composable
-private fun SettingQuickChip(
-    glyph: String,
-    label: String,
-    active: Boolean,
-    onClick: () -> Unit
-) {
-    Row(
-        modifier = Modifier
-            .clip(RoundedCornerShape(20.dp))
-            .border(BorderStroke(1.dp, if (active) AppColors.GoldLine else AppColors.Line), RoundedCornerShape(20.dp))
-            .background(androidx.compose.ui.graphics.Brush.verticalGradient(
-                listOf(androidx.compose.ui.graphics.Color(0xE8262632), androidx.compose.ui.graphics.Color(0xF016161C))
-            ))
-            .clickable(onClick = onClick)
-            .padding(horizontal = 13.dp, vertical = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(5.dp)
-    ) {
-        Text(glyph, color = AppColors.Lantern, fontSize = 15.sp)
-        Text(label, color = if (active) AppColors.Paper else AppColors.Muted,
-            fontSize = 12.sp, letterSpacing = 1.sp, fontFamily = FontFamily.Serif)
-    }
-}
-
 /** 卡片尾部右箭头 */
 @Composable
 private fun CardArrow() {
@@ -312,15 +274,19 @@ private fun CardArrow() {
 /** 卡片尾部小开关 */
 @Composable
 private fun SmallSwitch(checked: Boolean, onChecked: (Boolean) -> Unit) {
-    Switch(
-        checked = checked,
-        onCheckedChange = onChecked,
-        modifier = Modifier.scale(0.82f),
-        colors = SwitchDefaults.colors(
-            checkedThumbColor = AppColors.Ink,
-            checkedTrackColor = AppColors.Lantern,
-            uncheckedThumbColor = AppColors.Muted,
-            uncheckedTrackColor = AppColors.Shop2
+    Box(
+        Modifier.size(52.dp, 32.dp)
+            .scale(0.82f)
+            .clip(RoundedCornerShape(16.dp))
+            .background(if (checked) AppColors.Lantern else AppColors.Shop2)
+            .clickable { onChecked(!checked) }
+    ) {
+        Box(
+            Modifier.size(24.dp)
+                .align(if (checked) Alignment.CenterEnd else Alignment.CenterStart)
+                .padding(4.dp)
+                .clip(androidx.compose.foundation.shape.CircleShape)
+                .background(if (checked) AppColors.Ink else AppColors.Muted)
         )
-    )
+    }
 }

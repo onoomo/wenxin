@@ -20,7 +20,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.OutlinedTextField
+import com.fortune.stall.ui.components.OutlinedTextFieldDefaults
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -42,7 +44,7 @@ import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.engine.FortuneEngine
 import com.fortune.stall.engine.JiangExplain
 import com.fortune.stall.engine.JiangXiaoLiuRen
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import com.fortune.stall.util.LunarCalendar
 import com.fortune.stall.util.SolarTerm
@@ -50,8 +52,6 @@ import java.time.LocalDate
 import java.time.LocalDateTime
 import java.time.LocalTime
 import java.time.format.DateTimeFormatter
-
-private val CATEGORIES = listOf("吉凶", "事业", "感情", "财运", "官司", "健康", "出行", "其他")
 
 /** 江氏小六壬 · 六宫排盘页 */
 @Composable
@@ -90,20 +90,11 @@ fun JiangScreen(db: FortuneDb) {
         val qiText = if (qi == null) "—" else "${qi.from.display} ~ ${qi.to.display}"
         val (c, face) = JiangXiaoLiuRen.cast(method, dt, num, q, qiText, liuShenMode)
         castDt = dt
-        // 落账（卦面即印章）
-        val now = LocalDateTime.now()
-        val id = db.insert(
-            now.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")),
-            if (q.isBlank()) category else "$category · $q",
-            "jiangxiaoliuren", method.name.lowercase(),
-            "落印中…", FortuneEngine.sealLine(now)
-        )
-        db.updateFace(id, face)
         chart = c; faceText = face
     }
 
     Box(Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        Backdrop(Modifier.fillMaxSize())
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp),
             horizontalAlignment = Alignment.CenterHorizontally
@@ -111,7 +102,8 @@ fun JiangScreen(db: FortuneDb) {
             // 标题与时间条仅在起卦前显示；排盘后只留宫格，对齐原版
             if (chart == null) {
                 Spacer(Modifier.height(25.dp))
-                Text("江 氏 小 六 壬", color = AppColors.Paper, fontSize = 26.sp,
+                Text("江 氏 小 六 壬",
+                    color = AppColors.Paper, fontSize = 26.sp,
                     fontFamily = FontFamily.Serif, letterSpacing = 3.sp,
                     modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
                 Spacer(Modifier.height(18.dp))
@@ -132,24 +124,22 @@ fun JiangScreen(db: FortuneDb) {
                 }
                 Spacer(Modifier.height(14.dp))
 
-                JFieldLabel("起课方式")
-                val methods = JiangXiaoLiuRen.Method.values().toList()
-                for (row in listOf(methods.take(2), methods.drop(2))) {
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        for (m in row) {
+                JFormCard {
+                    Text("起课方式", color = J_FORM_GOLD, fontSize = 13.sp, fontFamily = FontFamily.Serif)
+                    Spacer(Modifier.height(10.dp))
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        for (m in JiangXiaoLiuRen.Method.values()) {
                             val on = method == m
-                            Box(Modifier.weight(1f).clip(RoundedCornerShape(999.dp))
-                                .background(if (on) Color(0x1AD9A441) else Color(0x10FFFFFF))
-                                .then(if (on) Modifier.border(1.dp, AppColors.GoldLine, RoundedCornerShape(999.dp)) else Modifier)
-                                .clickable { method = m; reset() }.padding(vertical = 11.dp),
+                            Box(Modifier.weight(1f).clip(RoundedCornerShape(9.dp))
+                                .background(if (on) J_FORM_GOLD else Color(0x12000000))
+                                .clickable { method = m; reset() }.padding(vertical = 10.dp),
                                 contentAlignment = Alignment.Center) {
-                                Text(m.label, color = if (on) AppColors.Lantern else AppColors.Paper, fontSize = 13.sp)
+                                Text(m.label, color = if (on) Color.White else J_FORM_MUTED, fontSize = 11.sp)
                             }
                         }
                     }
-                    Spacer(Modifier.height(8.dp))
                 }
-                Spacer(Modifier.height(6.dp))
+                Spacer(Modifier.height(12.dp))
 
                 // 数字起课：数字输入行
                 if (method == JiangXiaoLiuRen.Method.SHUZI) {
@@ -169,66 +159,52 @@ fun JiangScreen(db: FortuneDb) {
                     Spacer(Modifier.height(14.dp))
                 }
 
-                // 日时起课：日期选择行
-                if (method == JiangXiaoLiuRen.Method.RISHI) {
-                    JFieldLabel("日期")
-                    Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp))
-                        .background(Color(0x0FFFFFFF)).border(1.dp, AppColors.GoldLine, RoundedCornerShape(10.dp))
-                        .clickable { showDatePicker = true }
-                        .padding(horizontal = 12.dp, vertical = 12.dp)) {
-                        Text(dateText, color = AppColors.Paper, fontSize = 14.sp, fontFamily = FontFamily.Monospace)
-                    }
-                    Spacer(Modifier.height(14.dp))
-                }
-
-                // 时刻/日时/数字三种方式都要选时间；随机起课不需要
+                // 日期 / 时间合并为「公历时间」一行，样式对齐四盘小六壬
                 if (method != JiangXiaoLiuRen.Method.SUJI) {
-                    JFieldLabel("时间")
-                    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
-                        Box(
-                            Modifier.weight(1f).clip(RoundedCornerShape(10.dp))
-                                .background(Color(0x0FFFFFFF)).border(1.dp, AppColors.GoldLine, RoundedCornerShape(10.dp))
-                                .clickable { showTimePicker = true }
-                                .padding(horizontal = 12.dp, vertical = 12.dp)
-                        ) {
-                            Text(timeText, color = AppColors.Paper, fontSize = 14.sp, fontFamily = FontFamily.Monospace)
+                    JFormCard {
+                        Text("公历时间", color = J_FORM_GOLD, fontSize = 12.sp)
+                        Spacer(Modifier.height(8.dp))
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text("$dateText $timeText", color = J_FORM_INK, fontSize = 15.sp,
+                                fontFamily = FontFamily.Monospace,
+                                modifier = Modifier.clickable { showDatePicker = true })
+                            Spacer(Modifier.width(8.dp))
+                            Text("↻", color = J_FORM_RED, fontSize = 18.sp,
+                                modifier = Modifier.clickable {
+                                    val now = LocalDateTime.now()
+                                    dateText = now.format(DateTimeFormatter.ofPattern("yyyy-MM-dd"))
+                                    timeText = now.format(DateTimeFormatter.ofPattern("HH:mm"))
+                                })
+                            Spacer(Modifier.width(8.dp))
+                            Text("选时", color = J_FORM_GOLD, fontSize = 11.sp,
+                                modifier = Modifier.clickable { showTimePicker = true })
                         }
-                        Spacer(Modifier.width(8.dp))
-                        Box(
-                            Modifier.clip(RoundedCornerShape(10.dp)).background(Color(0x1AD9A441))
-                            .clickable {
-                                val now = LocalDateTime.now()
-                                dateText = now.format(DateTimeFormatter.ofPattern("yyyy-MM-dd"))
-                                timeText = now.format(DateTimeFormatter.ofPattern("HH:mm"))
-                            }
-                            .padding(horizontal = 12.dp, vertical = 14.dp)
-                        ) { Text("获取当前时间", color = AppColors.Lantern, fontSize = 12.sp) }
+                        Spacer(Modifier.height(6.dp))
+                        // 农历预览：时刻起课显示「X时X刻」，其余显示「农历X月X X时」
+                        val lunarPreview = when (method) {
+                            JiangXiaoLiuRen.Method.SHIKE ->
+                                "${previewLunar.hourZhi}时${JiangXiaoLiuRen.keZhi(currentDt().hour, currentDt().minute)}刻"
+                            else -> "农历${previewLunar.month}月${previewLunar.day}日 ${previewLunar.hourZhi}时"
+                        }
+                        Text(lunarPreview, color = J_FORM_GOLD, fontSize = 11.sp,
+                            modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
                     }
-                    Spacer(Modifier.height(6.dp))
-                    // 农历预览：时刻起课显示「X时X刻」，其余显示「农历X月X X时」
-                    val lunarPreview = when (method) {
-                        JiangXiaoLiuRen.Method.SHIKE ->
-                            "${previewLunar.hourZhi}时${JiangXiaoLiuRen.keZhi(currentDt().hour, currentDt().minute)}刻"
-                        else -> "农历${previewLunar.month}月${previewLunar.day}日 ${previewLunar.hourZhi}时"
-                    }
-                    Text(lunarPreview, color = AppColors.Lantern, fontSize = 11.5.sp,
-                        modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
-                    Spacer(Modifier.height(14.dp))
+                    Spacer(Modifier.height(12.dp))
                 }
 
                 JFieldLabel("事由")
                 Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0x0FFFFFFF))
                     .border(1.dp, AppColors.GoldLine, RoundedCornerShape(10.dp))
                     .padding(horizontal = 12.dp, vertical = 8.dp)) {
-                    androidx.compose.material3.TextField(
+                    OutlinedTextField(
                         value = question, onValueChange = { question = it.take(120) },
                         placeholder = { Text("请输入起课事由（非必填）", color = AppColors.Dim, fontSize = 13.sp) },
                         minLines = 2, maxLines = 4,
-                        colors = androidx.compose.material3.TextFieldDefaults.colors(
+                        colors = OutlinedTextFieldDefaults.colors(
                             focusedContainerColor = Color.Transparent, unfocusedContainerColor = Color.Transparent,
                             focusedTextColor = AppColors.Paper, unfocusedTextColor = AppColors.Paper,
-                            cursorColor = AppColors.Lantern, focusedIndicatorColor = Color.Transparent,
-                            unfocusedIndicatorColor = Color.Transparent
+                            cursorColor = AppColors.Lantern, focusedBorderColor = Color.Transparent,
+                            unfocusedBorderColor = Color.Transparent
                         ),
                         modifier = Modifier.fillMaxWidth()
                     )
@@ -245,17 +221,29 @@ fun JiangScreen(db: FortuneDb) {
                 Spacer(Modifier.height(12.dp))
                 JJiangGrid(c) { explainCell = it }
                 Spacer(Modifier.height(16.dp))
+                val face = faceText
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     JResultButton("复制卦面 · 拿去给 AI 断", gold = true, Modifier.weight(1.2f)) {
-                        copyText(context, faceText)
+                        copyText(context, face)
                         Toast.makeText(context, "卦面已复制——拿去给你的 AI 断吧", Toast.LENGTH_SHORT).show()
                     }
                     JResultButton("再问一事", gold = false, Modifier.weight(0.8f)) { reset() }
                 }
                 Spacer(Modifier.height(10.dp))
+                JResultButton("▣ 存入卦账", gold = false, Modifier.fillMaxWidth()) {
+                    val now = LocalDateTime.now()
+                    db.insert(
+                        now.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")),
+                        if (question.trim().isBlank()) category else "$category · ${question.trim()}",
+                        "jiangxiaoliuren", method.name.lowercase(),
+                        face, FortuneEngine.sealLine(now)
+                    )
+                    Toast.makeText(context, "已存入卦账", Toast.LENGTH_SHORT).show()
+                }
+                Spacer(Modifier.height(10.dp))
                 JResultButton("✦ 问 AI 解读卦面", gold = false, Modifier.fillMaxWidth()) {
                     val cb = com.fortune.stall.util.AiBridge.askAi
-                    if (cb != null) cb(faceText) else Toast.makeText(context, "AI 通道未就绪", Toast.LENGTH_SHORT).show()
+                    if (cb != null) cb(face) else Toast.makeText(context, "AI 通道未就绪", Toast.LENGTH_SHORT).show()
                 }
                 Spacer(Modifier.height(40.dp))
             }
@@ -264,7 +252,7 @@ fun JiangScreen(db: FortuneDb) {
             JExplainDialog(cell = cell, onDismiss = { explainCell = null })
         }
         if (showDatePicker) {
-            JDateOnlyDialog(
+            SPDateDialog(
                 initial = try {
                     LocalDate.parse(dateText.trim(), DateTimeFormatter.ofPattern("yyyy-MM-dd"))
                 } catch (e: Exception) { LocalDate.now() },
@@ -276,7 +264,7 @@ fun JiangScreen(db: FortuneDb) {
             )
         }
         if (showTimePicker) {
-            JTimeDialog(
+            SPTimeDialog(
                 initial = try {
                     LocalTime.parse(timeText.trim(), DateTimeFormatter.ofPattern("HH:mm"))
                 } catch (e: Exception) { LocalTime.now() },
@@ -290,24 +278,7 @@ fun JiangScreen(db: FortuneDb) {
     }
 }
 
-@Composable
-private fun JInfoStrip(lun: LunarCalendar.LunarDate) {
-    Column(
-        Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
-            .background(Brush.verticalGradient(listOf(Color(0x141E1C1A), Color(0x14161412))))
-            .padding(vertical = 12.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        Text("${lun.yearGanZhi}年 ${lun.monthGanZhi}月 ${lun.dayGanZhi}日 ${lun.hourGanZhi}时",
-            color = AppColors.Paper, fontSize = 15.sp, fontFamily = FontFamily.Serif,
-            textAlign = TextAlign.Center)
-        Text("农历${lun.month}月${lun.day}日 · ${lun.hourZhi}时", color = AppColors.Lantern,
-            fontSize = 12.sp, modifier = Modifier.padding(top = 4.dp))
-    }
-}
-
 // jishiyu 吉时雨 · 宫格视觉规范（与小六壬三宫完全一致，纯 Compose 还原，非 HTML）
-private val J_THEME = Color(0xFFD12824)          // --theme-color
 private val J_GRID_LINE = Color(0xFF000000)      // 黑框
 private val J_GONG_BG = Color(0xFFFFFFFF)        // 白底
 private val J_MARK_GRAY = Color(0xFF999999)      // 打标灰
@@ -452,148 +423,6 @@ private fun JPalaceCard(
     }
 }
 
-/** 日期选择弹窗（年月日），供日时起课用 */
-@Composable
-private fun JDateOnlyDialog(initial: LocalDate, onDismiss: () -> Unit, onConfirm: (LocalDate) -> Unit) {
-    var year by remember { mutableStateOf(initial.year) }
-    var month by remember { mutableStateOf(initial.monthValue) }
-    var day by remember { mutableStateOf(initial.dayOfMonth) }
-    fun daysInMonth(): Int = java.time.YearMonth.of(year, month).lengthOfMonth()
-    Dialog(onDismissRequest = onDismiss) {
-        Column(
-            Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
-                .background(Brush.verticalGradient(listOf(Color(0xFF242019), Color(0xFF16150F))))
-                .border(1.dp, AppColors.GoldLine, RoundedCornerShape(14.dp))
-                .padding(16.dp)
-        ) {
-            Text("选择日期", color = AppColors.Lantern, fontSize = 17.sp,
-                fontFamily = FontFamily.Serif, letterSpacing = 2.sp)
-            Spacer(Modifier.height(14.dp))
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                JNumberStepper("年", year, 1900, 2100, Modifier.weight(1.3f)) { year = it }
-                JNumberStepper("月", month, 1, 12, Modifier.weight(0.9f)) {
-                    month = it
-                    val max = daysInMonth()
-                    if (day > max) day = max
-                }
-                JNumberStepper("日", day, 1, daysInMonth(), Modifier.weight(0.9f)) { day = it }
-            }
-            Spacer(Modifier.height(16.dp))
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Box(Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).background(Color(0x12FFFFFF))
-                    .clickable { onDismiss() }.padding(vertical = 13.dp), contentAlignment = Alignment.Center) {
-                    Text("取消", color = AppColors.Muted, fontSize = 14.sp)
-                }
-                Box(Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).background(Color(0x2AD9A441))
-                    .border(1.dp, AppColors.GoldLine, RoundedCornerShape(10.dp))
-                    .clickable { onConfirm(LocalDate.of(year, month, day)) }
-                    .padding(vertical = 13.dp), contentAlignment = Alignment.Center) {
-                    Text("确 定", color = AppColors.Lantern, fontSize = 14.sp, fontFamily = FontFamily.Serif)
-                }
-            }
-        }
-    }
-}
-
-/** 时间选择弹窗（十二时辰 + 十二刻），供时刻/日时/数字起课用 */
-@Composable
-private fun JTimeDialog(initial: LocalTime, onDismiss: () -> Unit, onConfirm: (LocalTime) -> Unit) {
-    var zhiIndex by remember { mutableStateOf(LunarCalendar.DIZHI.indexOf(LunarCalendar.hourToZhi(initial.hour)).let { if (it < 0) 0 else it }) }
-    var keIndex by remember { mutableStateOf((initial.minute / 10) % 12) }
-    fun zhiHour(idx: Int): Int = (idx * 2 + 23) % 24
-    fun hourOfKe(): Int = (zhiHour(zhiIndex) + (keIndex * 10) / 60) % 24
-    fun minuteOfKe(): Int = (keIndex * 10) % 60
-    Dialog(onDismissRequest = onDismiss) {
-        Column(
-            Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
-                .background(Brush.verticalGradient(listOf(Color(0xFF242019), Color(0xFF16150F))))
-                .border(1.dp, AppColors.GoldLine, RoundedCornerShape(14.dp))
-                .padding(16.dp)
-        ) {
-            Text("选择时间", color = AppColors.Lantern, fontSize = 17.sp,
-                fontFamily = FontFamily.Serif, letterSpacing = 2.sp)
-            Spacer(Modifier.height(14.dp))
-            Text("选择时辰", color = AppColors.Muted, fontSize = 12.sp, letterSpacing = 2.sp,
-                modifier = Modifier.padding(start = 2.dp, bottom = 8.dp))
-            val shichen = listOf("子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥")
-            Column(Modifier.fillMaxWidth()) {
-                for (r in 0..2) {
-                    Row(Modifier.fillMaxWidth().padding(bottom = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        for (c in 0..3) {
-                            val idx = r * 4 + c
-                            val on = idx == zhiIndex
-                            Box(Modifier.weight(1f).clip(RoundedCornerShape(9.dp))
-                                .background(if (on) Color(0x2AD9A441) else Color(0x10FFFFFF))
-                                .then(if (on) Modifier.border(1.dp, AppColors.GoldLine, RoundedCornerShape(9.dp)) else Modifier)
-                                .clickable { zhiIndex = idx }.padding(vertical = 11.dp),
-                                contentAlignment = Alignment.Center) {
-                                Text(shichen[idx], color = if (on) AppColors.Lantern else AppColors.Paper,
-                                    fontSize = 14.sp, fontFamily = FontFamily.Serif)
-                            }
-                        }
-                    }
-                }
-            }
-            Spacer(Modifier.height(12.dp))
-            Text("选择刻（每刻 10 分钟）", color = AppColors.Muted, fontSize = 12.sp, letterSpacing = 2.sp,
-                modifier = Modifier.padding(start = 2.dp, bottom = 8.dp))
-            Column(Modifier.fillMaxWidth()) {
-                for (r in 0..1) {
-                    Row(Modifier.fillMaxWidth().padding(bottom = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        for (c in 0..5) {
-                            val idx = r * 6 + c
-                            val on = idx == keIndex
-                            Box(Modifier.weight(1f).clip(RoundedCornerShape(9.dp))
-                                .background(if (on) Color(0x2AD9A441) else Color(0x10FFFFFF))
-                                .then(if (on) Modifier.border(1.dp, AppColors.GoldLine, RoundedCornerShape(9.dp)) else Modifier)
-                                .clickable { keIndex = idx }.padding(vertical = 9.dp),
-                                contentAlignment = Alignment.Center) {
-                                Text(LunarCalendar.DIZHI[idx], color = if (on) AppColors.Lantern else AppColors.Paper,
-                                    fontSize = 13.sp, fontFamily = FontFamily.Serif)
-                            }
-                        }
-                    }
-                }
-            }
-            Spacer(Modifier.height(12.dp))
-            Text("${LunarCalendar.DIZHI[zhiIndex]}时${LunarCalendar.DIZHI[keIndex]}刻 · ${String.format("%02d:%02d", hourOfKe(), minuteOfKe())}",
-                color = AppColors.Muted, fontSize = 11.5.sp, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
-            Spacer(Modifier.height(16.dp))
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Box(Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).background(Color(0x12FFFFFF))
-                    .clickable { onDismiss() }.padding(vertical = 13.dp), contentAlignment = Alignment.Center) {
-                    Text("取消", color = AppColors.Muted, fontSize = 14.sp)
-                }
-                Box(Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).background(Color(0x2AD9A441))
-                    .border(1.dp, AppColors.GoldLine, RoundedCornerShape(10.dp))
-                    .clickable { onConfirm(LocalTime.of(hourOfKe(), minuteOfKe())) }
-                    .padding(vertical = 13.dp), contentAlignment = Alignment.Center) {
-                    Text("确 定", color = AppColors.Lantern, fontSize = 14.sp, fontFamily = FontFamily.Serif)
-                }
-            }
-        }
-    }
-}
-
-/** 数字增减器（标签 + ◀ 数值 ▶） */
-@Composable
-private fun JNumberStepper(label: String, value: Int, min: Int, max: Int, modifier: Modifier, onChange: (Int) -> Unit) {
-    Column(modifier.clip(RoundedCornerShape(10.dp)).background(Color(0x0FFFFFFF))
-        .border(1.dp, AppColors.GoldLine, RoundedCornerShape(10.dp)).padding(vertical = 8.dp),
-        horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(label, color = AppColors.Muted, fontSize = 11.sp)
-        Row(verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.Center, modifier = Modifier.fillMaxWidth().padding(top = 2.dp)) {
-            Text("◀", color = if (value > min) AppColors.Lantern else AppColors.Dim, fontSize = 13.sp,
-                modifier = Modifier.clickable(enabled = value > min) { onChange(value - 1) }.padding(horizontal = 8.dp, vertical = 4.dp))
-            Text(value.toString(), color = AppColors.Paper, fontSize = 18.sp, fontFamily = FontFamily.Monospace,
-                modifier = Modifier.padding(horizontal = 2.dp))
-            Text("▶", color = if (value < max) AppColors.Lantern else AppColors.Dim, fontSize = 13.sp,
-                modifier = Modifier.clickable(enabled = value < max) { onChange(value + 1) }.padding(horizontal = 8.dp, vertical = 4.dp))
-        }
-    }
-}
-
 @Composable
 private fun JExplainDialog(cell: JiangXiaoLiuRen.PalaceCell, onDismiss: () -> Unit) {
     // 按 APK 宫位弹窗逻辑：口诀+六宫类象 → 六神 → 六亲 → 五星
@@ -656,45 +485,25 @@ private fun JExplainTermBlock(term: JiangExplain.Term) {
     }
 }
 
+// 起课方式 / 公历时间卡片：与四盘小六壬同款米白底 + 金棕胶囊
+private val J_FORM_CARD = Color(0xFFFBF8F1)
+private val J_FORM_LINE = Color(0x33B89B6A)
+private val J_FORM_GOLD = Color(0xFFA8843E)
+private val J_FORM_RED = Color(0xFFB23A2E)
+private val J_FORM_INK = Color(0xFF3A3226)
+private val J_FORM_MUTED = Color(0xFF6B6258)
+
+@Composable
+private fun JFormCard(content: @Composable () -> Unit) {
+    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
+        .background(J_FORM_CARD).border(1.dp, J_FORM_LINE, RoundedCornerShape(14.dp))
+        .padding(16.dp)) { content() }
+}
+
 @Composable
 private fun JFieldLabel(text: String) {
     Text(text, color = AppColors.Muted, fontSize = 12.sp, letterSpacing = 2.sp,
         modifier = Modifier.fillMaxWidth().padding(start = 4.dp, bottom = 8.dp))
-}
-
-@Composable
-private fun JSegmented(items: List<String>, selected: Int, onSelect: (Int) -> Unit) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        items.forEachIndexed { i, label ->
-            val on = i == selected
-            Box(Modifier.weight(1f).clip(RoundedCornerShape(999.dp))
-                .background(if (on) Color(0x1AD9A441) else Color(0x10FFFFFF))
-                .then(if (on) Modifier.border(1.dp, AppColors.GoldLine, RoundedCornerShape(999.dp)) else Modifier)
-                .clickable { onSelect(i) }.padding(vertical = 11.dp),
-                contentAlignment = Alignment.Center) {
-                Text(label, color = if (on) AppColors.Lantern else AppColors.Paper, fontSize = 13.sp)
-            }
-        }
-    }
-}
-
-@Composable
-private fun JChipRow(items: List<String>, selected: String, onSelect: (String) -> Unit) {
-    Column(Modifier.fillMaxWidth()) {
-        items.chunked(4).forEach { row ->
-            Row(Modifier.fillMaxWidth().padding(bottom = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                row.forEach { label ->
-                    val on = label == selected
-                    Box(Modifier.weight(1f).clip(RoundedCornerShape(999.dp))
-                        .background(if (on) Color(0x1AD9A441) else Color(0x10FFFFFF))
-                        .clickable { onSelect(label) }.padding(vertical = 9.dp),
-                        contentAlignment = Alignment.Center) {
-                        Text(label, color = if (on) AppColors.Lantern else AppColors.Muted, fontSize = 12.sp)
-                    }
-                }
-            }
-        }
-    }
 }
 
 @Composable

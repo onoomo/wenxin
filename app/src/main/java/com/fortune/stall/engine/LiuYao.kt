@@ -11,7 +11,6 @@ object LiuYao {
     private val TIANGAN = LunarCalendar.TIANGAN
     private val DIZHI = LunarCalendar.DIZHI
     private val WUXING_ZHI = LunarCalendar.ZHI_WUXING
-    private val WUXING_GAN = LunarCalendar.GAN_WUXING
     private val SHENG = mapOf("木" to "火", "火" to "土", "土" to "金", "金" to "水", "水" to "木")
     private val KE = mapOf("木" to "土", "土" to "水", "水" to "火", "火" to "金", "金" to "木")
     private val LIUSHEN = arrayOf("青龙", "朱雀", "勾陈", "腾蛇", "白虎", "玄武")
@@ -334,8 +333,6 @@ object LiuYao {
         val hit = GUA64.keys.firstOrNull { name in it }
         return hit?.let { GUA64[it]!!.xia to GUA64[it]!!.shang } ?: (null to null)
     }
-
-    fun allGuaNames(): List<String> = GUA64.keys.toList()
 
     /** 铜钱摇卦 → 完整卦面 + 每次三钱背面数（供动画） */
     fun castByCoin(now: LocalDateTime, random: kotlin.random.Random): Pair<String, List<Int>> {

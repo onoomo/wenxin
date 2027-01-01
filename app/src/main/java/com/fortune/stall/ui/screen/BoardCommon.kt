@@ -13,7 +13,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -40,14 +40,7 @@ internal object BoardTheme {
     val GOLD = Color(0xFFD9A441)
     val LINE = Color(0x52D9A441)
     val CARD = Color(0x14FFFFFF)
-    val YEAR = Color(0xFF27843B)
-    val MONTH = Color(0xFFC0392B)
-    val DAY = Color(0xFFC98A12)
-    val HOUR = Color(0xFF7D3C98)
-    val GUI = Color(0xFFFF7700)   // 贵神
     val NIAN = Color(0xFF801300)  // 年煞
-    val MING = Color(0xFF2A56D0)  // 命宫
-    val JIAN = Color(0xFF27843B)  // 建星
 }
 
 @Composable
@@ -69,36 +62,6 @@ internal fun BoardStepper(label: String, value: Int, min: Int, max: Int, onChang
     }
 }
 
-@Composable
-internal fun BoardDateDialog(initial: LocalDate, onDismiss: () -> Unit, onConfirm: (LocalDate) -> Unit) {
-    var y by remember { mutableStateOf(initial.year) }
-    var m by remember { mutableStateOf(initial.monthValue) }
-    var d by remember { mutableStateOf(initial.dayOfMonth) }
-    Dialog(onDismissRequest = onDismiss) {
-        Column(Modifier.clip(RoundedCornerShape(16.dp)).background(Color(0xFF1E1B14))
-            .border(1.dp, BoardTheme.LINE, RoundedCornerShape(16.dp)).padding(20.dp),
-            horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("选择日期", color = BoardTheme.GOLD, fontSize = 16.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(16.dp))
-            BoardStepper("年", y, 1800, 2199) { y = it }
-            BoardStepper("月", m, 1, 12) { m = it }
-            BoardStepper("日", d, 1, 31) { d = it }
-            Spacer(Modifier.height(16.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Box(Modifier.clip(RoundedCornerShape(20.dp)).background(BoardTheme.CARD)
-                    .clickable(onClick = onDismiss).padding(horizontal = 24.dp, vertical = 10.dp)) {
-                    Text("取消", color = AppColors.Muted, fontSize = 14.sp)
-                }
-                Box(Modifier.clip(RoundedCornerShape(20.dp)).background(BoardTheme.RED).clickable {
-                    val dim = java.time.YearMonth.of(y, m).lengthOfMonth()
-                    onConfirm(LocalDate.of(y, m, kotlin.math.min(d, dim)))
-                }.padding(horizontal = 24.dp, vertical = 10.dp)) {
-                    Text("确定", color = Color.White, fontSize = 14.sp)
-                }
-            }
-        }
-    }
-}
 
 /**
  * 一次选完「年/月/日/时/分」的合并弹窗，样式与 BoardDateDialog 一致。
@@ -143,32 +106,6 @@ internal fun BoardDateTimeDialog(
     }
 }
 
-@Composable
-internal fun BoardTimeDialog(initial: LocalTime, onDismiss: () -> Unit, onConfirm: (LocalTime) -> Unit) {
-    var h by remember { mutableStateOf(initial.hour) }
-    var mi by remember { mutableStateOf(initial.minute) }
-    Dialog(onDismissRequest = onDismiss) {
-        Column(Modifier.clip(RoundedCornerShape(16.dp)).background(Color(0xFF1E1B14))
-            .border(1.dp, BoardTheme.LINE, RoundedCornerShape(16.dp)).padding(20.dp),
-            horizontalAlignment = Alignment.CenterHorizontally) {
-            Text("选择时间", color = BoardTheme.GOLD, fontSize = 16.sp, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(16.dp))
-            BoardStepper("时", h, 0, 23) { h = it }
-            BoardStepper("分", mi, 0, 59) { mi = it }
-            Spacer(Modifier.height(16.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                Box(Modifier.clip(RoundedCornerShape(20.dp)).background(BoardTheme.CARD)
-                    .clickable(onClick = onDismiss).padding(horizontal = 24.dp, vertical = 10.dp)) {
-                    Text("取消", color = AppColors.Muted, fontSize = 14.sp)
-                }
-                Box(Modifier.clip(RoundedCornerShape(20.dp)).background(BoardTheme.RED)
-                    .clickable { onConfirm(LocalTime.of(h, mi)) }.padding(horizontal = 24.dp, vertical = 10.dp)) {
-                    Text("确定", color = Color.White, fontSize = 14.sp)
-                }
-            }
-        }
-    }
-}
 
 @Composable
 internal fun BoardSectionTitle(title: String) {

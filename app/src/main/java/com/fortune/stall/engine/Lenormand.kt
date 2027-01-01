@@ -1,390 +1,406 @@
 package com.fortune.stall.engine
 
-import kotlin.random.Random
-
 /**
- * 雷诺曼牌（Petit Lenormand）引擎 —— 移植自 Brhiza/mingyu
- * packages/core/src/divination/{lenormand-data, algorithms/lenormand, lenormand-grid}.ts
- *
- * 36 张固定牌序 + 8 种牌阵 + 固定两牌组合 + 相邻合读 + 九宫十字距离。
- * 抽牌为 Fisher-Yates 洗牌，同一次牌阵不重复；大桌按 9 列排布并标注宫位牌。
+ * 雷诺曼（Petit Lenormand）离线牌库与牌阵 —— 按易测盘 yicepan.com/leinuoman 小流量解析还原。
+ * 36 张牌序、牌义、极性、5 种牌阵与 48 条「牌面组合」均取自原版规则；
+ * 组合判定为任意两张牌无序命中组合表，与牌位无关，按组合表顺序输出。
  */
 object Lenormand {
 
-    data class Card(val id: Int, val name: String, val keywords: List<String>, val meaning: String)
-
-    data class Drawn(
-        val card: Card,
-        val position: String,
-        val house: String? = null,
-        val row: Int? = null,
-        val column: Int? = null
+    data class Card(
+        val number: Int,
+        val id: String,
+        val name: String,
+        val polarity: String,
+        val text: String
     )
 
-    data class Combination(
-        val card1: String, val card2: String,
-        val position1: String, val position2: String,
-        val relation: String, val rowDistance: Int, val columnDistance: Int,
-        val meaning: String, val source: String
+    data class Combo(val first: String, val second: String, val meaning: String)
+
+    enum class Spread(val key: String, val title: String, val count: Int) {
+        TWO("two", "2 张牌阵", 2),
+        THREE("three", "3 张牌阵", 3),
+        FIVE("five", "5 张牌阵", 5),
+        NINE("nine", "9 张牌阵", 9),
+        GRAND("grand", "大圆桌牌阵", 36);
+
+        companion object {
+            fun of(key: String): Spread = entries.firstOrNull { it.key == key } ?: THREE
+        }
+    }
+
+    val CARDS: List<Card> = listOf(
+        Card(1, "rider", "骑士", "中性", """中性牌
+代表着信息，快速，变化。 牌性 指人物时：健美的，身材好的，骑手，骑车的人（非四轮的车）。
+指财运时：流动状态很大（好坏一张牌不好定）。
+指情感时：即将到来的爱情，关于爱情的消息。
+建议牌时：新的方法，多方面了解，立马去行动，积极主动。
+指物品时：和出行相关的物品（非四轮类）。
+指疾病时：腿部疾病，脚的问题，运动伤。
+指地点时：马路，停自行车的地方。
+指工作时：外卖骑手，偏向于两个轮子的工作。
+指性格时：善变，不稳定，活泼，傲娇，有激情，主动，行动派。"""),
+        Card(2, "clover", "幸运草", "积极", """积极牌
+小幸运、积极的机会、好事 牌性 指人物 时 ： 娇小的，身上有浅色服饰，有投机性的人（鼻强耳弱） 。
+指财运 时 ： 偏财，意外的少量财运。 指情感 时 ： 一夜情，短暂的，新的恋人，一见钟情。 建议牌 时 ： 把握机会，享受当下。 指物品 时 ： 绿色的物品，草药。 
+指疾病 时 ： 即使暂时身体抱恙，也会很快好转。 
+指地点 时 ： 菜地，植物园，绿化带；具有赌博性的场所。 
+指工作 时 ： 小的嘉奖，工作中的小机会。 指性格 时 ： 乐观，随和，轻松，肤浅，机会主义"""),
+        Card(3, "ship", "船", "中性", """中性牌
+代表着 旅行，缓慢的出行，移动，商业（海外贸易） 。 牌性 指人物时： 外国人，肤黑，强壮。 指财运时： 大的开销，外汇，交易转账。 指情感时： 异地恋或是异国恋，旅行中的爱情。 建议牌时： 速度快一点，拉近距离，去旅行。 指物品时： 大型的交通工具，行李箱，车票，车上用品。 指疾病时： 泌尿系统，肝胆疾病，晕车 / 船，倒时差。 
+指地点时： 相关交通工具的地方或者上面。 
+指工作时： 出差，生意机会，交易转账，货物运输（大量的） 
+指性格时： 外向，主动，喜欢冒险，自由，独立，爱旅行，逃避现实，漂泊不定。"""),
+        Card(4, "house", "房子", "中性", """中性牌
+代表 着家人，安全稳定的环境，建筑 牌性 指人物时： 居家办公，保洁服务，房东，房地产从业人员 。
+指财运时： 稳定的收入，稳健的投资理念。 指情感时： 稳定，安全感，成立家庭或者是同居。 建议牌时： 照顾好家庭，打好基础，采取保守策略。 指物品时： 衣服，房子，建筑物 指疾病时： 身体，骨骼 。
+指地点时： 家里 指工作时： 跟房产有关，稳定的工作，坐商 指性格时： 保护型 人格，不外向，父亲型，侧重内向发展，传统，家庭观念强"""),
+        Card(5, "tree", "树", "中性", """中性牌
+代表着 扎根，根深叶茂，祖先，前世，业力，宗教，缓慢成长 。 牌性 指人物时： 中医，瑜伽教练 指财运时： 稳定的收入，投资回报时间长。 指情感时： 灵魂的契合，稳健的发展，日久生情，老夫老妻。 建议牌时： 长期深耕，追根溯源，全方位去看待（防止一叶障目），不要节外生枝。 指物品时： 木制品，跟药品（中药）有关 。
+指疾病时： 身心灵的状态 指地点时： 跟木材有关的地方 。 
+指工作时： 医生，缓慢扩张，深耕一个行业。 指性格时： 平和，沉稳，扎实，固执，慢热型。"""),
+        Card(6, "clouds", "乌云", "", """消极 牌
+代表着 麻烦，烦恼，问题，困境，天气糟糕，隐藏秘密 牌性 指人物时： 抽烟的人，头发灰黑，情绪化。 指财运时： 经济状况差，财运受阻 指情感时： 彼此不了解，容易吵架，混乱的关系，暧昧不清，猜忌犹豫 建议牌时： 找到释放压力的方法，想法正面些，暂时不做决定，少做出头鸟，装傻充愣。 指物品时： 云状物品，制造烟雾的东西 。
+指疾病时： 精神问题，呼吸系统问题，难以确诊的疾病。 指地点时： 天空，排放废气的地方，香烟店。 指工作时： 有麻烦，沟通不顺畅，事情出错，工作压力大，有隐藏的交易。 指性格时： 迷茫，悲观，难以捉摸"""),
+        Card(7, "snake", "蛇", "", """消极 牌
+代表着 谎言，背叛，狡猾，女性魅力，化妆，陷阱，警惕注意，不忠诚 。 牌性 指人物时： 多指女性，性感妖娆的，有点讨厌的，精明干练的，第三者。 指财运时： 有损失，债务，遇诈骗，有骗局。 指情感时： 欺骗，谎言背叛，出轨，彼此伤害，吃醋，恶意中伤，纠纷，剪不断理还乱的关系。 
+建议牌时： 要学会委婉，讲话不要太直，不要太相信别人，谨慎对待目前的问题。 指物品时： 细长的物品，爬行动物 指疾病时： 肠道，小病，医生的欺骗 
+指地点时： 曲折的小路，弯曲的地方，滑溜的地方。 指工作时： 有欺骗性的话语，告密，诽谤，有小人，事态的变故，电子设备的技术问题 指性格时： 狡猾，智慧，复杂"""),
+        Card(8, "coffin", "棺材", "", """消极 牌
+代表着 封闭，死亡，结束，失去损失，封闭密封的空间，自卑，消极，解脱，盖棺定论 。 牌性 指人物时： 负能量，国字脸，黑头发，棱角分明。 指财运时： 一无所有，灭顶之灾。 指情感时： 分手，分居，离婚，断联，深陷其中，解脱，结束痛苦关系。 
+建议牌时： 休息下，放空，接受结束。 指物品时： 死亡的相关物品，盒子，乐器 。
+指疾病时： 肛门，阴道，较长的疾病，抑郁，密封恐惧，越来越差 。
+指地点时： 盒状空间，地下室，抽屉。 指工作时： 地下工作，求职不如意，项目终端，离开痛苦工作。 
+指性格时： 悲观，压抑，自我封闭，拿得起放得下"""),
+        Card(9, "bouquet", "花束", "", """积极 牌
+代表着 快乐，美丽，漂亮，吸引，礼物，快乐积极地事情 牌性 指人物时： 帅气，漂亮，人见人爱。 
+指财运时： 很好，有回报 。
+指情感时： 锦上添花，很美好的热恋期，送礼，美好的聚会 。
+建议牌时： 有贵人帮忙，会有好的结果，给自己惊喜。 指物品时： 与花有关的物品，礼品，邀请函，与美学相关的物品。 
+指疾病时： 头发、脸、医学美容。 
+指地点时： 与花卉有关的地方，与美学相关。 指工作时： 事业成功，受到老板或顾客的赞美，欢聚，美容师，开花店等。 
+指性格时： 友善，有魅力，受欢迎，虚荣。"""),
+        Card(10, "scythe", "镰刀", "", """消极 牌
+代表着 锋利的，切掉，外科手术、疤痕，意外的，分开，切断联系，伤害 牌性 指人物时： 瘦长型，有疤痕、短发、截肢等。 指财运时： 突然地经济危机，资金链断裂，裁员降薪、工伤。 指情感时： 突然分手，危险关系，感情成熟。 建议牌时： 快速斩断，干脆些 。
+指物品时： 金属物品 。
+指疾病时： 指甲，牙齿，嘴巴，整容，疼痛。 
+指地点时： 田间，农场，与金属器具相关的地方。 
+指工作时： 理发师，医护人员，裁缝，突然失业、裁员降薪。 指性格时： 果断，尖锐，语言犀利"""),
+        Card(11, "whip", "鞭子", "", """消极 牌
+代表着 责罚，批判，某件事情的重复，暴力，做运动，做家务 。 牌性 指人物时： 性能力强，有吸引力，爱展示自己，风风火火。 指财运时： 多次消极的支出。 指情感时： 热烈，干柴烈火，以肉欲为主，埋怨，性生活。 
+建议牌时： 反复练习，小心口舌之争，多做身体运动。 
+指物品时： 棍类物品，性相关的物品，红色的。 
+指疾病时： 舌头、喉咙，肌肉酸痛，慢性病。 
+指地点时： 运动场，健身房。 指工作时： 健身教练，性工作者，律师，工作上的反复等。 
+指性格时： 好争论，有纪律，受虐或者施暴倾向，性欲强。"""),
+        Card(12, "birds", "小鸟", "中性", """中性牌
+代表着 谈话，采访，八卦，销售，一对情侣。 牌性 指人物时： 小鸟依人型，五官玲珑，鼻梁高，眼睛灵活。 指财运时： 不稳定的收入。 指情感时： 会有约会，有伴侣，表白，感情相处中有忧虑，有压力。 
+建议牌时： 沟通交流，不要焦虑。 指物品时： 声音相关的物品，与鸟相关的 。
+指疾病时： 嗓子，高血压，眼睛问题 。
+指地点时： 说话声音相关的地方 。
+指工作时： 营销类，录音配音类，飞行类 。
+指性格时： 焦虑，健谈，思维敏捷，爱社交，八卦 。"""),
+        Card(13, "child", "小孩", "中性", """中性牌
+代表着 孩子，新的开始，无忧无虑，不成熟，小型的。 牌性 指人物时： 身材娇小，娃娃脸，有稚气，有点中性气质。 指财运时： 马虎，财运不佳，财运很少 。
+指情感时： 从 0 开始，感情不成熟，不稳定，校园恋情，单纯的恋情 。
+建议牌时： 轻松一点，用简单的视角去看，刚起步不要着急。 指物品时： 儿童用品，新的小尺寸的东西，刚开始的东西 。
+指疾病时： 胸部和乳房，小儿疾病 。
+指地点时： 幼儿园，游乐场，有关儿童的地方 。
+指工作时： 教育行业，与孩子有关，简单的工作，小兼职，小副业 。
+指性格时： 天真，有痣，单纯，不成熟。"""),
+        Card(14, "fox", "狐狸", "", """消极 牌
+代表着 欺骗的，陷阱，狡猾不值得信赖，背叛，不诚实 。 牌性 指人物时： 红棕色的头发，中等以下身材，精干，鼻子灵敏，有独特魅力。 指财运时： 不诚实的情况，隐藏情况，靠工作挣钱 。
+指情感时： 有目的的接近，别有用心，骗局，感情有出错的地方 。
+建议牌时： 不贪小便宜，机灵些，为大局用一些手段 。
+指物品时： 猫科动物、假的道具物品 。
+指疾病时： 鼻子嗅觉方面，误诊 。
+指地点时： 办公场所，警察局 。
+指工作时： 员工，被人利用，工作方向错误 。
+指性格时： 谨慎，狡猾，善于伪装，多疑。"""),
+        Card(15, "bear", "熊", "中性", """中性牌
+代表着 控制欲强， 财务状况（房地产，不动产），母亲，权威人士，老板（男士），领导者（男士），食物 。 牌性 指人物时： 虎背熊腰，孔武有力，毛发多，胖，气场大 。
+指财运时： 一大笔钱，财务十分稳定 。
+指情感时： 双方情感很稳固，控制欲强，物质条件好 。
+建议牌时：新的方法，多方面了解，立马去行动，积极主动。
+指物品时： 钱包，存折，与食物有关的 。
+指疾病时： 胃，消化系统，营养过剩，过劳肥 。
+指地点时： 资产相关，饮食相关 。
+指工作时： 饮食相关的行业，资产相关的行业，储存相关的行业；遭遇职场霸凌，成功，有利可图 。
+指性格时： 控制欲强，富裕，固执，有商业头脑。"""),
+        Card(16, "stars", "星星", "", """积极 牌
+代表着 引导和方向，网络， 社交软件，视频号，公众号， 希望，占星学，天文学 。 牌性 指人物时： 长得不错，有魅力，眼睛明亮，有小雀斑，小痘痘 。
+指财运时： 走在正确的道路上 。
+指情感时： 理想对象出现，对爱情向往，感情幸福宁静，网恋 。
+建议牌时： 朝着目标方向前进，保持希望 。
+指物品时： 科学相关，命理相关的物品 。
+指疾病时： 皮肤，扩散性，传染病，康复率很高，失眠 。
+指地点时： 北方，高处，有科技感的地方 。
+指工作时： 科技相关，占星学，夜班，很美好的工作 。
+指性格时： 有理想，想法不切实际 。"""),
+        Card(17, "stork", "鹳", "", """积极 牌
+代表着 改变，搬家，新的进展，更好的， 好的消息，优雅地，苗条的，怀孕 。 牌性 指人物时： 身材苗条 。
+指财运时： 收入翻倍，升职加薪 。
+指情感时： 怀孕，想要更好的，备胎 。
+建议牌时： 做出改变，寻求进步 。
+指物品时： 孕妇用的，高空飞行器，鸟类 。
+指疾病时： 腿部或四肢，怀孕分娩，会痊愈的疾病 。
+指地点时： 高处 。
+指工作时： 怀孕分娩相关的，孕婴相关，升职加薪，跳槽到更好的地方 。
+指性格时： 善于调整，善变的"""),
+        Card(18, "dog", "狗", "中性", """中性牌
+代表着 朋友，熟人，信任的知己，忠诚，可靠，宠物 。 牌性 指人物时： 邻家男孩，笑容可掬，忠厚诚恳 。
+指财运时： 贵人帮助，好的伙伴帮助 。
+指情感时： 忠诚的，信赖；像朋友一样相处的前任；灵魂伴侣；由朋友发展而来。 建议牌时： 多些信任，寻求朋友的帮忙 。
+指物品时： 长期证券，保险，与宠物相关。 指疾病时： 舌头，味觉 。
+指地点时： 宠物店 。
+指工作时： 医护人员，跟班，看守，宠物行业 。
+指性格时： 忠诚，可靠，固执 。"""),
+        Card(19, "tower", "塔", "中性", """中性牌
+代表着 权威的政府机构， 大型机构，受限制，规则，法律，中规中矩，按部就班 。 牌性 指人物时： 有点高高在上的感觉，高高瘦瘦，看起来比较老成。 指财运时： 目前比较安全，资产冻结，固定工作 。
+指情感时： 单身，关系不够亲密，缺乏情调，双方生活 AA ，诉诸公家（离婚协议） 。
+建议牌时： 保持权威性，提高标准，暂时独处，坚持做一件事情，规则体系。 
+指物品时： 塔型，法律相关的 。
+指疾病时： 脊椎，背部与脊椎的问题 。
+指地点时： 较高的地方，高楼汇聚的地方，权威机构 。
+指工作时： 公务员，事业编，在大型机构上班 。
+指性格时： 膨胀，自我，有原则，疏离感强 。"""),
+        Card(20, "garden", "花园", "中性", """中性牌
+代表着 聚会， 4 人以上的派对，公园社区，公共场所，公众人物，社交 。 牌性 指人物时： 身材中等，注重自己容貌 。
+指财运时： 富足，充沛 。
+指情感时： 刚认识的（在聚会中），公开的，多角恋，花心些和谁都很熟 。
+建议牌时： 多社交，构建人际圈，多去户外，公开消息，关注舆论 。
+指物品时： 社交媒体，灌木丛，栅栏 。
+指疾病时： 免疫系统疾病，传染病 。
+指地点时： 公众场所，花园相关的地 。
+指工作时： 园丁，网红，艺人，广告，婚礼策划运营 。
+指性格时： 社交达人，受欢迎，有人格魅力"""),
+        Card(21, "mountain", "山", "", """消极 牌
+代表着 障碍，堵着哪也去不了，巨大的挑战，停滞，挫折，停止，距离感。 牌性 指人物时： 骨架大，体重大，有秃头或者白发 。
+指财运时： 大的债务，发展停滞，遇到难关 。
+指情感时： 有绊脚石，缺乏进展，难以撼动 。
+建议牌时： 暂时不动，不退让 。
+指物品时： 与山相关，围墙，冰箱 。
+指疾病时： 头部问题，便秘，心脑血管堵塞。 
+指地点时： 与山相关的，边境相关，阻隔相关的地 。
+指工作时： 攀岩，滑雪，采矿或边远地区工作，也可以是海关边境工作 。
+指性格时： 固执，坚韧，目标远大，冷漠 。"""),
+        Card(22, "crossroads", "十字路口", "中性", """中性牌
+代表着 第二选择， B 计划，两件事同时进行，中间人，谈判者 。 牌性 指人物时： 特立独行，穿着另类，黑白交错的头发 。
+指财运时： 有偏财，挣钱门路多 。
+指情感时： 出轨了，要分开，选择中、心意未定三角恋 。
+建议牌时： 做出选择，你可以同时进行这些事 。
+指物品时： 分叉相关，选择相关的物品 。
+指疾病时： 血管和循环系统 。
+指地点时： 马路，路口，车道 。
+指工作时： 司机，公路维护人员，导游，中介，调解员 。
+指性格时： 犹豫不决，多元化人格 。"""),
+        Card(23, "mice", "老鼠", "", """消极 牌
+代表着 焦虑，损失，压力，担心，盗窃，小偷，麻烦，莫名的不舒服 。 牌性 指人物时： 发际线高，身材矮小，邋遢，可能秃头，牙齿不好 。
+指财运时： 已有损失但没有发现，结构方面有问题，薪水被砍，业绩衰退，丢工作，资源损耗 。
+指情感时： 情感逐渐消失，对方消耗自己，觉得对方很麻烦，鸡毛蒜皮的事多 。
+建议牌时： 检查损失情况，及时止损，放下担忧焦虑，团队合作 。
+指物品时： 与老鼠相关 。
+指疾病时： 神经系统，传染病 。
+指地点时： 老鼠出没的地方，盗窃盛行的地方 。
+指工作时： 鼠舍工作者，小偷，乞丐，拾荒者，流水线工，零工 。
+指性格时： 吝啬，爱占小便宜，爱絮叨，焦虑型 。"""),
+        Card(24, "heart", "心", "中性", """中性牌
+代表着 爱情， 浪漫，幸福，快乐，爱恋 。 牌性 指人物时： 穿着随心随性，身材中等，重视自己外貌 。
+指财运时： 财运不错 。
+指情感时： 有爱意，坠入爱河 。
+建议牌时： 敞开心扉，多表达爱意，心怀大爱，慷慨一点 。
+指物品时： 心形物品 。
+指疾病时： 心脑血管及循环系统疾病 。
+指地点时： 市中心，活动中心，浪漫的约会场所，婚宴会馆 。
+指工作时： 情感相关的，慈善相关的，医生，从事喜欢的工作 。
+指性格时： 有爱心的，热情的，温暖的 。"""),
+        Card(25, "ring", "戒指", "", """积极 牌
+代表着 婚姻，合同，协议， 合伙人，股东，合并完成，珠宝 。 牌性 指人物时： 胸部丰满，圆脸，喜欢戴首饰 。
+指财运时： 借出去的钱会回来，稳定的合约，稳定的财务 。
+指情感时： 有约束承诺的关系，越来越紧密，订婚，结婚 。
+建议牌时： 保持信用，持续前进。 指物品时： 珠宝首饰，很贵的小东西，绳套，手铐 。
+指疾病时： 循环系统，反复发作的慢性病 。
+指地点时： 珠宝店，首饰存放处，圆形场地 。
+指工作时： 中介，调解员，珠宝从业人员，承包商，民政局，签订合同 / 合约 。
+指性格时： 有责任感，稳定 。"""),
+        Card(26, "book", "书", "中性", """中性牌
+代表着 教育，书本， 秘密，隐藏的信息 。 牌性 指人物时： 戴眼镜，比较斯文 。
+指财运时： 有小金库 。
+指情感时： 还没有找到对象，两人之间有秘密，暗恋，地下情，对象神秘让人难以捉摸 。
+建议牌时： 谨慎行事，静待事件揭晓，多做调研，多做功课，多学习 。
+指物品时： 书籍及纸张物品，电子书籍文件 。
+指疾病时： 大脑与认知系统，脑部创伤 。
+指地点时： 学校，补习班，图书馆，书房，档案柜 。
+指工作时： 教育写作者，出版业，书店，图书馆人员，会计师 。
+指性格时： 有智慧的，神秘，内向，爱学习 。"""),
+        Card(27, "letter", "信件", "中性", """中性牌
+代表着 任何纸质的信，发票， 支票，报纸，便笺条，账单 。 牌性 指人物时： 瘦，身材单薄 。
+指财运时： 现金收入 。
+指情感时： 与对方的信息来往，婚姻证书 。
+建议牌时： 多沟通，写下来 。
+指物品时： 纸制品，文字讯息，像纸一样的东西 。
+指疾病时： 手部疾病 。
+指地点时： 与通讯相关的，纸制品相关 。
+指工作时： 邮政，报社，造纸业，内勤，文学工作者 。
+指性格时： 善于沟通，守秘密 。"""),
+        Card(28, "man", "男人", "中性", """中性牌
+代表着 男性，丈夫，阳性 。 牌性 指人物时： 一个男人 。
+指财运时： 经济状况与男人有关 。
+指情感时： 一个男人（男人问卜自己或者是女问男） 。
+建议牌时： 注意某个男性，多运用阳性能量 。
+指物品时： 男性用品 。
+指疾病时： 男性生殖器 。
+指地点时： 男性出没多的地方。 指工作时： 水电工，消防员，赛车手，工作中受男性影响 。
+指性格时： 阳刚，父亲特质 。"""),
+        Card(29, "woman", "女人", "中性", """中性牌
+代表着 女性，阴性，妻子 。 牌性 指人物时： 女人 。
+指财运时： 财务状况与女人有关 。
+指情感时： 女人 。
+建议牌时： 用感情，感性些 。
+指物品时： 女性用品 。
+指疾病时： 妇科疾病 。
+指地点时： 女性放东西的地方 。
+指工作时： 受女人影响 。
+指性格时： 阴柔，母性特质 。"""),
+        Card(30, "lilies", "百合", "中性", """中性牌
+代表着 老年，漫长是时间，冷静的，被动的，长期治疗，疗愈，自然疗法，经验性的 。 牌性 指人物时： 灰白相间的头发，比较老成 。
+指财运时： 长期投资，退休金，很久才能收回 。
+指情感时： 被动且漫长，专一忠诚，保守顾家，爱情长跑 。
+建议牌时： 贞洁 。
+指物品时： 老人相关，性用品，白色与寒冷相关 。
+指疾病时： 性器官，衰老相关，家庭相关（遗传病） 。
+指地点时： 古老的地点，寒冷地区 。
+指工作时： 历史悠久的老牌企业，稳定的工作，护工，社会福利性工作 。
+指性格时： 成熟的，性格温和，智慧的 。"""),
+        Card(31, "sun", "太阳", "", """积极 牌
+代表着 成功的，积极地， 胜利，温暖 。 牌性 指人物时： 皮肤黝黑 。
+指财运时： 很会赚钱，财务状况良好 。
+指情感时： 温暖，正向，激情，艳遇，追求成功 。
+建议牌时： 抱有积极的心态，多些自信 。
+指物品时： 发光相关，高温相关 。
+指疾病时： 整体的活力与能量指数，中暑，过劳 。
+指地点时： 炎热的地方 。
+指工作时： 电力能源行业，头部企业 。
+指性格时： 自信的，有活力的，以自我为中心 。"""),
+        Card(32, "moon", "月亮", "", """积极 牌
+代表着 乐观的结果，积极的发展，吸引力，被认可，创新，艺术 。 牌性 指人物时： 古典美，皮肤白，阴柔之美 。
+指财运时： 不稳定的收入 。
+指情感时： 甜蜜，浪漫，恋爱初期，朦胧美 。
+建议牌时： 提升知名度，多点想象力，打扮时尚些 。
+指物品时： 与月亮相关，生理周期相关 。
+指疾病时： 雌激素，例假不正常 。
+指地点时： 夜间开放的场所，睡觉的场所 。
+指工作时： 明星，网红，心理师，助眠师，灵性从业者 。
+指性格时： 情绪化，母爱气质，直觉强 。"""),
+        Card(33, "key", "钥匙", "", """积极 牌
+代表着 肯定的答案，积极地成功 / 结果，解决问题，关键点，重要的核心 。 牌性 指人物时： 关键人物，身材精瘦 。
+指财运时： 很好的注意能带来收入 。
+指情感时： 非常重要的关系，业力吸引关系，灵魂伴侣，打开心扉、畅谈 。
+建议牌时： 抓重点，找关键，按这个方向去做 。
+指物品时： 钥匙相关的物品 。
+指疾病时： 维生素，微量元素缺失 。
+指地点时： 与琐有关，存放钥匙的地方 。
+指工作时： 锁匠，安保人员，狱警 。
+指性格时： 果断的，潜力股，自信 。"""),
+        Card(34, "fish", "鱼", "中性", """中性牌
+代表着 现金，自由的，丰盛的，流动的，自由收入，金钱，日出日落 。 牌性 指人物时： 有魅力的，皮肤深色，大手大脚，对金钱观念不强 。
+指财运时： 挣得多花的多，存不下钱，收入丰盛，资源丰盛 。
+指情感时： 关系公开，顺畅，彼此不限制，开放式恋爱关系 。
+建议牌时： 给彼此一些空间，独立，顺其自然的发生 。
+指物品时： 鱼相关的物品，液体 。
+指疾病时： 泌尿系统，男性生殖系统问题 。
+指地点时： 水相关的，商业相关的地 。
+指工作时： 渔业从业者，商业相关的职业，独立自主的工作，工作自由度高 。
+指性格时： 贪婪，逃避，随波逐流 。"""),
+        Card(35, "anchor", "锚", "中性", """中性牌
+代表着 稳定，持久，稳固的，项目时间长，目标达成 。 牌性 指人物时： 身形厚重壮实，肌肉男，屁股大，骨架大 。
+指财运时： 稳定的收入 。
+指情感时： 安全可靠的关系，信心和承诺 。
+建议牌时： 坚持住，稳定下来，保守些。 
+指物品时： 吊坠，钩子，哑铃，秤砣 。
+指疾病时： 臀部，骨盆和尾椎骨的问题 。
+指地点时： 海滩，港口，船舶公司 。
+指工作时： 海洋相关的工作，铁饭碗，钢铁业 。
+指性格时： 可靠的，事业心强，有安全感 。"""),
+        Card(36, "cross", "十字架", "", """消极 牌
+代表着 悲伤，受苦，后悔，业力，考研，负担，倍感痛苦，折磨负担，疲惫，忍耐 。 牌性 指人物时： 疲惫没有精神，手长脚长，纤细苗条 。
+指财运时： 有麻烦，拖欠，没有收益，负债，漫长的麻烦 。
+指情感时： 在一起很痛苦，分手（即使分手一时也不能解脱） 。
+建议牌时： 痛苦折磨，寻找信仰，精神寄托 。
+指物品时： 十字架物品，宗教用品 。
+指疾病时： 心理上的，疼痛，精力耗竭 。
+指地点时： 宗教场所，红十字会，救助中心 。
+指工作时： 宗教相关的，主考官，面试官，救援队 。
+指性格时： 责任感强，有牺牲精神，有信仰 。"""),
     )
 
-    data class Spread(val key: String, val name: String, val positions: List<String>)
-
-    data class GridDistance(val card: Card, val distance: Int, val relationship: String)
-
-    data class CrossAnalysis(
-        val centerCard: Card,
-        val topCard: Card, val bottomCard: Card, val leftCard: Card, val rightCard: Card,
-        val diagonal: Map<String, Card>,
-        val distances: List<GridDistance>,
-        val summary: String
+    val COMBOS: List<Combo> = listOf(
+        Combo("骑士", "鱼", """有跑肚拉稀的意思"""),
+        Combo("小鸟", "树", """灵魂伴侣"""),
+        Combo("鞭子", "小鸟", """有吵架的意思"""),
+        Combo("小孩", "镰刀", """打疫苗"""),
+        Combo("鞭子", "花束", """性体验美好"""),
+        Combo("熊", "棺材", """关系非常差，无法摆脱"""),
+        Combo("鞭子", "十字架", """互虐"""),
+        Combo("熊", "乌云", """暴饮暴食"""),
+        Combo("鞭子", "棺材", """反复去医院"""),
+        Combo("星星", "镰刀", """断网"""),
+        Combo("鞭子", "蛇", """性工作者"""),
+        Combo("星星", "棺材", """环境很窒息，忍受不了"""),
+        Combo("骑士", "房子", """介绍对象"""),
+        Combo("房子", "鹳", """搬家"""),
+        Combo("小鸟", "房子", """家人会讨论情感问题"""),
+        Combo("鹳", "狗", """女方出轨"""),
+        Combo("书", "蛇", """男方有暧昧"""),
+        Combo("塔", "树", """医院"""),
+        Combo("蛇", "小鸟", """撩骚"""),
+        Combo("塔", "山", """监狱"""),
+        Combo("塔", "棺材", """监狱"""),
+        Combo("塔", "书", """学校"""),
+        Combo("戒指", "塔", """民政局、教堂或大型婚庆公司"""),
+        Combo("塔", "小孩", """幼儿园"""),
+        Combo("花园", "蛇", """免疫系统有问题"""),
+        Combo("熊", "塔", """银行"""),
+        Combo("鱼", "塔", """金融行业"""),
+        Combo("花园", "太阳", """明星"""),
+        Combo("山", "鱼", """现金流出问题"""),
+        Combo("山", "熊", """财务出问题"""),
+        Combo("十字路口", "鹳", """出轨"""),
+        Combo("十字路口", "花园", """不忠诚"""),
+        Combo("心", "狗", """志愿者"""),
+        Combo("书", "鞭子", """重新复习"""),
+        Combo("书", "心", """暗恋"""),
+        Combo("心", "信件", """情书"""),
+        Combo("信件", "戒指", """婚礼请柬"""),
+        Combo("熊", "信件", """账单"""),
+        Combo("信件", "塔", """保险"""),
+        Combo("信件", "鞭子", """腱鞘炎"""),
+        Combo("信件", "花园", """宴会或聚餐邀请"""),
+        Combo("百合", "鞭子", """冷暴力"""),
+        Combo("百合", "镰刀", """冷暴力"""),
+        Combo("太阳", "鞭子", """上火"""),
+        Combo("鱼", "鞭子", """酗酒"""),
+        Combo("鱼", "心", """开放的关系"""),
+        Combo("锚", "乌云", """陷入无尽的混乱"""),
+        Combo("十字架", "戒指", """在一起也痛苦"""),
     )
 
-    data class Result(
-        val spreadKey: String,
-        val spreadName: String,
-        val cards: List<Drawn>,
-        val combinations: List<Combination>,
-        val layoutEvidence: List<String>
-    )
+    fun cardOf(id: String): Card? = CARDS.firstOrNull { it.id == id }
 
-    /** 36 张通行雷诺曼牌（牌号=牌序，唯一） */
-    val DECK: List<Card> = listOf(
-        Card(1, "骑士", listOf("消息", "到来", "进展"), "消息抵达，事情开始移动。"),
-        Card(2, "三叶草", listOf("机会", "短暂好运", "轻松"), "短期机会出现，宜快不宜拖。"),
-        Card(3, "船", listOf("远方", "变化", "出行"), "有距离、迁移或方向转换。"),
-        Card(4, "房子", listOf("家庭", "稳定", "根基"), "关注安全感、住所和基础条件。"),
-        Card(5, "树", listOf("成长", "健康", "长期"), "事情发展较慢，但有长期根系。"),
-        Card(6, "云", listOf("不明朗", "混乱", "遮蔽"), "信息不清，需要先辨别真假。"),
-        Card(7, "蛇", listOf("复杂", "诱惑", "迂回"), "关系或路径有绕行与隐藏动机。"),
-        Card(8, "棺材", listOf("结束", "停滞", "转折"), "旧阶段需要收尾，不能强行续命。"),
-        Card(9, "花束", listOf("喜悦", "礼物", "好感"), "有善意、邀请或被认可的机会。"),
-        Card(10, "镰刀", listOf("切断", "突发", "决断"), "快速分割或突然变化，需要果断。"),
-        Card(11, "鞭子", listOf("争执", "重复", "压力"), "反复拉扯，容易因沟通产生摩擦。"),
-        Card(12, "鸟", listOf("沟通", "焦虑", "讨论"), "消息频繁，但情绪也容易放大。"),
-        Card(13, "孩子", listOf("新开始", "单纯", "试探"), "事情尚早，适合从小步尝试。"),
-        Card(14, "狐狸", listOf("策略", "警惕", "工作"), "需要看清利益结构，避免被套路。"),
-        Card(15, "熊", listOf("力量", "资源", "保护"), "资源和权力是关键，也可能有人强势介入。"),
-        Card(16, "星星", listOf("希望", "愿景", "网络"), "目标感增强，远景或线上资源有帮助。"),
-        Card(17, "鹳", listOf("变化", "迁移", "改善"), "适合调整环境，局势有改善空间。"),
-        Card(18, "狗", listOf("忠诚", "朋友", "支持"), "可信任的人或长期关系会提供支持。"),
-        Card(19, "塔", listOf("机构", "隔离", "规则"), "制度、边界或距离感是重点。"),
-        Card(20, "花园", listOf("社交", "公开", "圈层"), "事情会进入公开场域或社交圈。"),
-        Card(21, "山", listOf("阻碍", "延迟", "困难"), "推进受阻，需要绕路或等待。"),
-        Card(22, "路", listOf("选择", "分岔", "决定"), "关键在选择路径，不能两头都要。"),
-        Card(23, "老鼠", listOf("消耗", "损失", "焦虑"), "小问题会持续消耗，需要止损。"),
-        Card(24, "心", listOf("感情", "喜欢", "热情"), "情感动机强，适合看真实心意。"),
-        Card(25, "戒指", listOf("承诺", "契约", "循环"), "关系、合同或重复模式成为主轴。"),
-        Card(26, "书", listOf("秘密", "知识", "未知"), "仍有未公开信息，需继续了解。"),
-        Card(27, "信", listOf("文本", "通知", "文件"), "书面消息、通知或证据很重要。"),
-        Card(28, "男士", listOf("男性", "主动方", "本人"), "男性角色或主动方成为焦点。"),
-        Card(29, "女士", listOf("女性", "接收方", "本人"), "女性角色或接收方成为焦点。"),
-        Card(30, "百合", listOf("成熟", "平和", "伦理"), "需要成熟处理，重视体面与长期安稳。"),
-        Card(31, "太阳", listOf("成功", "清晰", "能量"), "局势转明，推进条件增强。"),
-        Card(32, "月亮", listOf("情绪", "名声", "直觉"), "情绪和外界评价会影响判断。"),
-        Card(33, "钥匙", listOf("答案", "突破", "关键"), "关键条件出现，问题有解。"),
-        Card(34, "鱼", listOf("金钱", "流动", "资源"), "钱、资源和流动性是重点。"),
-        Card(35, "锚", listOf("稳定", "工作", "坚持"), "稳定和长期承诺能带来结果。"),
-        Card(36, "十字架", listOf("压力", "宿命感", "责任"), "责任较重，需要承担代价或接受现实。")
-    )
-
-    /** 8 种牌阵（key -> 名称 + 牌位序列） */
-    val SPREADS: List<Spread> = listOf(
-        Spread("single", "单牌线索", listOf("核心线索")),
-        Spread("three", "三牌事件线", listOf("起因", "现状", "走向")),
-        Spread("five", "五牌十字阵", listOf("过去背景", "当前处境", "隐藏因素", "外在助力", "最终走向")),
-        Spread("relationship", "关系牌阵", listOf("你的状态", "对方状态", "关系纽带", "隐藏因素", "后续走向")),
-        Spread("decision", "选择牌阵", listOf("当前处境", "选择A", "选择A走向", "选择B", "选择B走向", "关键建议")),
-        Spread("nine", "九宫牌阵", listOf("左上", "上方", "右上", "左侧", "核心", "右侧", "左下", "下方", "右下")),
-        Spread("element", "元素牌阵", listOf("火（行动/能量）", "水（情感/直觉）", "风（思维/沟通）", "土（物质/根基）")),
-        Spread("grandTableau", "大桌牌阵", (1..36).map { "第${it}宫（${DECK[it - 1].name}宫）" })
-    )
-
-    fun spreadOf(key: String): Spread = SPREADS.firstOrNull { it.key == key } ?: SPREADS.first()
-
-    /** 固定两牌组合（含先后语义，反向查表时按 DIRECTIONAL 过滤） */
-    val FIXED_COMBINATIONS: Map<String, String> = mapOf(
-        "骑士+心" to "消息带来感情进展",
-        "心+戒指" to "感情的承诺或婚约",
-        "心+花束" to "被人喜欢或表白",
-        "心+百合" to "成熟的感情关系",
-        "戒指+花束" to "订婚或喜讯",
-        "戒指+房子" to "家庭契约/购房",
-        "花束+花园" to "社交上受到欢迎",
-        "房子+锚" to "稳定安家",
-        "锚+星星" to "目标明确并趋于稳定",
-        "星星+月亮" to "直觉准确的时期",
-        "月亮+太阳" to "从迷茫走向清晰",
-        "蛇+狐狸" to "欺骗与策略",
-        "云+蛇" to "隐藏在迷雾中的欺骗",
-        "棺材+十字架" to "沉重的结束与考验",
-        "镰刀+棺材" to "突然的结束/切割",
-        "老鼠+十字架" to "消耗性的压力",
-        "鱼+星星" to "通过网络/远程获利",
-        "鱼+船" to "跨国或远距离财运",
-        "船+鹳" to "改善环境的搬迁",
-        "书+信" to "秘密文件或消息",
-        "钥匙+心" to "关键的情感答案",
-        "狗+花束" to "朋友的善意",
-        "孩子+房子" to "家庭添丁",
-        "塔+山" to "制度性阻碍",
-        "路+十字架" to "两难选择",
-        "鸟+蛇" to "流言蜚语",
-        "鞭子+鸟" to "争吵与焦虑",
-        "熊+鱼" to "资源或资金充裕",
-        "树+心" to "深厚的感情基础"
-    )
-
-    private val DIRECTIONAL_KEYS = setOf("骑士+心", "月亮+太阳", "星星+月亮", "锚+星星", "船+鹳")
-
-    private fun fixedMeaning(first: String, second: String): String? {
-        FIXED_COMBINATIONS["$first+$second"]?.let { return it }
-        val reverse = "$second+$first"
-        return if (reverse in DIRECTIONAL_KEYS) null else FIXED_COMBINATIONS[reverse]
+    /** 任意两张牌无序命中组合表，按原版组合表顺序返回 */
+    fun combinationsOf(drawn: List<Card>): List<Combo> {
+        val names = drawn.map { it.name }.toSet()
+        return COMBOS.filter { it.first in names && it.second in names }
     }
 
-    private fun cardById(id: Int): Card? = DECK.firstOrNull { it.id == id }
-
-    /** 手工按牌号录入（1-36，不重复） */
-    fun cardsFromIds(ids: List<Int>): List<Card>? {
-        if (ids.size != ids.distinct().size) return null
-        return ids.map { cardById(it) ?: return null }
-    }
-
-    /** 洗牌抽取：Fisher-Yates，取前 n 张 */
-    fun shuffleDraw(n: Int, random: Random): List<Card> =
-        DECK.toMutableList().apply {
-            for (i in size - 1 downTo 1) {
-                val j = random.nextInt(i + 1)
-                val t = this[i]; this[i] = this[j]; this[j] = t
-            }
-        }.take(n.coerceAtMost(DECK.size))
-
-    /** 组合生成：网格牌阵取相邻牌，其余取牌序相邻 */
-    private fun buildCombinations(spreadKey: String, cards: List<Drawn>): List<Combination> {
-        data class PairCandidate(val first: Drawn, val second: Drawn, val relation: String,
-                                 val rowDistance: Int, val columnDistance: Int)
-        val candidates = if (spreadKey == "nine" || spreadKey == "grandTableau") {
-            val pairs = mutableListOf<PairCandidate>()
-            for (i in cards.indices) for (j in i + 1 until cards.size) {
-                val a = cards[i]; val b = cards[j]
-                val rd = kotlin.math.abs((a.row ?: 0) - (b.row ?: 0))
-                val cd = kotlin.math.abs((a.column ?: 0) - (b.column ?: 0))
-                if (rd <= 1 && cd <= 1 && !(rd == 0 && cd == 0)) {
-                    val rel = if (rd == 0) "横向相邻" else if (cd == 0) "纵向相邻" else "对角相邻"
-                    pairs.add(PairCandidate(a, b, rel, rd, cd))
-                }
-            }
-            pairs
-        } else {
-            cards.drop(1).mapIndexed { idx, second ->
-                PairCandidate(cards[idx], second, "牌序相邻", 0, 0)
-            }.filterNot {
-                spreadKey == "decision" && it.first.position == "选择A走向" && it.second.position == "选择B"
-            }
+    fun renderFace(spread: Spread, drawn: List<Card>, combos: List<Combo>): String {
+        val sb = StringBuilder()
+        sb.append("牌阵：").append(spread.title).append('\n')
+        sb.append("牌面：").append(drawn.joinToString("、") { "${it.number}${it.name}" }).append('\n')
+        if (combos.isNotEmpty()) {
+            sb.append('\n').append("牌面组合\n")
+            combos.forEach { sb.append(it.first).append("＋").append(it.second).append("：").append(it.meaning).append('\n') }
         }
-        val out = mutableListOf<Combination>()
-        candidates.forEach { c ->
-            val fm = fixedMeaning(c.first.card.name, c.second.card.name)
-            val personNeighbor = spreadKey == "grandTableau" &&
-                (c.first.card.name in setOf("男士", "女士") || c.second.card.name in setOf("男士", "女士"))
-            if (spreadKey == "grandTableau" && fm == null && !personNeighbor) return@forEach
-            val kw1 = c.first.card.keywords.take(2).joinToString("、")
-            val kw2 = c.second.card.keywords.take(2).joinToString("、")
-            val cleanFirst = c.first.card.meaning.trimEnd('。', '！', '？')
-            val meaning = fm ?: if (c.relation == "牌序相邻") {
-                if (spreadKey == "three")
-                    "${c.first.position}${c.first.card.name}的“${kw1}”与${c.second.position}${c.second.card.name}的“${kw2}”前后相接，先按${cleanFirst}，再看${c.second.card.meaning}"
-                else
-                    "${c.first.position}${c.first.card.name}（${kw1}）与${c.second.position}${c.second.card.name}（${kw2}）是牌序相邻的两组线索，可按各自牌位并读"
-            } else {
-                "${c.first.position}${c.first.card.name}与${c.second.position}${c.second.card.name}为${c.relation}，互参“${kw1}”与“${kw2}”两组线索"
-            }
-            out.add(Combination(
-                c.first.card.name, c.second.card.name, c.first.position, c.second.position,
-                c.relation, c.rowDistance, c.columnDistance, meaning,
-                if (fm != null) "固定组合" else "相邻牌义合读"
-            ))
-        }
-        return out
-    }
-
-    /** 布局证据（九宫十字 + 大桌近身牌/归宫） */
-    private fun buildLayoutEvidence(spreadKey: String, cards: List<Drawn>): List<String> {
-        val out = mutableListOf<String>()
-        if (spreadKey == "nine" && cards.size == 9) {
-            out.add("中心牌${cards[4].card.name}是九宫主轴；上排为背景与思考，中排为当下，下排为落地走向")
-            out.add("横向：${cards.subList(3, 6).joinToString("→") { it.card.name }}；纵向：${listOf(cards[1], cards[4], cards[7]).joinToString("→") { it.card.name }}")
-            out.add("对角线：${listOf(cards[0], cards[4], cards[8]).joinToString("→") { it.card.name }}；${listOf(cards[2], cards[4], cards[6]).joinToString("→") { it.card.name }}")
-        }
-        if (spreadKey == "grandTableau") {
-            listOf("男士", "女士").forEach { name ->
-                val idx = cards.indexOfFirst { it.card.name == name }
-                if (idx < 0) return@forEach
-                val c = cards[idx]
-                val near = cards.filter { o ->
-                    val rd = kotlin.math.abs((o.row ?: 0) - (c.row ?: 0))
-                    val cd = kotlin.math.abs((o.column ?: 0) - (c.column ?: 0))
-                    rd <= 1 && cd <= 1 && rd + cd > 0
-                }
-                out.add("${name}落第${idx + 1}宫（${c.house}宫，第${c.row}排第${c.column}列）；近身牌${near.joinToString("、") { it.card.name }}")
-            }
-            val homes = cards.filter { it.house == it.card.name }
-            if (homes.isNotEmpty()) out.add("归宫牌：${homes.joinToString("、") { "${it.card.name}回到本宫" }}")
-        }
-        return out
-    }
-
-    /** 由逐张抽取的 [0,1) 样本序列还原取牌（对应 mingyu resolveInteractiveLenormandCards + secureRandomIndexSample）。
-     * 每个样本从当前剩余牌中按 floor(sample * remaining.size) 取一张并移除，保证不重复。 */
-    fun revealSamples(spreadKey: String, samples: List<Double>): List<Card> {
-        val spread = spreadOf(spreadKey)
-        if (samples.size > spread.positions.size)
-            throw IllegalArgumentException("${spread.name}最多抽取${spread.positions.size}张牌")
-        val remaining = DECK.toMutableList()
-        return samples.map { s ->
-            if (!s.isFinite() || s < 0.0 || s >= 1.0)
-                throw IllegalArgumentException("抽牌随机样本无效")
-            val idx = (s * remaining.size).toInt().coerceIn(0, remaining.size - 1)
-            remaining.removeAt(idx)
-        }
-    }
-
-    /** 生成一张逐张抽取的样本（对应 mingyu secureRandomIndexSample，无偏索引转 [0,1)）。 */
-    fun nextSample(remainingCount: Int, random: Random = Random): Double {
-        val n = remainingCount.coerceAtLeast(1)
-        return (random.nextInt(n) + 0.5) / n
-    }
-
-    /** 逐张点抽完成后，按样本还原完整牌阵结果。 */
-    fun drawFromSamples(spreadKey: String, samples: List<Double>): Result {
-        val spread = spreadOf(spreadKey)
-        if (samples.size != spread.positions.size)
-            throw IllegalArgumentException("${spread.name}需要逐张抽取${spread.positions.size}张牌")
-        return assemble(spread, revealSamples(spreadKey, samples))
-    }
-
-    /** 组装牌阵结果（随机 / 手录 / 逐张点抽共用） */
-    private fun assemble(spread: Spread, picked: List<Card>): Result {
-        val key = spread.key
-        val columns = if (key == "grandTableau") 9 else if (key == "nine") 3 else 0
-        val cards = picked.mapIndexed { i, card ->
-            Drawn(
-                card = card,
-                position = spread.positions[i],
-                house = if (key == "grandTableau") DECK[i].name else null,
-                row = if (columns > 0) i / columns + 1 else null,
-                column = if (columns > 0) i % columns + 1 else null
-            )
-        }
-        return Result(
-            key, spread.name, cards,
-            buildCombinations(key, cards),
-            buildLayoutEvidence(key, cards)
-        )
-    }
-
-    /** 抽牌主入口：random=随机洗牌，manualIds=按牌号手录 */
-    fun draw(spreadKey: String, random: Random = Random, manualIds: List<Int>? = null): Result {
-        val spread = spreadOf(spreadKey)
-        val picked = if (manualIds != null) cardsFromIds(manualIds)
-            ?: throw IllegalArgumentException("手工录入牌号无效或重复")
-        else shuffleDraw(spread.positions.size, random)
-        if (picked.size != spread.positions.size)
-            throw IllegalArgumentException("${spread.name}需要${spread.positions.size}张牌")
-        return assemble(spread, picked)
-    }
-
-    /** 九宫十字距离分析（3x3，中心为第 5 张） */
-    fun analyzeNineGrid(cards: List<Card>): CrossAnalysis? {
-        if (cards.size != 9) return null
-        val grid = listOf(
-            cards[0] to (0 to 0), cards[1] to (0 to 1), cards[2] to (0 to 2),
-            cards[3] to (1 to 0), cards[4] to (1 to 1), cards[5] to (1 to 2),
-            cards[6] to (2 to 0), cards[7] to (2 to 1), cards[8] to (2 to 2)
-        )
-        val distances = grid.filter { it.second != (1 to 1) }.map { (card, rc) ->
-            val d = kotlin.math.abs(rc.first - 1) + kotlin.math.abs(rc.second - 1)
-            GridDistance(card, d, if (d == 1) "紧邻" else if (d == 2) "近距" else "远距")
-        }.sortedBy { it.distance }
-        val center = cards[4]
-        val cross = "核心「${center.name}」：上「${cards[1].name}」下「${cards[7].name}」左「${cards[3].name}」右「${cards[5].name}」"
-        return CrossAnalysis(
-            center, cards[1], cards[7], cards[3], cards[5],
-            mapOf("左上" to cards[0], "右上" to cards[2], "左下" to cards[6], "右下" to cards[8]),
-            distances,
-            "【九宫十字】$cross；紧邻牌：${distances.filter { it.relationship == "紧邻" }.joinToString("、") { it.card.name }}"
-        )
-    }
-
-    /** 牌面技术底稿（复制给 AI 断） */
-    fun render(result: Result, question: String? = null): String = buildString {
-        if (!question.isNullOrBlank()) append("【所问】$question\n")
-        append("【牌阵】${result.spreadName}\n\n")
-        result.cards.forEach { d ->
-            append("── ${d.position} ──\n")
-            append("  #${d.card.id} ${d.card.name} [${d.card.keywords.joinToString("、")}]\n")
-            append("  ${d.card.meaning}\n")
-            if (d.house != null) append("  落${d.house}宫")
-            if (d.row != null && d.column != null) append(" · 第${d.row}排第${d.column}列")
-            if (d.house != null || (d.row != null && d.column != null)) append("\n")
-        }
-        if (result.layoutEvidence.isNotEmpty()) {
-            append("\n── 布局证据 ──\n")
-            result.layoutEvidence.forEach { append("  $it\n") }
-        }
-        if (result.spreadKey == "nine") {
-            analyzeNineGrid(result.cards.map { it.card })?.let { append("\n${it.summary}\n") }
-        }
-        if (result.combinations.isNotEmpty()) {
-            append("\n── 两牌组合（${result.combinations.size}）──\n")
-            result.combinations.forEach { c ->
-                append("  ${c.card1}+${c.card2}（${c.relation}｜${c.source}）：${c.meaning}\n")
-            }
-        }
-        append("\n※ 36 张通行雷诺曼牌序，牌义为传统关键词底稿；请结合牌位、相邻与九宫距离综合解读。")
-    }
-
-    /** 把结果编码为 extras 字符串，供 UI 还原牌面（分隔符 ; | # 规避牌名内的标点） */
-    fun encode(result: Result): String = buildString {
-        append(result.spreadKey).append('#').append(result.spreadName).append('|')
-        append(result.cards.joinToString("|") { d ->
-            listOf(d.card.id.toString(), d.card.name, d.position,
-                d.house ?: "", (d.row ?: 0).toString(), (d.column ?: 0).toString(),
-                d.card.keywords.joinToString("、"), d.card.meaning).joinToString(";")
-        }).append('|')
-        append(result.combinations.joinToString("|") { c ->
-            listOf(c.card1, c.card2, c.position1, c.position2, c.relation,
-                c.rowDistance.toString(), c.columnDistance.toString(), c.meaning, c.source)
-                .joinToString(";")
-        })
-    }
-
-    data class Decoded(val spreadKey: String, val spreadName: String,
-                       val cards: List<Drawn>, val combinations: List<Combination>)
-
-    fun decode(raw: String?): Decoded? {
-        if (raw.isNullOrBlank()) return null
-        return try {
-            val seg = raw.split('|', limit = 3)
-            if (seg.size < 2) return null
-            val head = seg[0].split('#', limit = 2)
-            val cards = if (seg[1].isBlank()) emptyList() else seg[1].split('|').mapNotNull { s ->
-                val p = s.split(';')
-                if (p.size < 8) return@mapNotNull null
-                Drawn(
-                    Card(p[0].toInt(), p[1], p[6].split("、").filter { it.isNotEmpty() }, p[7]),
-                    p[2], p[3].ifEmpty { null },
-                    p[4].toIntOrNull()?.takeIf { it > 0 }, p[5].toIntOrNull()?.takeIf { it > 0 }
-                )
-            }
-            val combos = if (seg.size < 3 || seg[2].isBlank()) emptyList() else seg[2].split('|').mapNotNull { s ->
-                val p = s.split(';')
-                if (p.size < 9) return@mapNotNull null
-                Combination(p[0], p[1], p[2], p[3], p[4],
-                    p[5].toIntOrNull() ?: 0, p[6].toIntOrNull() ?: 0, p[7], p[8])
-            }
-            Decoded(head[0], head.getOrNull(1) ?: "", cards, combos)
-        } catch (e: Exception) { null }
+        return sb.toString().trimEnd()
     }
 }

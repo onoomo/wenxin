@@ -18,7 +18,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -27,6 +27,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontFamily
@@ -38,11 +39,12 @@ import androidx.compose.ui.window.Dialog
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.engine.jishiyu.Qiduweng
 import com.fortune.stall.engine.jishiyu.QiduwengData
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 
-/** 戚都翁专用起卦页：日期时间 → 体用五星盘 + 占断口诀 */
+/** 戚都翁专用起卦页：单页表单 + 同页体用五星盘 + 占断口诀（与五行占一致） */
 @Composable
 fun QiduwengCastScreen(db: FortuneDb, onBack: () -> Unit) {
     val ctx = LocalContext.current
@@ -50,28 +52,60 @@ fun QiduwengCastScreen(db: FortuneDb, onBack: () -> Unit) {
     var dtText by remember { mutableStateOf(LocalDateTime.now().format(dtFmt)) }
     var showDate by remember { mutableStateOf(false) }
     var result by remember { mutableStateOf<Qiduweng.Result?>(null) }
+    var castDt by remember { mutableStateOf(LocalDateTime.now()) }
     var question by remember { mutableStateOf("") }
 
-    if (result != null) {
-        QiduwengDetailScreen(result!!, question, onBack)
-        return
-    }
+    Box(Modifier.fillMaxSize()) {
+        Backdrop(Modifier.fillMaxSize())
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
+            Spacer(Modifier.height(25.dp))
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(38.dp).clip(RoundedCornerShape(10.dp))
+                    .background(Brush.linearGradient(listOf(Color(0xFFC0532B), Color(0xFFD4703E))))
+                    .clickable { onBack() }, contentAlignment = Alignment.Center) {
+                    Text("‹", color = Color.White, fontSize = 24.sp)
+                }
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("戚 都 翁", color = AppColors.Paper, fontSize = 19.sp,
+                        fontFamily = FontFamily.Serif, letterSpacing = 3.sp)
+                    Text("体用五星 · 占断口诀", color = AppColors.Muted, fontSize = 10.sp,
+                        modifier = Modifier.padding(top = 2.dp))
+                }
+            }
+            Spacer(Modifier.height(6.dp))
+            Box(Modifier.width(42.dp).height(3.dp).background(Color(0xFFB0392E)))
 
-    JiDialogShell(title = "戚 都 翁 排 盘", onBack = onBack, onCast = {
-        try {
-            val dt = LocalDateTime.parse(dtText.trim(), dtFmt)
-            val rr = Qiduweng.paipan(dt)
-            val id = db.insert(dt.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")),
-                question, "qiduweng", "戚都翁", qdFaceText(rr, question), rr.ju)
-            Toast.makeText(ctx, "已存入存档 · 卦账 #$id", Toast.LENGTH_SHORT).show()
-            result = rr
-        } catch (e: Exception) {
-            Toast.makeText(ctx, "排盘失败：${e.message}", Toast.LENGTH_SHORT).show()
+            Spacer(Modifier.height(18.dp))
+            Column(
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp))
+                    .background(JiForm.WHITE).padding(horizontal = 18.dp, vertical = 16.dp)
+            ) {
+                JiRow("起课时间：") { JiDateInput(dtText, { showDate = true }, Modifier.fillMaxWidth()) }
+                Spacer(Modifier.height(12.dp))
+                JiRow("预测事项：") { JiInput(question, { question = it.take(30) }, "输入预测事项（选填）", Modifier.fillMaxWidth()) }
+                Spacer(Modifier.height(16.dp))
+                Box(Modifier.fillMaxWidth().height(46.dp).clip(RoundedCornerShape(24.dp))
+                    .background(JiForm.RED).clickable {
+                        try {
+                            val dt = LocalDateTime.parse(dtText.trim(), dtFmt)
+                            castDt = dt
+                            result = Qiduweng.paipan(dt)
+                        } catch (e: Exception) {
+                            Toast.makeText(ctx, "排盘失败：${e.message}", Toast.LENGTH_SHORT).show()
+                        }
+                    }, contentAlignment = Alignment.Center) {
+                    Text("排 盘", color = Color.White, fontSize = 16.sp,
+                        fontWeight = FontWeight.Bold, letterSpacing = 2.sp)
+                }
+            }
+
+            result?.let { r ->
+                Spacer(Modifier.height(18.dp))
+                QdResultBody(db, r, question, castDt, onReset = { result = null })
+            }
+            Spacer(Modifier.height(40.dp))
         }
-    }) {
-        JiRow("起课时间：") { JiDateInput(dtText, { showDate = true }, Modifier.fillMaxWidth()) }
-        Spacer(Modifier.height(12.dp))
-        JiRow("预测事项：") { JiInput(question, { question = it.take(30) }, "输入预测事项（选填）", Modifier.fillMaxWidth()) }
     }
     if (showDate) JiDateTimeDialog(
         initial = try { LocalDateTime.parse(dtText.trim(), dtFmt) } catch (e: Exception) { LocalDateTime.now() },
@@ -95,16 +129,17 @@ internal fun BoardNavBar(title: String, onBack: () -> Unit) {
 }
 
 @Composable
-private fun QiduwengDetailScreen(r: Qiduweng.Result, question: String, onBack: () -> Unit) {
+private fun QdResultBody(
+    db: FortuneDb, r: Qiduweng.Result, question: String, dt: LocalDateTime,
+    onReset: () -> Unit
+) {
     var info by remember { mutableStateOf<String?>(null) }
     var caseIdx by remember { mutableStateOf(0) }
     val caseKeys = QiduwengData.CASES.keys.toList()
 
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).background(Color(0xFFF5F5F5))) {
-        BoardNavBar("戚都翁", onBack)
-
+    Column(Modifier.fillMaxWidth()) {
         // 信息表：事项/起局/日期/节气 —— 灰蓝标签 + 内容
-        Column(Modifier.fillMaxWidth().background(Color.White)) {
+        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color.White)) {
             QdInfoLine("事项", question.ifEmpty { "输入预测事项" }, valueGray = question.isEmpty())
             QdInfoLine("起局", r.ju)
             QdInfoLine("日期", r.date)
@@ -174,7 +209,20 @@ private fun QiduwengDetailScreen(r: Qiduweng.Result, question: String, onBack: (
         // 占断口诀卡
         QdCaseCard(caseKeys, caseIdx, { caseIdx = it })
         Spacer(Modifier.height(16.dp))
-        com.fortune.stall.ui.components.ResultActionBar(faceText = qdFaceText(r, question))
+        com.fortune.stall.ui.components.ResultActionBar(
+            faceText = qdFaceText(r, question),
+            onSave = {
+                db.insert(dt.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")),
+                    question, "qiduweng", "戚都翁", qdFaceText(r, question), r.ju)
+            }
+        )
+        Spacer(Modifier.height(10.dp))
+        Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp))
+            .background(Color(0xFFFBF8F1)).border(1.dp, Color(0x886B6258), RoundedCornerShape(10.dp))
+            .clickable { onReset() }.padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
+            Text("重新排盘", color = Color(0xFFA8843E), fontSize = 13.sp,
+                fontFamily = FontFamily.Serif)
+        }
         Spacer(Modifier.height(24.dp))
     }
 
@@ -223,19 +271,6 @@ private fun qdFaceText(r: Qiduweng.Result, question: String) = buildString {
     }
 }
 
-private fun buildWuxingInfo(wx: String): String = buildString {
-    QiduwengData.WUXING_INFO.forEach { (sec, m) ->
-        append(sec).append("：").append(m[wx] ?: "—").append("\n\n")
-    }
-}.trim()
-
-@Composable
-internal fun QdRow(label: String, value: String) {
-    Row(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
-        Text(label, color = AppColors.Muted, fontSize = 12.sp, modifier = Modifier.width(40.dp))
-        Text(value, color = QD_TEXT, fontSize = 13.sp)
-    }
-}
 
 /** 原版信息行：左侧灰蓝标签，右侧内容 */
 @Composable
@@ -259,59 +294,6 @@ private fun qdGanColor(g: String) = when (g) {
     "庚", "辛", "申", "酉" -> Color(0xFFFFA500)
     "壬", "癸", "亥", "子" -> Color(0xFF0074E4)
     else -> QD_TEXT
-}
-
-@Composable
-private fun QdRoleCard(modifier: Modifier, role: String, name: String, sub: String, state: String, color: Color, onClick: () -> Unit) {
-    Column(modifier.clip(RoundedCornerShape(10.dp)).background(BoardTheme.CARD)
-        .clickable(onClick = onClick).padding(9.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(role, color = AppColors.Muted, fontSize = 11.sp)
-        Spacer(Modifier.height(2.dp))
-        Text(name, color = color, fontSize = 19.sp, fontWeight = FontWeight.Bold)
-        Text(sub, color = AppColors.Muted, fontSize = 11.sp)
-        Spacer(Modifier.height(4.dp))
-        Box(Modifier.clip(RoundedCornerShape(14.dp)).background(color).padding(horizontal = 12.dp, vertical = 3.dp)) {
-            Text(state, color = Color.White, fontSize = 12.sp, fontWeight = FontWeight.Bold)
-        }
-    }
-}
-
-@Composable
-private fun QdStarPlate(r: Qiduweng.Result) {
-    // 按建寅顺序排成 4 行 3 列（寅卯辰/巳午未/申酉戌/亥子丑）
-    val order = Qiduweng.DIZHI_ORDER
-    val chunks = order.toList().chunked(3)
-    Column(Modifier.fillMaxWidth().padding(horizontal = 14.dp)
-        .clip(RoundedCornerShape(8.dp)).border(1.dp, Color(0xFFBBBBBB), RoundedCornerShape(8.dp))
-        .background(Color.White)) {
-        chunks.forEachIndexed { ri, row ->
-            Row(Modifier.fillMaxWidth()) {
-                row.forEachIndexed { ci, z ->
-                    val item = r.plate.find { it.zhi == z }
-                    val marks = buildString {
-                        if (item?.isMonth == true) append("月")
-                        if (item?.isDay == true) append("日")
-                        if (item?.isHour == true) append("时")
-                    }
-                    Column(Modifier.weight(1f).height(60.dp).padding(3.dp),
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.Center) {
-                        Text(z, color = AppColors.Muted, fontSize = 10.sp)
-                        Text(item?.starName ?: "", color = wxColor(item?.star ?: ""),
-                            fontSize = 16.sp, fontWeight = FontWeight.Bold)
-                        Text(marks, color = BoardTheme.RED, fontSize = 10.sp)
-                    }
-                    if (ci < 2) Box(Modifier.width(1.dp).height(60.dp).background(Color(0xFFDDDDDD)))
-                }
-            }
-            if (ri < chunks.size - 1) Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFFDDDDDD)))
-        }
-    }
-}
-
-private fun wxColor(wx: String) = when (wx) {
-    "木" -> BoardTheme.YEAR; "火" -> BoardTheme.MONTH; "金" -> BoardTheme.DAY
-    "水" -> BoardTheme.MING; else -> Color(0xFF7A6A3A)
 }
 
 @Composable
@@ -345,5 +327,4 @@ private fun QdCaseCard(keys: List<String>, idx: Int, onIdx: (Int) -> Unit) {
 
 private val QD_RED = Color(0xFFB0392E)
 
-internal val QD_BG = Color(0xFFF5F1E8)
 internal val QD_TEXT = Color(0xFF2A2620)

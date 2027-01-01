@@ -114,7 +114,7 @@ object DaoJiaLiuRen {
     private val DIZHI = LunarCalendar.DIZHI
     private val GANZHI60: List<String> = run {
         val gan = LunarCalendar.TIANGAN; val zhi = LunarCalendar.DIZHI
-        (0 until 60).map { gan[it % 10].toString() + zhi[it % 12] }
+        (0 until 60).map { gan[it % 10] + zhi[it % 12] }
     }
 
     private fun advance(start: Int, steps: Int): Int = ((start - 1 + steps - 1) % 6 + 6) % 6 + 1
@@ -122,10 +122,6 @@ object DaoJiaLiuRen {
     private val WUXING_OF_BRANCH = mapOf(
         "子" to "水", "丑" to "土", "寅" to "木", "卯" to "木", "辰" to "土", "巳" to "火",
         "午" to "火", "未" to "土", "申" to "金", "酉" to "金", "戌" to "土", "亥" to "水"
-    )
-    private val WUXING_OF_STEM = mapOf(
-        "甲" to "木", "乙" to "木", "丙" to "火", "丁" to "火", "戊" to "土",
-        "己" to "土", "庚" to "金", "辛" to "金", "壬" to "水", "癸" to "水"
     )
     private val SHENG = mapOf("木" to "火", "火" to "土", "土" to "金", "金" to "水", "水" to "木")
     private val KE = mapOf("木" to "土", "土" to "水", "水" to "火", "火" to "金", "金" to "木")

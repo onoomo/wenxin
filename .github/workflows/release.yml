@@ -32,7 +32,7 @@ jobs:
           echo "tag=v$VN" >> "$GITHUB_OUTPUT"
           echo "apkName=wenxin_v${VN}.apk" >> "$GITHUB_OUTPUT"
 
-      - name: 安装 Android SDK 36 平台与构建工具
+      - name: 安装 Android SDK 37 平台与构建工具
         run: |
           SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
           if [ ! -x "$SDKMANAGER" ]; then
@@ -40,7 +40,7 @@ jobs:
           fi
           echo "sdkmanager: $SDKMANAGER"
           yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
-          "$SDKMANAGER" "platforms;android-36" "build-tools;36.0.0"
+          "$SDKMANAGER" "platforms;android-37.0" "build-tools;37.0.0"
 
       - name: 赋予 gradlew 执行权限
         run: chmod +x gradlew
@@ -53,7 +53,7 @@ jobs:
           APK_NAME: ${{ steps.ver.outputs.apkName }}
         run: |
           cp app/build/outputs/apk/release/app-release.apk "$APK_NAME"
-          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$APK_NAME"
+          "$ANDROID_HOME/build-tools/37.0.0/apksigner" verify --print-certs "$APK_NAME"
 
       - name: 发布 GitHub Release
         uses: softprops/action-gh-release@v2

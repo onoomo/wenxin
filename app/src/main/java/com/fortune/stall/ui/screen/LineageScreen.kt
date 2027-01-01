@@ -1,6 +1,5 @@
 package com.fortune.stall.ui.screen
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
@@ -16,18 +15,16 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Brush
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 
 /** 一门传承：key 用于标识，glyph/eyebrow/title/desc 用于展示 */
@@ -39,10 +36,10 @@ data class Lineage(
     val desc: String
 )
 
-// 技能包资料里只有两套算法，各对应一门真实传承：
+// 内置两套算法，各对应一门真实传承：
 // 小六壬 —— 小六壬三宫断卦（君谦一脉理法 + 取象大全 + 道家小六壬 汇编而成）
 // 六爻   —— 传统纳甲筮法（京房纳甲，取通行传统规则整理）
-// 不虚构额外门派；每门只有资料里真实存在的这一项。
+// 不虚构额外门派；每门只有内置算法真实存在的这一项。
 private val XIAO_LINEAGES = listOf(
     Lineage("daojia", "道", "道 家 六 宫", "道家小六壬",
         "大安起月，月上起日，日上起时。六宫配天干地支、五星六神六亲，时宫为自身。移植自读爻观吉。"),
@@ -50,6 +47,8 @@ private val XIAO_LINEAGES = listOf(
         "掐指三宫，定位为先、象要活断。资料汇君谦一脉理法、取象大全、道家小六壬。"),
     Lineage("jiang", "江", "六 宫 排 盘", "江氏小六壬",
         "六宫排盘，九星、六神、六亲、地支并用，日时身宫同参。移植自江氏排盘器。"),
+    Lineage("jiang_adv", "高", "高 级 排 盘", "江氏小六壬(高级)",
+        "移植新小六壬 8.1.6.5：九星、六兽、六神、十二宫、建除、星宿、纳音、旺衰长生俱全，六宫格点开看详解。"),
     Lineage("sipan", "盘", "四 盘 小 六 壬", "四盘小六壬",
         "三传落宫、六宫全排。六亲六神五星气盛气弱并参，移植自易策盘四盘小六壬。")
 )
@@ -77,7 +76,7 @@ fun LineageScreen(
 ) {
     val lineages = lineagesFor(methodKey)
     Box(Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        Backdrop(Modifier.fillMaxSize())
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)
         ) {
@@ -98,15 +97,14 @@ private fun LineageRow(lin: Lineage, onClick: () -> Unit) {
     Row(
         modifier = Modifier.fillMaxWidth()
             .clip(RoundedCornerShape(14.dp))
-            .border(BorderStroke(1.dp, AppColors.GoldLine), RoundedCornerShape(14.dp))
-            .background(Brush.verticalGradient(listOf(Color(0xB8232330), Color(0xB81C1C22))))
+            .border(BorderStroke(1.dp, AppColors.BlueLine), RoundedCornerShape(14.dp))
             .clickable(onClick = onClick)
             .padding(15.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Box(
             Modifier.size(46.dp).clip(RoundedCornerShape(10.dp))
-                .border(BorderStroke(1.dp, AppColors.GoldLine), RoundedCornerShape(10.dp)),
+                .border(BorderStroke(1.dp, AppColors.BlueLine), RoundedCornerShape(10.dp)),
             contentAlignment = Alignment.Center
         ) {
             Text(lin.glyph, color = AppColors.Lantern, fontSize = 20.sp, fontFamily = FontFamily.Serif)

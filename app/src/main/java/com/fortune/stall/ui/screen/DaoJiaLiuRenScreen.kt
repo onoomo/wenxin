@@ -22,7 +22,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -42,7 +42,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.engine.DaoJiaLiuRen
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import com.fortune.stall.util.AiBridge
 import java.time.LocalDate
@@ -51,7 +51,6 @@ import java.time.LocalTime
 import java.time.format.DateTimeFormatter
 
 private val DJ_DT_FMT = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")
-private val DJ_BG = Color(0xFFF5F1E8)
 private val DJ_CARD = Color(0xFFFBF8F1)
 private val DJ_LINE = Color(0x33B89B6A)
 private val DJ_GOLD = Color(0xFFA8843E)
@@ -81,7 +80,7 @@ fun DaoJiaLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
     }
 
     Box(Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        Backdrop(Modifier.fillMaxSize())
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)
         ) {
@@ -108,11 +107,11 @@ fun DaoJiaLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
                 DJCard {
                     Text("预测事项", color = DJ_GOLD, fontSize = 13.sp, fontFamily = FontFamily.Serif)
                     Spacer(Modifier.height(8.dp))
-                    androidx.compose.material3.OutlinedTextField(
+                    com.fortune.stall.ui.components.OutlinedTextField(
                         value = question, onValueChange = { question = it.take(120) },
                         modifier = Modifier.fillMaxWidth(),
                         placeholder = { Text("输入你所问之事…", color = Color(0xFFAAA39A), fontSize = 13.sp) },
-                        colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+                        colors = com.fortune.stall.ui.components.OutlinedTextFieldDefaults.colors(
                             focusedContainerColor = Color(0xFFFFFFFF), unfocusedContainerColor = Color(0xFFFFFFFF),
                             focusedTextColor = Color(0xFF3A3226), unfocusedTextColor = Color(0xFF3A3226),
                             cursorColor = DJ_GOLD, focusedBorderColor = DJ_GOLD, unfocusedBorderColor = DJ_LINE
@@ -171,12 +170,12 @@ fun DaoJiaLiuRenScreen(db: FortuneDb, onBack: () -> Unit) {
                         1 -> {
                             Text("输入数字（1-999）", color = DJ_GOLD, fontSize = 12.sp)
                             Spacer(Modifier.height(8.dp))
-                            androidx.compose.material3.OutlinedTextField(
+                            com.fortune.stall.ui.components.OutlinedTextField(
                                 value = numberText,
                                 onValueChange = { if (it.all { c -> c.isDigit() }) numberText = it.take(3) },
                                 modifier = Modifier.fillMaxWidth(),
                                 placeholder = { Text("如 168", color = Color(0xFFAAA39A)) },
-                                colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(
+                                colors = com.fortune.stall.ui.components.OutlinedTextFieldDefaults.colors(
                                     focusedContainerColor = Color(0xFFFFFFFF), unfocusedContainerColor = Color(0xFFFFFFFF),
                                     focusedTextColor = Color(0xFF3A3226), unfocusedTextColor = Color(0xFF3A3226),
                                     cursorColor = DJ_GOLD, focusedBorderColor = DJ_GOLD, unfocusedBorderColor = DJ_LINE
@@ -248,7 +247,6 @@ private fun DJResult(
     c: DaoJiaLiuRen.Chart, question: String, method: Int, expanded: Int?, onExpand: (Int) -> Unit
 ) {
     // 时宫结果大卡
-    val resultWx = c.palaces.first { it.isResult }.element
     Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp))
         .background(Brush.linearGradient(listOf(Color(0xFF2E2A24), Color(0xFF464033))))
         .border(1.dp, Color(0x66D9A441), RoundedCornerShape(16.dp))
@@ -440,7 +438,6 @@ private fun DJDateDialog(initial: LocalDate, onDismiss: () -> Unit, onConfirm: (
     var year by remember { mutableStateOf(initial.year) }
     var month by remember { mutableStateOf(initial.monthValue) }
     var day by remember { mutableStateOf(initial.dayOfMonth) }
-    val months = listOf("正月","二月","三月","四月","五月","六月","七月","八月","九月","十月","冬月","腊月")
     Dialog(onDismissRequest = onDismiss) {
         Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(DJ_CARD).padding(20.dp)) {
             Text("选择日期", color = DJ_GOLD, fontSize = 16.sp, fontFamily = FontFamily.Serif)

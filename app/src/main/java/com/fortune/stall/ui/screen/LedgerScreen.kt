@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -30,9 +31,9 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.OutlinedTextFieldDefaults
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.OutlinedTextField
+import com.fortune.stall.ui.components.OutlinedTextFieldDefaults
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -56,7 +57,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.data.Session
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
@@ -67,17 +68,14 @@ private data class LedgerCategory(val name: String, val methods: Set<String>?)
 /** 卦账顶部分类条（第一行固定展示，点击展开全部） */
 private val LEDGER_CATEGORIES = listOf(
     LedgerCategory("全部", null),
-    LedgerCategory("奇门", setOf("shanxiangqimen", "chuanren")),
     LedgerCategory("六爻", setOf("liuyao")),
     LedgerCategory("梅花", setOf("meihua")),
     LedgerCategory("六壬", setOf("daliuren", "xiaoliuren")),
-    LedgerCategory("飞星", setOf("ninestar")),
-    LedgerCategory("一掌经", setOf("yizhangjing")),
     LedgerCategory("戚都翁", setOf("qiduweng")),
     LedgerCategory("潜虚", setOf("qianxu")),
     LedgerCategory("塔罗", setOf("tarot")),
     LedgerCategory("雷诺曼", setOf("lenormand")),
-    LedgerCategory("其它", setOf("shuzi", "wannianli", "laohuangli", "chenggu", "custom"))
+    LedgerCategory("其它", setOf("custom"))
 )
 
 /** 卦账页：列表（左滑收藏/复制/删除）+ 详情弹层 + 断语存档 */
@@ -113,7 +111,7 @@ fun LedgerScreen(
     }
 
     Box(Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        Backdrop(Modifier.fillMaxSize())
         Column(Modifier.fillMaxSize().padding(horizontal = 16.dp)) {
             Spacer(Modifier.height(24.dp))
             Spacer(Modifier.height(6.dp))
@@ -171,12 +169,42 @@ fun LedgerScreen(
             }
             Spacer(Modifier.height(12.dp))
 
+            // 多选操作栏：固定在列表上方，全选/取消 + 已选数 + 删除（列表再长也不会被挤出屏幕）
+            if (multiSelect) {
+                Row(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
+                        .background(Color(0x14F4F3EF)).border(1.dp, AppColors.GoldLine.copy(alpha = 0.35f), RoundedCornerShape(12.dp))
+                        .padding(horizontal = 12.dp, vertical = 9.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        if (checkedIds.size == visible.size && visible.isNotEmpty()) "取消全选" else "全选",
+                        color = AppColors.Lantern, fontSize = 13.sp,
+                        modifier = Modifier.clickable {
+                            checkedIds = if (checkedIds.size == visible.size) emptySet() else visible.map { it.id }.toSet()
+                        }
+                    )
+                    Text("已选 ${checkedIds.size} 卦", color = AppColors.Muted, fontSize = 12.sp,
+                        modifier = Modifier.weight(1f), textAlign = TextAlign.Center)
+                    Box(
+                        Modifier.clip(RoundedCornerShape(16.dp))
+                            .background(if (checkedIds.isEmpty()) Color(0x33FFFFFF) else AppColors.Ember)
+                            .clickable(enabled = checkedIds.isNotEmpty()) { showDeleteSelectedConfirm = true }
+                            .padding(horizontal = 16.dp, vertical = 7.dp)
+                    ) {
+                        Text("删除", color = if (checkedIds.isEmpty()) AppColors.Dim else Color.White,
+                            fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                    }
+                }
+                Spacer(Modifier.height(10.dp))
+            }
+
             if (visible.isEmpty()) {
                 Text(if (category != "全部") "「$category」类暂无记录" else if (onlyFavorites) "还没有收藏的卦。去卦账左滑星标收藏。" else "账上还没落过印。去起第一卦。",
                     color = AppColors.Dim, fontSize = 12.5.sp,
                     modifier = Modifier.fillMaxWidth().padding(top = 60.dp), textAlign = TextAlign.Center)
             } else {
-                LazyColumn(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                LazyColumn(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                     items(visible, key = { it.id }) { s ->
                         if (multiSelect) {
                             val checked = s.id in checkedIds
@@ -216,35 +244,6 @@ fun LedgerScreen(
                 }
             }
 
-            // 多选操作栏：全选/取消 + 已选数 + 删除
-            if (multiSelect) {
-                Spacer(Modifier.height(10.dp))
-                Row(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
-                        .background(Color(0x14F4F3EF)).border(1.dp, AppColors.GoldLine.copy(alpha = 0.35f), RoundedCornerShape(12.dp))
-                        .padding(horizontal = 12.dp, vertical = 9.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Text(
-                        if (checkedIds.size == visible.size && visible.isNotEmpty()) "取消全选" else "全选",
-                        color = AppColors.Lantern, fontSize = 13.sp,
-                        modifier = Modifier.clickable {
-                            checkedIds = if (checkedIds.size == visible.size) emptySet() else visible.map { it.id }.toSet()
-                        }
-                    )
-                    Text("已选 ${checkedIds.size} 卦", color = AppColors.Muted, fontSize = 12.sp,
-                        modifier = Modifier.weight(1f), textAlign = TextAlign.Center)
-                    Box(
-                        Modifier.clip(RoundedCornerShape(16.dp))
-                            .background(if (checkedIds.isEmpty()) Color(0x33FFFFFF) else AppColors.Ember)
-                            .clickable(enabled = checkedIds.isNotEmpty()) { showDeleteSelectedConfirm = true }
-                            .padding(horizontal = 16.dp, vertical = 7.dp)
-                    ) {
-                        Text("删除", color = if (checkedIds.isEmpty()) AppColors.Dim else Color.White,
-                            fontSize = 13.sp, fontWeight = FontWeight.Bold)
-                    }
-                }
-            }
         }
 
         selected?.let { session ->
@@ -356,17 +355,17 @@ private fun SwipeLedgerRow(
     val scope = rememberCoroutineScope()
 
     Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).background(Color(0xFF16161B))) {
-        // 底层：操作按钮（右对齐三格）
-        Row(Modifier.align(Alignment.CenterEnd)) {
+        // 底层：操作按钮（右对齐三格，高度跟随内容行，避免底部露出色带）
+        Row(Modifier.matchParentSize(), horizontalArrangement = Arrangement.End) {
             actions.forEach { act ->
                 Column(
-                    Modifier.width(actionWidth).height(76.dp).background(act.color.copy(alpha = 0.22f))
+                    Modifier.width(actionWidth).fillMaxHeight().background(act.color.copy(alpha = 0.22f))
                         .clickable {
                             act.onClick()
                             scope.launch { offsetX.animateTo(0f, tween(200)) }
                         },
                     horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = androidx.compose.foundation.layout.Arrangement.Center
+                    verticalArrangement = Arrangement.Center
                 ) {
                     Text(act.glyph, color = act.color, fontSize = 18.sp)
                     Spacer(Modifier.height(4.dp))

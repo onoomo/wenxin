@@ -1,6 +1,6 @@
 # 问心处 · FortuneStall (Android)
 
-夜市尽头的一张算卦小摊 —— 自托管占卜 App 的 Android 原生版。**小六壬 / 六爻 / 塔罗**三味齐备，深空星幕界面，卦面即印章。
+夜市尽头的一张算卦小摊 —— 自托管占卜 App 的 Android 原生版。**小六壬 / 六爻 / 塔罗**三味齐备，纯黑简约界面，卦面即印章。
 
 > 界面与玩法参考 [wave2234/fortune-stall](https://github.com/wave2234/fortune-stall)，占卜内核移植自 [wave2234/divination-skills](https://github.com/wave2234/divination-skills)（MIT）。
 
@@ -12,14 +12,14 @@
 | Compose Compiler | 2.4.20（`org.jetbrains.kotlin.plugin.compose`） |
 | Android Gradle Plugin | 9.5.0 |
 | Gradle | 9.9.1 |
-| Compose BOM | 2026.11.01 |
-| minSdk / targetSdk / compileSdk | 24 / 36 / 36 |
+| Compose BOM | 2026.06.01 |
+| minSdk / targetSdk / compileSdk | 24 / 37 / 37 |
 
 全部依赖通过 `gradle/libs.versions.toml`（version catalog）集中管理。
 
 ## 核心特性
 
-### 全屏沉浸 + 挖孔屏适配（API 24–36）
+### 全屏沉浸 + 挖孔屏适配（API 24–37）
 - 隐藏状态栏与导航栏，`WindowCompat` + `WindowInsetsControllerCompat` 实现 edge-to-edge
 - 手势导航下从边缘滑动可临时唤出系统栏（`BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE`）
 - **API 27+**：主题 `windowLayoutInDisplayCutoutMode=shortEdges`，内容延伸到刘海/挖孔短边区域
@@ -31,7 +31,9 @@
 
 - **小六壬**：按时 / 农历 / 报数 / 掷骰（三宫掐指，含体用、旺衰、十二长生、活六神、地支择法、六亲、转太极）
 - **六爻**：按时 / 报数 / 摇铜钱（八宫六十四卦自动生成，纳甲纳支、世应、六亲六神、旬空月破、伏神、动变关系）
-- **塔罗**：单牌 / 三牌 / 凯尔特十字 / 自定张数 / 自报牌名（RWS 78 张，正逆位、元素分布与互动）
+- **牌卡占卜（塔罗 / 雷诺曼）**：一页切换两套牌系。
+  - 塔罗：单牌 / 三牌 / 凯尔特十字 / 自定张数 / 自报牌名（RWS 78 张，正逆位、元素分布与互动）
+  - 雷诺曼：单牌 / 三牌 / 九宫 / 大桌等牌阵，随机抽牌 / 逐张点抽 / 手录牌号，含两牌组合与布局证据
 - 农历/干支换算为自实现算法（`LunarCalendar`），已与 cnlunar 交叉校验
 
 ### 界面
@@ -50,7 +52,7 @@
 # 产物：app/build/outputs/apk/debug/app-debug.apk
 ```
 
-需要 Android SDK Platform 36 + Build Tools 36.0.0，JDK 17+。
+需要 Android SDK Platform 37.0 + Build Tools 37.0.0，JDK 17+。
 
 ## 目录结构
 

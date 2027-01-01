@@ -5,6 +5,7 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -12,11 +13,9 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.OutlinedTextFieldDefaults
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.OutlinedTextField
+import com.fortune.stall.ui.components.OutlinedTextFieldDefaults
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -144,16 +143,19 @@ private fun ZhiDropdown(value: String, onValue: (String) -> Unit, enabled: Boole
                 Text("▾", color = AppColors.Muted)
             }
         )
-        DropdownMenu(
-            expanded = expanded,
-            onDismissRequest = { expanded = false },
-            modifier = Modifier.background(Color(0xFF1C1B22))
-        ) {
-            ZHI.forEach { z ->
-                DropdownMenuItem(
-                    text = { Text("${z}时", color = AppColors.Paper, fontSize = 14.sp) },
-                    onClick = { onValue(z); expanded = false }
-                )
+        if (expanded) {
+            androidx.compose.ui.window.Popup(onDismissRequest = { expanded = false }) {
+                Column(Modifier.background(Color(0xFF1C1B22))) {
+                    ZHI.forEach { z ->
+                        Box(
+                            Modifier.fillMaxWidth()
+                                .clickable { onValue(z); expanded = false }
+                                .padding(horizontal = 14.dp, vertical = 10.dp)
+                        ) {
+                            Text("${z}时", color = AppColors.Paper, fontSize = 14.sp)
+                        }
+                    }
+                }
             }
         }
     }

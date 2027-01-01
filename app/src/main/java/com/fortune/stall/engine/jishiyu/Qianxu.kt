@@ -16,10 +16,6 @@ object Qianxu {
     private val CHENG_PURE = listOf("66", "77", "88", "99", "1010") // 成数纯 · 从阴
     val NO_VAR = listOf("11", "69", "55")                            // 元/餘/齊 无变不占
     val POS_NAME = mapOf(1 to "初", 2 to "二", 3 to "三", 4 to "四", 5 to "五", 6 to "六", 7 to "上")
-    private val POS_DESC = mapOf(1 to "事之始", 7 to "事之终")
-
-    val WX_COLOR = mapOf("水" to "#2F4F6B", "火" to "#A83A2A", "木" to "#4A6B3A",
-        "金" to "#7C7667", "土" to "#8F6E33")
 
     /** 解析数合 key → [左,右]。'12'→[1,2]；'101'→[10,1]；'1010'→[10,10] */
     fun pairOf(key: String): Pair<Int, Int> = when (key.length) {

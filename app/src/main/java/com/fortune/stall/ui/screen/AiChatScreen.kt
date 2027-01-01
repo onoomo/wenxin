@@ -34,10 +34,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.OutlinedTextFieldDefaults
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.OutlinedTextField
+import com.fortune.stall.ui.components.OutlinedTextFieldDefaults
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -62,7 +61,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.data.Session
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import com.fortune.stall.util.AiClient
 import com.fortune.stall.util.AiPreset
@@ -113,7 +112,7 @@ fun AiChatScreen(
     val listState = rememberLazyListState()
 
     Box(Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        Backdrop(Modifier.fillMaxSize())
         Column(Modifier.fillMaxSize()) {
             Spacer(Modifier.height(topInset))
             // 顶栏：返回 + 标题
@@ -332,10 +331,18 @@ private fun ChatPanel(
                         item {
                             Row(Modifier.fillMaxWidth().padding(vertical = 4.dp),
                                 verticalAlignment = Alignment.CenterVertically) {
-                                CircularProgressIndicator(
-                                    modifier = Modifier.size(16.dp), strokeWidth = 2.dp,
-                                    color = AppColors.Lantern
-                                )
+                                androidx.compose.foundation.Canvas(
+                                    modifier = Modifier.size(16.dp), contentDescription = "加载中"
+                                ) {
+                                    drawArc(
+                                        color = AppColors.Lantern, startAngle = 0f, sweepAngle = 270f,
+                                        useCenter = false,
+                                        style = androidx.compose.ui.graphics.drawscope.Stroke(
+                                            width = 2.dp.toPx(),
+                                            cap = androidx.compose.ui.graphics.StrokeCap.Round
+                                        )
+                                    )
+                                }
                                 Spacer(Modifier.width(8.dp))
                                 Text("AI 正在推演…（最长约 90 秒）", color = AppColors.Muted, fontSize = 11.5.sp)
                             }

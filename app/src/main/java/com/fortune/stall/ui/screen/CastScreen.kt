@@ -20,11 +20,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.OutlinedTextFieldDefaults
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.OutlinedTextField
+import com.fortune.stall.ui.components.OutlinedTextFieldDefaults
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -44,7 +42,7 @@ import androidx.compose.ui.unit.sp
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.engine.FortuneEngine
 import com.fortune.stall.engine.LiuYao
-import com.fortune.stall.ui.components.Starfield
+import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import com.fortune.stall.util.LunarCalendar
 import kotlinx.coroutines.delay
@@ -79,7 +77,7 @@ private val METHODS = listOf(
 /** 起卦页 */
 @Composable
 fun CastScreen(methodKey: String, lineageName: String? = null, db: FortuneDb, onBack: () -> Unit,
-               onResult: (FortuneEngine.CastOutput) -> Unit = {}) {
+               onResult: (FortuneEngine.CastOutput) -> Unit = {}, embedded: Boolean = false) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val def = METHODS.first { it.key == methodKey }
@@ -114,30 +112,18 @@ fun CastScreen(methodKey: String, lineageName: String? = null, db: FortuneDb, on
 
     val mode = def.modes.first { it.id == curMode }
 
-    fun resetCast() {
-        output = null; dicePips = null; coinTosses = null; coinYaos = null
-        showCoinRows = 0; lockedRoll = null; question = ""; pA = ""; pB = ""; pC = ""; cardNames = ""
-    }
-
     suspend fun doCast() {
         // 时间/农历起卦用用户所选时刻（含时分）；其它模式用当前时刻
         val now = if (needsCastTime) castDateTime else LocalDateTime.now()
         if (needsCastTime) hourZhi = LunarCalendar.hourToZhi(now.hour)
         val a = pA.toIntOrNull(); val b = pB.toIntOrNull(); val c = pC.toIntOrNull()
-        // 先落账拿到卦局编号（印章），再生成卦面
-        val id = db.insert(
-            createdAt = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")),
-            question = question, method = methodKey, mode = curMode,
-            face = "落印中…", seal = FortuneEngine.sealLine(now)
-        )
+        // 不自动落账：仅在结果页点「存入卦账」时写入数据库
         val result = FortuneEngine.cast(
-            sessionId = id, method = FortuneEngine.Method.valueOf(methodKey.uppercase()),
+            sessionId = 0, method = FortuneEngine.Method.valueOf(methodKey.uppercase()),
             mode = curMode, question = question, now = now,
             a = a, b = b, c = c, hourZhi = hourZhi, gender = gender.ifBlank { null },
             cardNames = if (curMode == "interpret") cardNames.split(Regex("\\s+")).filter { it.isNotBlank() } else null
         )
-        // 回填完整卦面到卦账（卦面即印章）
-        db.updateFace(id, result.face)
         output = result
         onResult(result)
     }
@@ -148,11 +134,8 @@ fun CastScreen(methodKey: String, lineageName: String? = null, db: FortuneDb, on
         val pips = listOf(Random.nextInt(1, 7), Random.nextInt(1, 7), Random.nextInt(1, 7))
         delay(900)
         dicePips = pips
-        val id = db.insert(now.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")), question,
-            methodKey, curMode, "落印中…", FortuneEngine.sealLine(now))
-        val result = FortuneEngine.cast(id, FortuneEngine.Method.XIAOLIUREN, "numbers", question, now,
+        val result = FortuneEngine.cast(0, FortuneEngine.Method.XIAOLIUREN, "numbers", question, now,
             a = pips[0], b = pips[1], c = pips[2], hourZhi = hourZhi, gender = gender.ifBlank { null })
-        db.updateFace(id, result.face)
         lockedRoll = "dice" to question
         output = result; casting = false
         onResult(result)
@@ -169,13 +152,10 @@ fun CastScreen(methodKey: String, lineageName: String? = null, db: FortuneDb, on
         }
         coinTosses = tosses; coinYaos = yaos
         for (i in 1..6) { delay(430); showCoinRows = i }
-        val id = db.insert(now.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss")), question,
-            methodKey, curMode, "落印中…", FortuneEngine.sealLine(now))
         val (xia, shang, dong) = LiuYao.yaoToGua(yaos)
         val faceText = LiuYao.zhuangGua(xia, shang, dong, now)
         val seal = FortuneEngine.sealLine(now)
-        val wrapped = "🎐 卦局 #$id 已落印 · $seal\n问: $question\n" + "─".repeat(24) + "\n" + faceText + "\n" + "─".repeat(24) + "\n卦面为服务端印章, 只断不改。"
-        db.updateFace(id, wrapped)
+        val wrapped = "🎐 卦局已落印 · $seal\n问: $question\n" + "─".repeat(24) + "\n" + faceText + "\n" + "─".repeat(24) + "\n卦面为服务端印章, 只断不改。"
         val result = FortuneEngine.CastOutput(wrapped, seal, FortuneEngine.Method.LIUYAO, "coin")
         output = result
         lockedRoll = "coin" to question
@@ -184,15 +164,19 @@ fun CastScreen(methodKey: String, lineageName: String? = null, db: FortuneDb, on
     }
 
     Box(modifier = Modifier.fillMaxSize()) {
-        Starfield(Modifier.fillMaxSize())
+        if (!embedded) Backdrop(Modifier.fillMaxSize())
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)
         ) {
-            Spacer(Modifier.height(52.dp))
-            Text(def.title, color = AppColors.Paper, fontSize = 26.sp, fontFamily = FontFamily.Serif,
-                letterSpacing = 3.sp, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
-            Text(def.note, color = AppColors.Muted, fontSize = 12.sp, modifier = Modifier.fillMaxWidth().padding(top = 4.dp), textAlign = TextAlign.Center)
-            Spacer(Modifier.height(18.dp))
+            if (embedded) {
+                Spacer(Modifier.height(4.dp))
+            } else {
+                Spacer(Modifier.height(52.dp))
+                Text(def.title, color = AppColors.Paper, fontSize = 26.sp, fontFamily = FontFamily.Serif,
+                    letterSpacing = 3.sp, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
+                Text(def.note, color = AppColors.Muted, fontSize = 12.sp, modifier = Modifier.fillMaxWidth().padding(top = 4.dp), textAlign = TextAlign.Center)
+                Spacer(Modifier.height(18.dp))
+            }
 
             // 模式 chips
             FlowRow(horizontalArrangement = Arrangement.Center, verticalArrangement = Arrangement.spacedBy(8.dp),
@@ -265,27 +249,24 @@ fun CastScreen(methodKey: String, lineageName: String? = null, db: FortuneDb, on
 
             // 起卦按钮
             val btnLocked = lockedRoll != null
-            Button(
-                onClick = {
-                    if (question.isBlank()) { Toast.makeText(context, "无事不占——先把事说清", Toast.LENGTH_SHORT).show(); return@Button }
-                    if (btnLocked) { Toast.makeText(context, "骰钱落地即成印，同一事先写缘由再重摇", Toast.LENGTH_SHORT).show(); return@Button }
-                    if (curMode == "dice") { scope.launch { rollDice() } }
-                    else if (curMode == "coin") { scope.launch { rollCoin() } }
-                    else {
-                        // 参数校验
-                        if (curMode == "lunar" && (pA.isBlank() || pB.isBlank())) { Toast.makeText(context, "农历月日要填全", Toast.LENGTH_SHORT).show(); return@Button }
-                        if (curMode == "numbers" && (pA.isBlank() || pB.isBlank() || pC.isBlank())) { Toast.makeText(context, "三个数报齐", Toast.LENGTH_SHORT).show(); return@Button }
-                        if (curMode == "interpret" && cardNames.isBlank()) { Toast.makeText(context, "先把牌名报上", Toast.LENGTH_SHORT).show(); return@Button }
-                        casting = true
-                        scope.launch { delay(500); doCast(); casting = false }
-                    }
-                },
-                enabled = !casting,
-                modifier = Modifier.fillMaxWidth().height(50.dp).clip(RoundedCornerShape(12.dp)),
-                colors = ButtonDefaults.buttonColors(
-                    containerColor = Color(0xFFC96442), disabledContainerColor = Color(0x55C96442),
-                    contentColor = AppColors.Paper
-                )
+            Box(
+                Modifier.fillMaxWidth().height(50.dp).clip(RoundedCornerShape(12.dp))
+                    .background(if (!casting) Color(0xFFC96442) else Color(0x55C96442))
+                    .clickable(enabled = !casting) {
+                        if (question.isBlank()) { Toast.makeText(context, "无事不占——先把事说清", Toast.LENGTH_SHORT).show(); return@clickable }
+                        if (btnLocked) { Toast.makeText(context, "骰钱落地即成印，同一事先写缘由再重摇", Toast.LENGTH_SHORT).show(); return@clickable }
+                        if (curMode == "dice") { scope.launch { rollDice() } }
+                        else if (curMode == "coin") { scope.launch { rollCoin() } }
+                        else {
+                            // 参数校验
+                            if (curMode == "lunar" && (pA.isBlank() || pB.isBlank())) { Toast.makeText(context, "农历月日要填全", Toast.LENGTH_SHORT).show(); return@clickable }
+                            if (curMode == "numbers" && (pA.isBlank() || pB.isBlank() || pC.isBlank())) { Toast.makeText(context, "三个数报齐", Toast.LENGTH_SHORT).show(); return@clickable }
+                            if (curMode == "interpret" && cardNames.isBlank()) { Toast.makeText(context, "先把牌名报上", Toast.LENGTH_SHORT).show(); return@clickable }
+                            casting = true
+                            scope.launch { delay(500); doCast(); casting = false }
+                        }
+                    },
+                contentAlignment = Alignment.Center
             ) {
                 Text(
                     when {
@@ -294,7 +275,7 @@ fun CastScreen(methodKey: String, lineageName: String? = null, db: FortuneDb, on
                         mode.btn != null -> mode.btn
                         methodKey == "tarot" -> "抽 牌"
                         else -> "起 卦"
-                    }, letterSpacing = 4.sp, fontSize = 15.sp
+                    }, color = AppColors.Paper, letterSpacing = 4.sp, fontSize = 15.sp
                 )
             }
             Spacer(Modifier.height(12.dp))

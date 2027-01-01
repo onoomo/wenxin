@@ -20,7 +20,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Text
+import com.fortune.stall.ui.components.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -232,22 +232,23 @@ fun QianxuScreen(db: FortuneDb, onBack: () -> Unit) {
         tab = 0
     }
     fun openResult() {
-        state?.let {
-            val time = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm"))
-            db.insert(time, it.question.ifBlank { "潜虚筮法" }, "qianxu", it.ming.key,
-                Qianxu.faceText(it, time), it.ming.name)
-            showResult = true
-        }
+        state?.let { showResult = true }
     }
 
     if (showResult && state != null) {
-        QianxuResultPage(state!!, onBack = { showResult = false }, onAgain = { resetAll() }, onCopy = {
-            val t = Qianxu.faceText(state!!, LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")))
-            android.content.ClipboardManager::class.java
-            val cm = ctx.getSystemService(android.content.Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager
-            cm.setPrimaryClip(android.content.ClipData.newPlainText("潜虚筮法", t))
-            Toast.makeText(ctx, "结果已复制", Toast.LENGTH_SHORT).show()
-        })
+        QianxuResultPage(state!!, onBack = { showResult = false }, onAgain = { resetAll() },
+            onCopy = {
+                val t = Qianxu.faceText(state!!, LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")))
+                val cm = ctx.getSystemService(android.content.Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager
+                cm.setPrimaryClip(android.content.ClipData.newPlainText("潜虚筮法", t))
+                Toast.makeText(ctx, "结果已复制", Toast.LENGTH_SHORT).show()
+            },
+            onSave = {
+                val t = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm"))
+                db.insert(t, state!!.question.ifBlank { "潜虚筮法" }, "qianxu", state!!.ming.key,
+                    Qianxu.faceText(state!!, t), state!!.ming.name)
+                Toast.makeText(ctx, "已存入卦账", Toast.LENGTH_SHORT).show()
+            })
         return
     }
 
@@ -758,7 +759,7 @@ private fun QianxuMapTab(onOpen: (QianxuData.Ming) -> Unit) {
 
 // ============ 结果页 ============
 @Composable
-private fun QianxuResultPage(s: Qianxu.State, onBack: () -> Unit, onAgain: () -> Unit, onCopy: () -> Unit) {
+private fun QianxuResultPage(s: Qianxu.State, onBack: () -> Unit, onAgain: () -> Unit, onCopy: () -> Unit, onSave: () -> Unit) {
     val m = s.ming
     val (x, y) = Qianxu.pairOf(m.key)
     val posName = Qianxu.POS_NAME[s.pos] ?: ""
@@ -853,10 +854,15 @@ private fun QianxuResultPage(s: Qianxu.State, onBack: () -> Unit, onAgain: () ->
                     .clickable { onCopy() }.padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
                     Text("复制结果", color = QX.INK, fontSize = 14.sp, fontWeight = FontWeight.Bold)
                 }
-                Box(Modifier.weight(1f).clip(RoundedCornerShape(3.dp)).background(QX.CINNABAR)
-                    .clickable { onAgain() }.padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
-                    Text("重新起卦", color = QX.PAPER3, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                Box(Modifier.weight(1f).clip(RoundedCornerShape(3.dp)).border(1.dp, QX.CINNABAR, RoundedCornerShape(3.dp))
+                    .clickable { onSave() }.padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
+                    Text("存入卦账", color = QX.CINNABAR, fontSize = 14.sp, fontWeight = FontWeight.Bold)
                 }
+            }
+            Spacer(Modifier.height(10.dp))
+            Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(3.dp)).background(QX.CINNABAR)
+                .clickable { onAgain() }.padding(vertical = 12.dp), contentAlignment = Alignment.Center) {
+                Text("重新起卦", color = QX.PAPER3, fontSize = 14.sp, fontWeight = FontWeight.Bold)
             }
             Spacer(Modifier.height(10.dp))
             Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(3.dp)).background(QX.CINNABAR)

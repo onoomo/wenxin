@@ -18,36 +18,20 @@ val HOME_TILES = listOf(
         "四课三传、天盘月将、贵人六亲与十二宫行年，占事时辰可灵活设定，断事精细，被誉为三式之首。"),
     HomeTile("潜虚筮法", "qianxu", Glyph.QIANXU, "七 十 演 策",
         "取七十策虚其五，分二挂一揲十定名，得五十五名之一；再揲以求变位，按阴阳取显幽，断吉凶臧否。"),
-    HomeTile("塔罗牌占卜", "tarot", Glyph.TAROT, "心 象 之 镜",
-        "七十八张牌照心象，单张、三牌或凯尔特十字多种牌阵，随问随翻，照见当下心境与走向。"),
-    HomeTile("雷诺曼", "lenormand", Glyph.LENORMAND, "三 十 六 牌",
-        "三十六张雷诺曼牌，单牌、三牌、九宫到大桌多种牌阵，以牌位与相邻合读照见事情来龙去脉。"),
+    HomeTile("牌卡占卜", "cards", Glyph.CARDS, "塔 罗 · 雷 诺 曼",
+        "一页切换塔罗与雷诺曼：七十八张塔罗照心象，三十六张雷诺曼依易测盘扇形洗牌抽牌，二/三/五/九张与大圆桌牌阵，牌面组合一览。"),
     HomeTile("五行占", "wuxingzhan", Glyph.WUXING, "四 象 五 行",
         "报四数与主位，排主客介辅四象，配五行、六亲、旺衰长生与基本生克关系，直看主客格局。"),
     HomeTile("小六壬", "xiaoliuren", Glyph.XIAOLIUREN, "掐 指 快 卦",
         "掐指三宫，问急事小事。按时起课或摇骰报数，一掐即得答案，是随身携带的快捷占法。"),
     HomeTile("戚都翁", "qiduweng", Glyph.QIDU, "未 卜 先 知",
         "以时间起课，定体用星、月令旺衰与五行类象，断来人办事的成败迟速，属古法未卜先知。"),
-    HomeTile("奇门穿壬", "chuanren", Glyph.CHUANREN, "奇 壬 合 参",
-        "奇门九宫与大六壬贵神、月将、年煞、命宫同盘合参，二式互证，占断更为周全。"),
-    HomeTile("山向奇门", "shanxiangqimen", Glyph.SHANXIANG, "二 十 四 山",
-        "按罗盘度数查七十二局，以年柱代日、五鼠遁定时，布阳阴遁九宫盘，专用于立向择方。"),
-    HomeTile("玄空飞星", "ninestar", Glyph.FEIXING, "洛 书 飞 泊",
-        "年、月、日、时四颗飞星入九宫，飞泊洛书配九星吉凶，可结合经度校正真太阳时，看方位旺衰。"),
-    HomeTile("达摩一掌经", "yizhangjing", Glyph.YIZHANG, "六 道 轮 回",
-        "以生辰年月日时地支落宫，查六道与神煞，断一生因果、性情与早年晚景，一掌之中见轮回。"),
-    HomeTile("万年历", "wannianli", Glyph.WANNIANLI, "公 农 对 照",
-        "整月日历逐日列出农历、干支、节气与生肖，点选任一天即可查当日老黄历，日期查询的入口。"),
-    HomeTile("老黄历", "laohuangli", Glyph.LAOHUANGLI, "择 日 经 典",
-        "宜忌、冲煞、值神建星、二十八宿、纳音、吉神凶煞、彭祖百忌与财喜福神方位，择日办事的参照。"),
-    HomeTile("手机号预测", "shuzi", Glyph.PHONE, "磁 场 数 理",
-        "手机号八星磁场分析，延年、天医、生气为吉，六煞、五鬼、祸害、绝命为凶，逐位解读尾数与象义。")
 )
 
 /** 图标类型 */
 enum class Glyph {
     LIUYAO, MEIHUA, DALIUREN, XIAOLIUREN, WUXING,
-    QIDU, CHUANREN, SHANXIANG, FEIXING, YIZHANG, WANNIANLI, LAOHUANGLI, HEHUN, PHONE, TAROT, QIANXU, LENORMAND
+    QIDU, CARDS, QIANXU
 }
 
 /** 原版 ji.js.cn 的 SVG 图标资源（1:1 移植） */
@@ -58,15 +42,6 @@ fun glyphRes(g: Glyph): Int = when (g) {
     Glyph.XIAOLIUREN -> R.drawable.ic_g_xiaoliuren
     Glyph.WUXING -> R.drawable.ic_g_wuxing
     Glyph.QIDU -> R.drawable.ic_g_qidu
-    Glyph.CHUANREN -> R.drawable.ic_g_chuanren
-    Glyph.SHANXIANG -> R.drawable.ic_g_shanxiang
-    Glyph.FEIXING -> R.drawable.ic_g_feixing
-    Glyph.YIZHANG -> R.drawable.ic_g_yizhang
-    Glyph.WANNIANLI -> R.drawable.ic_g_wannianli
-    Glyph.LAOHUANGLI -> R.drawable.ic_g_laohuangli
-    Glyph.HEHUN -> R.drawable.ic_g_hehun
-    Glyph.PHONE -> R.drawable.ic_g_phone
-    Glyph.TAROT -> R.drawable.ic_g_tarot
+    Glyph.CARDS -> R.drawable.ic_g_tarot
     Glyph.QIANXU -> R.drawable.ic_g_qianxu
-    Glyph.LENORMAND -> R.drawable.ic_g_tarot
 }

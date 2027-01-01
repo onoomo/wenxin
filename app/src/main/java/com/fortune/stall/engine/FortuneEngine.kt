@@ -35,7 +35,7 @@ object FortuneEngine {
     /** 组装最终卦面：与 fortune.py cast() 的返回格式一致 */
     private fun wrap(sid: Int, seal: String, question: String, face: String, warn: String = ""): String =
         buildString {
-            append("🎐 卦局 #$sid 已落印 · $seal\n")
+            append(if (sid > 0) "🎐 卦局 #$sid 已落印 · $seal\n" else "🎐 卦局已落印 · $seal\n")
             append("问: $question\n")
             append("─".repeat(24)).append("\n")
             append(face).append(warn).append("\n")

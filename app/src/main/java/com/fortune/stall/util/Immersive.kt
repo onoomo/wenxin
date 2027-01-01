@@ -9,7 +9,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 
 /**
- * 全屏沉浸工具 —— 隐藏状态栏/导航栏，适配挖孔屏，兼容 API 24-36。
+ * 全屏沉浸工具 —— 隐藏状态栏/导航栏，适配挖孔屏，兼容 API 24-37。
  *
  * - API 24-26：通过 WindowManager flag 实现基础全屏
  * - API 27+：主题中 windowLayoutInDisplayCutoutMode=shortEdges 让内容延伸到挖孔
@@ -60,12 +60,6 @@ object Immersive {
                 )
     }
 
-    /** 从沉浸式状态恢复（如弹出输入框需要键盘时可选调用） */
-    fun exit(activity: Activity) {
-        val controller = WindowInsetsControllerCompat(activity.window, activity.window.decorView)
-        controller.show(WindowInsetsCompat.Type.statusBars() or WindowInsetsCompat.Type.navigationBars())
-    }
-
     /**
      * 只显示系统底部导航栏（手势横条），状态栏仍保持隐藏。
      * 用于个别希望用户能用系统返回手势的页面（如传承页）。
@@ -94,13 +88,4 @@ object Immersive {
                 )
     }
 
-    /**
-     * 获取需要避让的安全区顶部/底部像素（挖孔、圆角）。
-     * 全屏下大多数区域可直接利用；若某些内容需避让刘海，可用此值加 padding。
-     */
-    fun cutoutInsets(view: View): Pair<Int, Int> {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.P) return 0 to 0
-        val cutout = view.rootWindowInsets?.displayCutout ?: return 0 to 0
-        return cutout.safeInsetTop to cutout.safeInsetBottom
-    }
 }

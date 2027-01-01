@@ -144,14 +144,6 @@ class FortuneDb(context: Context) : SQLiteOpenHelper(context, DB_NAME, null, DB_
         db.close()
     }
 
-    /** 回填完整卦面（先落账拿 id，再生成带印章编号的卦面） */
-    fun updateFace(id: Int, face: String) {
-        val db = writableDatabase
-        val cv = ContentValues().apply { put("face", face.take(12000)) }
-        db.update("fortune_sessions", cv, "id=?", arrayOf(id.toString()))
-        db.close()
-    }
-
     /** 收藏 / 取消收藏 */
     fun setFavorite(id: Int, favorite: Boolean) {
         val db = writableDatabase
@@ -184,10 +176,4 @@ class FortuneDb(context: Context) : SQLiteOpenHelper(context, DB_NAME, null, DB_
         db.close()
     }
 
-    /** 删除某一类卦象（按 method 精确匹配） */
-    fun deleteByMethod(method: String) {
-        val db = writableDatabase
-        db.delete("fortune_sessions", "method=?", arrayOf(method))
-        db.close()
-    }
 }

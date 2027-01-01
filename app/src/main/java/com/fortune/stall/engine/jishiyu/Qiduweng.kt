@@ -24,11 +24,6 @@ object Qiduweng {
     )
     private val WUXING_SHENG = mapOf("木" to "火", "火" to "土", "土" to "金", "金" to "水", "水" to "木")
     private val WUXING_KE = mapOf("木" to "土", "火" to "金", "土" to "水", "金" to "木", "水" to "火")
-    private val STATE_DESC = mapOf(
-        "旺" to "当令得时，气势最盛", "相" to "得令所生，气势次旺", "休" to "生助月令，自身气泄",
-        "囚" to "克制月令，反受其制", "死" to "被月令所克，气势最衰"
-    )
-
     data class PlateItem(
         val zhi: String, val wuxing: String, val star: String, val starName: String, val starAlias: String,
         val isMonth: Boolean, val isDay: Boolean, val isHour: Boolean, val isTi: Boolean

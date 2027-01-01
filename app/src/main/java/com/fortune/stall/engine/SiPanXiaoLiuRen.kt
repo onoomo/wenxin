@@ -15,8 +15,6 @@ object SiPanXiaoLiuRen {
     val GONGS = arrayOf("大安", "留连", "速喜", "赤口", "小吉", "空亡")
     // 网页前端固定盘面顺序（195/195 样本验证，与落宫无关）：留连 速喜 赤口 / 大安 空亡 小吉
     val DISPLAY_ORDER = intArrayOf(1, 2, 3, 0, 5, 4)
-    private val GONG_WUXING = mapOf("大安" to "木", "留连" to "土", "速喜" to "火",
-        "赤口" to "金", "小吉" to "水", "空亡" to "土")
     // 六神：宫地支固定映射（与落宫、时间无关）
     private val GOD = mapOf("寅" to "青龙", "卯" to "青龙", "巳" to "朱雀", "午" to "朱雀",
         "辰" to "勾陈", "丑" to "勾陈", "未" to "腾蛇", "戌" to "腾蛇",
@@ -53,8 +51,6 @@ object SiPanXiaoLiuRen {
         "水" to mapOf("丑" to "兄弟", "寅" to "子孙", "卯" to "子孙", "辰" to "兄弟", "巳" to "妻财",
             "午" to "妻财", "未" to "官鬼", "申" to "父母", "酉" to "父母", "戌" to "官鬼")
     )
-    private val GAN = LunarCalendar.TIANGAN
-    private val ZHI = LunarCalendar.DIZHI
     private val GANZHI60 = List(60) { LunarCalendar.ganZhi(it) }
 
     /** 旬空：按该柱所在旬（甲子/甲戌/甲申/甲午/甲辰/甲寅）查空亡二支 */

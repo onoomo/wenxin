@@ -19,9 +19,7 @@ object Tarot {
         val domain: String? = null,
         val rank: String? = null,
         val rankCn: String? = null
-    ) {
-        val roman: String get() = if (type == "Major") number else ""
-    }
+    )
 
     data class Drawn(val card: Card, val reversed: Boolean, val position: String)
 
@@ -41,8 +39,6 @@ object Tarot {
         SuitDef("Swords", "宝剑", "Air", "风", "思维/冲突/决断/沟通"),
         SuitDef("Pentacles", "星币", "Earth", "土", "物质/财务/工作/身体")
     )
-    private val SUIT_SYM = mapOf("Swords" to "🜁", "Cups" to "🜄", "Wands" to "🜂", "Pentacles" to "🜃")
-
     private val RANKS = arrayOf(
         "Ace|A|王牌", "Two|2|二", "Three|3|三", "Four|4|四", "Five|5|五", "Six|6|六", "Seven|7|七",
         "Eight|8|八", "Nine|9|九", "Ten|10|十", "Page|Pg|侍从", "Knight|Kn|骑士", "Queen|Qn|王后", "King|Kg|国王"
@@ -123,7 +119,7 @@ object Tarot {
             L.add("  ${d.card.cn}(${d.card.name}) [${if (d.reversed) "逆位" else "正位"}]  $tag")
             if (d.card.element != null) {
                 L.add("  元素: ${d.card.elementCn}(${d.card.element}) | 领域: ${d.card.domain ?: ""}")
-                elements.add(d.card.element!!)
+                elements.add(d.card.element)
             }
             if (d.card.type == "Major") L.add("  编号: ${d.card.number} | 大阿卡纳代表重大主题/人生转折")
             L.add("")
