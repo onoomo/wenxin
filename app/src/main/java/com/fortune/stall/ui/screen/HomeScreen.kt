@@ -207,6 +207,7 @@ private fun IconTileNew(item: IconTile1, onClick: () -> Unit) {
                 Glyph.WUXING -> "行"
                 Glyph.XIAOLIUREN -> "六"
                 Glyph.QIDU -> "戚"
+                Glyph.JINKOU -> "金"
                 else -> null
             }
             if (glyphChar != null) {

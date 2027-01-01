@@ -30,6 +30,7 @@ import com.fortune.stall.ui.screen.JiangScreen
 import com.fortune.stall.ui.screen.LedgerScreen
 import com.fortune.stall.ui.screen.LineageScreen
 import com.fortune.stall.ui.screen.LiuyaoCastScreen
+import com.fortune.stall.ui.screen.JinkoujueCastScreen
 import com.fortune.stall.ui.screen.QiduwengCastScreen
 import com.fortune.stall.ui.screen.LiuRenCastScreen
 import com.fortune.stall.ui.screen.MeiHuaCastScreen
@@ -77,7 +78,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, JIANG_ADV, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, LIUYAO_PAI, QIDUWENG, DALIUREN, MEIHUA, QIANXU, CARDS, ARCHIVE, LEDGER, FAVORITES, SETTINGS, AI_CHAT }
+private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, JIANG_ADV, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, LIUYAO_PAI, QIDUWENG, JINKOUJUE, DALIUREN, MEIHUA, QIANXU, CARDS, ARCHIVE, LEDGER, FAVORITES, SETTINGS, AI_CHAT }
 
 @Composable
 private fun AppNavigation(
@@ -115,6 +116,7 @@ private fun AppNavigation(
         when (key) {
             "wuxingzhan" -> go(Route.WUXINGZHAN)
             "qiduweng" -> go(Route.QIDUWENG)
+            "jinkoujue" -> go(Route.JINKOUJUE)
             "daliuren" -> go(Route.DALIUREN)
             "meihua", "meihua-time", "meihua-num" -> go(Route.MEIHUA)
             "qianxu" -> go(Route.QIANXU)
@@ -131,6 +133,7 @@ private fun AppNavigation(
     // 底部弹窗形态的起卦页：底层铺纯黑背景，让透明区自然透出。
     val sheetRoutes = setOf(
         Route.QIDUWENG,
+        Route.JINKOUJUE,
         Route.DALIUREN, Route.MEIHUA,
         Route.CARDS
     )
@@ -181,6 +184,7 @@ private fun AppNavigation(
         Route.WUXINGZHAN -> WuXingZhanScreen(db = db, onBack = { back() })
         Route.LIUYAO_PAI -> LiuyaoCastScreen(db = db, onBack = { back() })
         Route.QIDUWENG -> QiduwengCastScreen(db = db, onBack = { back() })
+        Route.JINKOUJUE -> JinkoujueCastScreen(db = db, onBack = { back() })
         Route.DALIUREN -> LiuRenCastScreen(db = db, onBack = { back() })
         Route.MEIHUA -> MeiHuaCastScreen(db = db, onBack = { back() })
         Route.QIANXU -> QianxuScreen(db = db, onBack = { back() })

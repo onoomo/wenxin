@@ -206,6 +206,40 @@ private fun QdResultBody(
         }
         Spacer(Modifier.height(16.dp))
 
+        // 体用类象卡（形体/性情/部位/职业）
+        Column(
+            Modifier.fillMaxWidth().padding(horizontal = 12.dp)
+                .clip(RoundedCornerShape(14.dp)).background(Color.White)
+                .border(1.dp, Color(0xFFEEEEEE), RoundedCornerShape(14.dp))
+                .padding(horizontal = 14.dp, vertical = 12.dp)
+        ) {
+            Text("体用类象", color = QD_RED, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(10.dp))
+            val tiDy = QiduwengData.TI_DUANYU[r.tiZhi]
+            val yongDy = QiduwengData.YONG_DUANYU[r.yongXing]
+            val labels = listOf("形体", "性情", "部位", "职业")
+            if (tiDy != null) {
+                Text("体 · ${r.tiZhi}（${r.tiWx}）", color = QD_LABEL, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                labels.forEachIndexed { i, lb ->
+                    Row(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
+                        Text(lb, color = QD_LABEL, fontSize = 12.sp, modifier = Modifier.width(38.dp))
+                        Text(tiDy[i], color = Color(0xFF555555), fontSize = 12.sp, modifier = Modifier.weight(1f))
+                    }
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+            if (yongDy != null) {
+                Text("用 · ${r.yongXing}", color = QD_LABEL, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                labels.forEachIndexed { i, lb ->
+                    Row(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
+                        Text(lb, color = QD_LABEL, fontSize = 12.sp, modifier = Modifier.width(38.dp))
+                        Text(yongDy[i], color = Color(0xFF555555), fontSize = 12.sp, modifier = Modifier.weight(1f))
+                    }
+                }
+            }
+        }
+        Spacer(Modifier.height(16.dp))
+
         // 占断口诀卡
         QdCaseCard(caseKeys, caseIdx, { caseIdx = it })
         Spacer(Modifier.height(16.dp))
@@ -255,6 +289,14 @@ private fun qdFaceText(r: Qiduweng.Result, question: String) = buildString {
     appendLine("体：${r.tiZhi}(${r.tiWx}) ${r.tiState}　用：${r.yongXing} ${r.yongState}")
     appendLine("体用关系：${r.relation} —— ${r.relationDesc}")
     appendLine("结论：${r.summary}")
+    appendLine()
+    appendLine("── 体用类象 ──")
+    QiduwengData.TI_DUANYU[r.tiZhi]?.let {
+        appendLine("体${r.tiZhi}(${r.tiWx})：形体${it[0]}／性情${it[1]}／部位${it[2]}／职业${it[3]}")
+    }
+    QiduwengData.YONG_DUANYU[r.yongXing]?.let {
+        appendLine("用${r.yongXing}：形体${it[0]}／性情${it[1]}／部位${it[2]}／职业${it[3]}")
+    }
     appendLine()
     appendLine("── 地盘十二宫星曜 ──")
     r.plate.forEach { p ->

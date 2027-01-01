@@ -26,12 +26,14 @@ val HOME_TILES = listOf(
         "掐指三宫，问急事小事。按时起课或摇骰报数，一掐即得答案，是随身携带的快捷占法。"),
     HomeTile("戚都翁", "qiduweng", Glyph.QIDU, "未 卜 先 知",
         "以时间起课，定体用星、月令旺衰与五行类象，断来人办事的成败迟速，属古法未卜先知。"),
+    HomeTile("金口诀", "jinkoujue", Glyph.JINKOU, "月 将 地 分",
+        "大六壬金口诀：定月将、立地分、起贵神、派人元，四位一体断吉凶，快而准的袖中神课。"),
 )
 
 /** 图标类型 */
 enum class Glyph {
     LIUYAO, MEIHUA, DALIUREN, XIAOLIUREN, WUXING,
-    QIDU, CARDS, QIANXU
+    QIDU, JINKOU, CARDS, QIANXU
 }
 
 /** 原版 ji.js.cn 的 SVG 图标资源（1:1 移植） */
@@ -42,6 +44,7 @@ fun glyphRes(g: Glyph): Int = when (g) {
     Glyph.XIAOLIUREN -> R.drawable.ic_g_xiaoliuren
     Glyph.WUXING -> R.drawable.ic_g_wuxing
     Glyph.QIDU -> R.drawable.ic_g_qidu
+    Glyph.JINKOU -> R.drawable.ic_g_qidu   // 首页走字符「金」，此为兜底
     Glyph.CARDS -> R.drawable.ic_g_tarot
     Glyph.QIANXU -> R.drawable.ic_g_qianxu
 }
