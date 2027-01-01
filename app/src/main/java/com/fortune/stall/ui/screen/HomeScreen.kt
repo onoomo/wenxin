@@ -131,13 +131,13 @@ fun HomeScreen(
                 Spacer(Modifier.height(14.dp))
             }
 
-            // 统一点击分流：小六壬/六爻/塔罗走传承页，其余走术数模块入口
+            // 统一点击分流：小六壬走传承页，其余走术数模块入口
             fun openTile(key: String, label: String) {
                 when {
                     key.isEmpty() -> Toast.makeText(
                         context, "「$label」排盘功能移植中，敬请期待", Toast.LENGTH_SHORT
                     ).show()
-                    key in listOf("xiaoliuren", "cards") -> onOpenCast(key)
+                    key == "xiaoliuren" -> onOpenCast(key)
                     else -> onOpenJishiyuModule(key)
                 }
             }
@@ -203,7 +203,6 @@ private fun IconTileNew(item: IconTile1, onClick: () -> Unit) {
             contentAlignment = Alignment.Center
         ) {
             val glyphChar = when (item.glyph) {
-                Glyph.CARDS -> "塔"
                 Glyph.WUXING -> "行"
                 Glyph.XIAOLIUREN -> "六"
                 Glyph.QIDU -> "戚"

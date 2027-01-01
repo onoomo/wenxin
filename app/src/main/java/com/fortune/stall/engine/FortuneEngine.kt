@@ -10,7 +10,7 @@ import kotlin.random.Random
  * 所有随机（骰子/铜钱/抽牌）在此发生并当场生成完整卦面文本，UI 只负责呈现与动画。
  */
 object FortuneEngine {
-    enum class Method(val key: String) { XIAOLIUREN("xiaoliuren"), TAROT("tarot") }
+    enum class Method(val key: String) { XIAOLIUREN("xiaoliuren") }
 
     data class CastOutput(
         val face: String,          // 卦面全文（技术底稿）
@@ -77,22 +77,6 @@ object FortuneEngine {
                         XiaoLiuRen.castByNumbers(pips[0], pips[1], pips[2], hz, gender)
                     }
                     else -> XiaoLiuRen.castByTime(now, gender).second
-                }
-            }
-            Method.TAROT -> {
-                face = when (mode) {
-                    "interpret" -> Tarot.interpret(cardNames ?: emptyList(), question)
-                    else -> {
-                        val n = if (mode == "custom") (a ?: 3) else 0
-                        val (drawn, text) = Tarot.castBySpread(mode, question, random, n)
-                        // 供 UI 解析渲染牌面：cn;name;number;suitCn;reversed;position;isMajor;suit;rank
-                        extras["cards"] = drawn.joinToString("|") {
-                            "${it.card.cn};${it.card.name};${it.card.number};${it.card.suitCn ?: ""};" +
-                                    "${if (it.reversed) 1 else 0};${it.position};${if (it.card.type == "Major") 1 else 0};" +
-                                    "${it.card.suit ?: ""};${it.card.rank ?: ""}"
-                        }
-                        text
-                    }
                 }
             }
         }

@@ -48,11 +48,6 @@ fun ParamFields(
     val id = mode.id
 
     when {
-        id == "interpret" -> {
-            FieldLabel("牌名（空格分隔，逆位写 reversed:牌名）")
-            NumField(value = cardNames, onValue = onCardNames, placeholder = "如: 愚者 reversed:高塔 圣杯十", keyboard = KeyboardType.Text, enabled = enabled)
-            Spacer(Modifier.height(10.dp))
-        }
         methodKey == "xiaoliuren" && id == "lunar" -> {
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 Box(Modifier.weight(1f)) { FieldLabel("农历月"); NumField(pA, onA, "1-12", enabled = enabled) }
@@ -72,11 +67,6 @@ fun ParamFields(
             Spacer(Modifier.height(10.dp))
         }
         false -> {
-            Spacer(Modifier.height(10.dp))
-        }
-        methodKey == "tarot" && id == "custom" -> {
-            FieldLabel("张数（1-12）")
-            NumField(pA, onA, "如 5", enabled = enabled)
             Spacer(Modifier.height(10.dp))
         }
     }

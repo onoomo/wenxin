@@ -39,17 +39,15 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.fortune.stall.engine.FortuneEngine
-import com.fortune.stall.engine.Tarot
 import com.fortune.stall.ui.theme.AppColors
 
-/** 结果卡片：印章落款 + 塔罗牌阵(可翻) + 卦面全文折叠 + 复制 */
+/** 结果卡片：印章落款 + 卦面全文折叠 + 复制 */
 @Composable
 fun ResultCard(output: FortuneEngine.CastOutput, onReset: () -> Unit) {
     val context = LocalContext.current
     var expanded = remember { mutableStateOf(false) }
     val firstLine = output.face.lines().firstOrNull()?.trim() ?: ""
     val warn = Regex("⚠[^\\n]*").find(output.face)?.value
-    val cards = remember(output) { parseTarotCards(output.extras["cards"]) }
     val xlrCells = remember(output) {
         if (output.method == FortuneEngine.Method.XIAOLIUREN) parseXlrCells(output.extras["xlrGongs"]) else null
     }
@@ -63,9 +61,6 @@ fun ResultCard(output: FortuneEngine.CastOutput, onReset: () -> Unit) {
     ) {
         Box(Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, top = 14.dp, bottom = 10.dp)) {
             Text(firstLine, color = AppColors.Lantern, fontSize = 12.5.sp, lineHeight = 20.sp)
-        }
-        if (cards != null && cards.isNotEmpty()) {
-            TarotSpread(cards, Modifier.padding(vertical = 8.dp))
         }
         // 小六壬：jishiyu 风格三宫格（白底黑线，点宫弹术语）
         if (xlrCells != null && xlrCells.isNotEmpty()) {
@@ -167,66 +162,4 @@ private fun ActionButton(text: String, gold: Boolean, modifier: Modifier = Modif
 private fun copyText(context: Context, text: String) {
     val cm = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
     cm.setPrimaryClip(ClipData.newPlainText("卦面", text))
-}
-
-private fun parseTarotCards(raw: String?): List<Tarot.Drawn>? {
-    if (raw.isNullOrBlank()) return null
-    return try {
-        val list = raw.split("|").mapNotNull { seg ->
-            val p = seg.split(";")
-            if (p.size >= 7) {
-                Tarot.Drawn(
-                    card = Tarot.Card(
-                        name = p[1], cn = p[0], number = p[2],
-                        type = if (p[6] == "1") "Major" else "Minor",
-                        suitCn = p[3].ifEmpty { null },
-                        suit = p.getOrNull(7)?.ifEmpty { null },
-                        rank = p.getOrNull(8)?.ifEmpty { null }
-                    ),
-                    reversed = p[4] == "1",
-                    position = p[5]
-                )
-            } else null
-        }
-        list.ifEmpty { null }
-    } catch (e: Exception) { null }
-}
-
-@Composable
-private fun TarotSpread(cards: List<Tarot.Drawn>, modifier: Modifier = Modifier) {
-    // 默认翻开显示牌面图片；点击可翻回牌背再翻开
-    val flipped = remember(cards) { Array(cards.size) { mutableStateOf(true) } }
-    Box(modifier = modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-        if (cards.size == 10) {
-            CelticCross(cards, flipped)
-        } else {
-            FlowRow(
-                horizontalArrangement = Arrangement.Center,
-                verticalArrangement = Arrangement.spacedBy(12.dp),
-                modifier = Modifier.padding(8.dp)
-            ) {
-                cards.forEachIndexed { i, c ->
-                    TarotCard(c, flipped[i].value, { flipped[i].value = !flipped[i].value })
-                }
-            }
-        }
-    }
-}
-
-@Composable
-private fun CelticCross(cards: List<Tarot.Drawn>, flipped: Array<androidx.compose.runtime.MutableState<Boolean>>) {
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Box(Modifier.size(230.dp)) {
-            Box(Modifier.align(Alignment.Center)) { TarotCard(cards[0], flipped[0].value, { flipped[0].value = !flipped[0].value }) }
-            Box(Modifier.align(Alignment.Center).graphicsLayer { rotationZ = 90f }) { TarotCard(cards[1], flipped[1].value, { flipped[1].value = !flipped[1].value }) }
-            Box(Modifier.align(Alignment.CenterStart)) { TarotCard(cards[2], flipped[2].value, { flipped[2].value = !flipped[2].value }) }
-            Box(Modifier.align(Alignment.CenterEnd)) { TarotCard(cards[5], flipped[5].value, { flipped[5].value = !flipped[5].value }) }
-            Box(Modifier.align(Alignment.TopCenter)) { TarotCard(cards[4], flipped[4].value, { flipped[4].value = !flipped[4].value }) }
-            Box(Modifier.align(Alignment.BottomCenter)) { TarotCard(cards[3], flipped[3].value, { flipped[3].value = !flipped[3].value }) }
-        }
-        Spacer(Modifier.height(18.dp))
-        FlowRow(horizontalArrangement = Arrangement.Center, verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            for (i in 6..9) TarotCard(cards[i], flipped[i].value, { flipped[i].value = !flipped[i].value })
-        }
-    }
 }

@@ -31,7 +31,6 @@ import com.fortune.stall.ui.screen.LedgerScreen
 import com.fortune.stall.ui.screen.LineageScreen
 import com.fortune.stall.ui.screen.JinkoujueCastScreen
 import com.fortune.stall.ui.screen.QiduwengCastScreen
-import com.fortune.stall.ui.screen.CardsScreen
 import com.fortune.stall.ui.screen.QianxuScreen
 import com.fortune.stall.ui.screen.SiPanXiaoLiuRenScreen
 import com.fortune.stall.ui.screen.WuXingZhanScreen
@@ -41,7 +40,6 @@ import com.fortune.stall.ui.theme.FortuneTheme
 import com.fortune.stall.util.AiSettings
 import com.fortune.stall.util.HomeTilesSettings
 import com.fortune.stall.util.Immersive
-import com.fortune.stall.util.TarotSettings
 import com.fortune.stall.util.TextPack
 
 class MainActivity : ComponentActivity() {
@@ -54,7 +52,6 @@ class MainActivity : ComponentActivity() {
         Immersive.enter(this)
 
         val db = FortuneDb(this)
-        TarotSettings.init(this)
         HomeTilesSettings.init(this)
         AiSettings.init(this)
         TextPack.init(this)
@@ -75,7 +72,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, JIANG_ADV, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, QIDUWENG, JINKOUJUE, QIANXU, CARDS, ARCHIVE, LEDGER, FAVORITES, SETTINGS, AI_CHAT }
+private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, JIANG_ADV, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, QIDUWENG, JINKOUJUE, QIANXU, ARCHIVE, LEDGER, FAVORITES, SETTINGS, AI_CHAT }
 
 @Composable
 private fun AppNavigation(
@@ -115,7 +112,6 @@ private fun AppNavigation(
             "qiduweng" -> go(Route.QIDUWENG)
             "jinkoujue" -> go(Route.JINKOUJUE)
             "qianxu" -> go(Route.QIANXU)
-            "cards", "tarot", "lenormand" -> go(Route.CARDS)
             else -> Unit
         }
     }
@@ -129,7 +125,6 @@ private fun AppNavigation(
     val sheetRoutes = setOf(
         Route.QIDUWENG,
         Route.JINKOUJUE,
-        Route.CARDS
     )
     Box(Modifier.fillMaxSize()) {
     if (route in sheetRoutes) {
@@ -143,10 +138,6 @@ private fun AppNavigation(
                     // 小六壬：先选传承
                     lineageName = null
                     go(Route.LINEAGE)
-                } else if (key == "cards" || key == "tarot" || key == "lenormand") {
-                    // 塔罗 / 雷诺曼：进牌卡合并页，一页内切换
-                    lineageName = null
-                    go(Route.CARDS)
                 } else {
                     lineageName = null
                     go(Route.CAST)
@@ -178,11 +169,6 @@ private fun AppNavigation(
         Route.QIDUWENG -> QiduwengCastScreen(db = db, onBack = { back() })
         Route.JINKOUJUE -> JinkoujueCastScreen(db = db, onBack = { back() })
         Route.QIANXU -> QianxuScreen(db = db, onBack = { back() })
-        Route.CARDS -> CardsScreen(
-            db = db,
-            onBack = { back() },
-            onTarotResult = { out -> castResult = out; go(Route.CAST_RESULT) }
-        )
         Route.CAST -> CastScreen(
             methodKey = castMethod, lineageName = lineageName, db = db, onBack = { back() },
             onResult = { out -> castResult = out; go(Route.CAST_RESULT) }

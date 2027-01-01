@@ -40,8 +40,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
-import com.fortune.stall.util.TarotImageLoader
-import com.fortune.stall.util.TarotSettings
 import com.fortune.stall.util.TextPack
 import kotlinx.coroutines.launch
 
@@ -138,11 +136,6 @@ fun SettingsScreen(
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    var downloading by remember { mutableStateOf(false) }
-    var progress by remember { mutableStateOf(0 to 78) }
-    var cachedCount by remember { mutableStateOf(0) }
-    // 扫目录移到 IO 线程，避免进入设置页时主线程阻塞
-    LaunchedEffect(Unit) { cachedCount = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { TarotImageLoader.downloadedCount(context) } }
     var textImported by remember { mutableStateOf(TextPack.hasImported()) }
     val textPackLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.OpenDocument()
@@ -167,47 +160,7 @@ fun SettingsScreen(
             onClick = onOpenArchive
         )
         Spacer(Modifier.height(2.dp))
-        // 固定两列：① 下载塔罗牌 ② 显示塔罗牌面 ③ AI设置 ④ 术法
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            SettingCard(
-                eyebrow = "牌 图",
-                title = when {
-                    downloading -> "下载中 ${progress.first}/${progress.second}"
-                    cachedCount >= 78 -> "牌图已就绪 ($cachedCount/78)"
-                    cachedCount > 0 -> "继续下载 ($cachedCount/78)"
-                    else -> "下载塔罗牌 (78 张)"
-                },
-                desc = when {
-                    downloading -> "正在从 Gitee 拉取牌面，完成后离线可用…"
-                    cachedCount >= 78 -> "78 张牌面已存本机，抽牌零流量。点击可重新下载。"
-                    else -> "点击下载 78 张牌面到本机（约 2.4MB），之后离线可用。"
-                },
-                modifier = Modifier.weight(1f),
-                onClick = {
-                    if (downloading) return@SettingCard
-                    if (cachedCount >= 78) {
-                        TarotImageLoader.clearAll(context)
-                        cachedCount = 0
-                        Toast.makeText(context, "已删除牌图，APK 保持精简", Toast.LENGTH_SHORT).show()
-                    } else {
-                        downloading = true
-                        scope.launch {
-                            val n = TarotImageLoader.downloadAll(context) { done, total -> progress = done to total }
-                            cachedCount = n
-                            downloading = false
-                            Toast.makeText(context, "牌图下载完成 $n/78，可离线看牌", Toast.LENGTH_SHORT).show()
-                        }
-                    }
-                }
-            ) { CardArrow() }
-            SettingCard(
-                eyebrow = "牌 面", title = "显示塔罗牌面",
-                desc = "关闭后牌面只显示文字；开启需先下载牌图。",
-                modifier = Modifier.weight(1f),
-                onClick = { TarotSettings.setShowCardImage(!TarotSettings.showCardImage.value) }
-            ) { SmallSwitch(TarotSettings.showCardImage.value) { TarotSettings.setShowCardImage(it) } }
-        }
-        Spacer(Modifier.height(10.dp))
+        // AI设置 术法
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             SettingCard(
                 eyebrow = "智 能", title = "AI 设置",
@@ -273,20 +226,3 @@ private fun CardArrow() {
 
 /** 卡片尾部小开关 */
 @Composable
-private fun SmallSwitch(checked: Boolean, onChecked: (Boolean) -> Unit) {
-    Box(
-        Modifier.size(52.dp, 32.dp)
-            .scale(0.82f)
-            .clip(RoundedCornerShape(16.dp))
-            .background(if (checked) AppColors.Lantern else AppColors.Shop2)
-            .clickable { onChecked(!checked) }
-    ) {
-        Box(
-            Modifier.size(24.dp)
-                .align(if (checked) Alignment.CenterEnd else Alignment.CenterStart)
-                .padding(4.dp)
-                .clip(androidx.compose.foundation.shape.CircleShape)
-                .background(if (checked) AppColors.Ink else AppColors.Muted)
-        )
-    }
-}
