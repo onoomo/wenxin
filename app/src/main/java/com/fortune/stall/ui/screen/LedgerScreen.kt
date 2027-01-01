@@ -68,9 +68,7 @@ private data class LedgerCategory(val name: String, val methods: Set<String>?)
 /** 卦账顶部分类条（第一行固定展示，点击展开全部） */
 private val LEDGER_CATEGORIES = listOf(
     LedgerCategory("全部", null),
-    LedgerCategory("六爻", setOf("liuyao")),
-    LedgerCategory("梅花", setOf("meihua")),
-    LedgerCategory("六壬", setOf("daliuren", "xiaoliuren")),
+    LedgerCategory("小六壬", setOf("xiaoliuren")),
     LedgerCategory("戚都翁", setOf("qiduweng")),
     LedgerCategory("潜虚", setOf("qianxu")),
     LedgerCategory("塔罗", setOf("tarot")),

@@ -38,7 +38,6 @@ data class Lineage(
 
 // 内置两套算法，各对应一门真实传承：
 // 小六壬 —— 小六壬三宫断卦（君谦一脉理法 + 取象大全 + 道家小六壬 汇编而成）
-// 六爻   —— 传统纳甲筮法（京房纳甲，取通行传统规则整理）
 // 不虚构额外门派；每门只有内置算法真实存在的这一项。
 private val XIAO_LINEAGES = listOf(
     Lineage("daojia", "道", "道 家 六 宫", "道家小六壬",
@@ -53,16 +52,9 @@ private val XIAO_LINEAGES = listOf(
         "三传落宫、六宫全排。六亲六神五星气盛气弱并参，移植自易策盘四盘小六壬。")
 )
 
-private val LIUYAO_LINEAGES = listOf(
-    Lineage("najia", "爻", "纳 甲 筮 法", "传统纳甲筮法",
-        "京房纳甲装卦，用神为纲、月日为权。取通行传统规则整理。"),
-    Lineage("liuyupaipan", "盘", "吉 时 雨 排 盘", "六爻排盘",
-        "铜钱摇卦纳甲装卦：六亲、六神、世应、动变、伏神、神煞，一卦排到底。")
-)
 
 fun lineagesFor(methodKey: String): List<Lineage> = when (methodKey) {
     "xiaoliuren" -> XIAO_LINEAGES
-    "liuyao" -> LIUYAO_LINEAGES
     else -> emptyList()
 }
 

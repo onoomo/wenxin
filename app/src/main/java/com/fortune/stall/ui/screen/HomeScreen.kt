@@ -137,7 +137,7 @@ fun HomeScreen(
                     key.isEmpty() -> Toast.makeText(
                         context, "「$label」排盘功能移植中，敬请期待", Toast.LENGTH_SHORT
                     ).show()
-                    key in listOf("xiaoliuren", "liuyao", "cards") -> onOpenCast(key)
+                    key in listOf("xiaoliuren", "cards") -> onOpenCast(key)
                     else -> onOpenJishiyuModule(key)
                 }
             }

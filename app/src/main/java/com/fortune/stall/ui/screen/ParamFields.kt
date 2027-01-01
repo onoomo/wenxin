@@ -71,13 +71,7 @@ fun ParamFields(
             }
             Spacer(Modifier.height(10.dp))
         }
-        methodKey == "liuyao" && id == "numbers" -> {
-            FieldLabel("报三个数：下卦(1-8)、上卦(1-8)、动爻(1-6)")
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Box(Modifier.weight(1f)) { NumField(pA, onA, "下卦", enabled = enabled) }
-                Box(Modifier.weight(1f)) { NumField(pB, onB, "上卦", enabled = enabled) }
-                Box(Modifier.weight(1f)) { NumField(pC, onC, "动爻", enabled = enabled) }
-            }
+        false -> {
             Spacer(Modifier.height(10.dp))
         }
         methodKey == "tarot" && id == "custom" -> {

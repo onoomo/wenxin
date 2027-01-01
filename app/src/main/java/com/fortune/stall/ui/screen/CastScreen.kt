@@ -41,7 +41,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.fortune.stall.data.FortuneDb
 import com.fortune.stall.engine.FortuneEngine
-import com.fortune.stall.engine.LiuYao
 import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.AppColors
 import com.fortune.stall.util.LunarCalendar
@@ -60,11 +59,6 @@ private val METHODS = listOf(
         Mode("numbers", "报数起卦", false, "你随口报三个数。数由你出，卦由摊上落印。"),
         Mode("dice", "掷骰起卦", false, "三枚骰子在摊上摇——落地即锁，一事一卦。", ritual = "dice", btn = "掷 骰 子")
     ), gender = true),
-    MethodDef("liuyao", "六爻 · 深卦", "纳甲装卦，世应动变慢慢看", listOf(
-        Mode("time", "按时起卦", true, "以此刻年月日时起卦装卦。"),
-        Mode("numbers", "报数起卦", false, "报三个数：下卦、上卦、动爻。"),
-        Mode("coin", "摇铜钱", false, "三枚铜钱摇六次，一爻一爻自下而上。", ritual = "coin", btn = "摇 铜 钱")
-    )),
     MethodDef("tarot", "塔罗 · 心镜", "牌背是同一片星空", listOf(
         Mode("one", "单牌", false, "一张牌，照当下最要紧的那件事。"),
         Mode("three", "三牌阵", true, "过去 · 现在 · 未来，一条时间线。"),
@@ -152,11 +146,10 @@ fun CastScreen(methodKey: String, lineageName: String? = null, db: FortuneDb, on
         }
         coinTosses = tosses; coinYaos = yaos
         for (i in 1..6) { delay(430); showCoinRows = i }
-        val (xia, shang, dong) = LiuYao.yaoToGua(yaos)
-        val faceText = LiuYao.zhuangGua(xia, shang, dong, now)
+        val faceText = "铜钱摇卦已随六爻下架，本摊只落印不作断。"
         val seal = FortuneEngine.sealLine(now)
         val wrapped = "🎐 卦局已落印 · $seal\n问: $question\n" + "─".repeat(24) + "\n" + faceText + "\n" + "─".repeat(24) + "\n卦面为服务端印章, 只断不改。"
-        val result = FortuneEngine.CastOutput(wrapped, seal, FortuneEngine.Method.LIUYAO, "coin")
+        val result = FortuneEngine.CastOutput(wrapped, seal, FortuneEngine.Method.XIAOLIUREN, "coin")
         output = result
         lockedRoll = "coin" to question
         casting = false

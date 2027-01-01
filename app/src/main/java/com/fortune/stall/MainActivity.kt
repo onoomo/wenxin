@@ -29,11 +29,8 @@ import com.fortune.stall.ui.screen.JiangAdvancedScreen
 import com.fortune.stall.ui.screen.JiangScreen
 import com.fortune.stall.ui.screen.LedgerScreen
 import com.fortune.stall.ui.screen.LineageScreen
-import com.fortune.stall.ui.screen.LiuyaoCastScreen
 import com.fortune.stall.ui.screen.JinkoujueCastScreen
 import com.fortune.stall.ui.screen.QiduwengCastScreen
-import com.fortune.stall.ui.screen.LiuRenCastScreen
-import com.fortune.stall.ui.screen.MeiHuaCastScreen
 import com.fortune.stall.ui.screen.CardsScreen
 import com.fortune.stall.ui.screen.QianxuScreen
 import com.fortune.stall.ui.screen.SiPanXiaoLiuRenScreen
@@ -78,7 +75,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, JIANG_ADV, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, LIUYAO_PAI, QIDUWENG, JINKOUJUE, DALIUREN, MEIHUA, QIANXU, CARDS, ARCHIVE, LEDGER, FAVORITES, SETTINGS, AI_CHAT }
+private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, JIANG_ADV, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, QIDUWENG, JINKOUJUE, QIANXU, CARDS, ARCHIVE, LEDGER, FAVORITES, SETTINGS, AI_CHAT }
 
 @Composable
 private fun AppNavigation(
@@ -117,8 +114,6 @@ private fun AppNavigation(
             "wuxingzhan" -> go(Route.WUXINGZHAN)
             "qiduweng" -> go(Route.QIDUWENG)
             "jinkoujue" -> go(Route.JINKOUJUE)
-            "daliuren" -> go(Route.DALIUREN)
-            "meihua", "meihua-time", "meihua-num" -> go(Route.MEIHUA)
             "qianxu" -> go(Route.QIANXU)
             "cards", "tarot", "lenormand" -> go(Route.CARDS)
             else -> Unit
@@ -134,7 +129,6 @@ private fun AppNavigation(
     val sheetRoutes = setOf(
         Route.QIDUWENG,
         Route.JINKOUJUE,
-        Route.DALIUREN, Route.MEIHUA,
         Route.CARDS
     )
     Box(Modifier.fillMaxSize()) {
@@ -145,8 +139,8 @@ private fun AppNavigation(
         Route.HOME -> HomeScreen(
             onOpenCast = { key ->
                 castMethod = key
-                if (key == "xiaoliuren" || key == "liuyao") {
-                    // 小六壬 / 六爻：先选传承
+                if (key == "xiaoliuren") {
+                    // 小六壬：先选传承
                     lineageName = null
                     go(Route.LINEAGE)
                 } else if (key == "cards" || key == "tarot" || key == "lenormand") {
@@ -163,7 +157,7 @@ private fun AppNavigation(
         )
         Route.LINEAGE -> LineageScreen(
             methodKey = castMethod,
-            methodTitle = if (castMethod == "xiaoliuren") "小六壬 · 快卦" else "六爻 · 深卦",
+            methodTitle = "小六壬 · 快卦",
             onBack = { back() },
             onPick = { lin ->
                 lineageName = lin.title
@@ -172,7 +166,6 @@ private fun AppNavigation(
                     "jiang" -> replaceTop(Route.JIANG)
                     "jiang_adv" -> replaceTop(Route.JIANG_ADV)
                     "sipan" -> replaceTop(Route.SIPAN_LIUREN)
-                    "liuyupaipan" -> replaceTop(Route.LIUYAO_PAI)
                     else -> replaceTop(Route.CAST)
                 }
             }
@@ -182,11 +175,8 @@ private fun AppNavigation(
         Route.DAOJIA_LIUREN -> DaoJiaLiuRenScreen(db = db, onBack = { back() })
         Route.SIPAN_LIUREN -> SiPanXiaoLiuRenScreen(db = db, onBack = { back() })
         Route.WUXINGZHAN -> WuXingZhanScreen(db = db, onBack = { back() })
-        Route.LIUYAO_PAI -> LiuyaoCastScreen(db = db, onBack = { back() })
         Route.QIDUWENG -> QiduwengCastScreen(db = db, onBack = { back() })
         Route.JINKOUJUE -> JinkoujueCastScreen(db = db, onBack = { back() })
-        Route.DALIUREN -> LiuRenCastScreen(db = db, onBack = { back() })
-        Route.MEIHUA -> MeiHuaCastScreen(db = db, onBack = { back() })
         Route.QIANXU -> QianxuScreen(db = db, onBack = { back() })
         Route.CARDS -> CardsScreen(
             db = db,
