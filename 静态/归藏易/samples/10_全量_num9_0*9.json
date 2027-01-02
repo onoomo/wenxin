@@ -1,0 +1,262 @@
+{
+ "one": {
+  "num": 10,
+  "xianNum": 1,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": "坎",
+  "zhi": [
+   "子"
+  ],
+  "luck": "",
+  "symbol": "☵",
+  "orgName": "杀",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "baZiInfo": {
+  "bazi": "乙巳 戊子 丙子 戊戌",
+  "lunarDate": "二〇二五年冬月十四",
+  "solarDate": "2026-01-02",
+  "lunarToNum": "2025-11-14",
+  "dayXun": "甲戌",
+  "jieQi": "冬至",
+  "year": {
+   "gan": "乙",
+   "ganColor": "green",
+   "zhi": "巳",
+   "zhiColor": "red",
+   "naYin": "覆灯火",
+   "xunkong": "寅卯"
+  },
+  "month": {
+   "gan": "戊",
+   "ganColor": "brown",
+   "zhi": "子",
+   "zhiColor": "blue",
+   "naYin": "霹雳火",
+   "xunkong": "午未"
+  },
+  "day": {
+   "gan": "丙",
+   "ganColor": "red",
+   "zhi": "子",
+   "zhiColor": "blue",
+   "naYin": "涧下水",
+   "xunkong": "申酉"
+  },
+  "time": {
+   "gan": "戊",
+   "ganColor": "brown",
+   "zhi": "戌",
+   "zhiColor": "brown",
+   "naYin": "平地木",
+   "xunkong": "辰巳"
+  }
+ },
+ "two": {
+  "num": 20,
+  "xianNum": 2,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": "坤",
+  "zhi": [
+   "未",
+   "申"
+  ],
+  "luck": "",
+  "symbol": "☷",
+  "orgName": "动",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "three": {
+  "num": 30,
+  "xianNum": 3,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": "震",
+  "zhi": [
+   "卯"
+  ],
+  "luck": "",
+  "symbol": "☳",
+  "orgName": "藏",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "four": {
+  "num": 40,
+  "xianNum": 4,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": "巽",
+  "zhi": [
+   "辰",
+   "巳"
+  ],
+  "luck": "",
+  "symbol": "☴",
+  "orgName": "长",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "five": {
+  "num": 50,
+  "xianNum": 5,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": " ",
+  "zhi": [],
+  "luck": "",
+  "orgName": " ",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "six": {
+  "num": 60,
+  "xianNum": 6,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": "乾",
+  "zhi": [
+   "戌",
+   "亥"
+  ],
+  "luck": "",
+  "symbol": "☰",
+  "orgName": "归",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "seven": {
+  "num": 70,
+  "xianNum": 7,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": "兑",
+  "zhi": [
+   "酉"
+  ],
+  "luck": "",
+  "symbol": "☱",
+  "orgName": "止",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "eight": {
+  "num": 80,
+  "xianNum": 8,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": "艮",
+  "zhi": [
+   "丑",
+   "寅"
+  ],
+  "luck": "",
+  "symbol": "☶",
+  "orgName": "生",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "nine": {
+  "num": 90,
+  "xianNum": 9,
+  "houNum": 0,
+  "text": "空亡",
+  "wangShuai": "",
+  "palace": "离",
+  "zhi": [
+   "午"
+  ],
+  "luck": "",
+  "symbol": "☲",
+  "orgName": "育",
+  "details": [
+   "空亡，无运，无贵，无禄，无贵禄。",
+   "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+  ]
+ },
+ "branchYearWindow": {
+  "window12": [
+   {
+    "zhi": "巳",
+    "num": 2026
+   },
+   {
+    "zhi": "午",
+    "num": 2027
+   },
+   {
+    "zhi": "未",
+    "num": 2028
+   },
+   {
+    "zhi": "申",
+    "num": 2029
+   },
+   {
+    "zhi": "酉",
+    "num": 2030
+   },
+   {
+    "zhi": "戌",
+    "num": 2031
+   },
+   {
+    "zhi": "亥",
+    "num": 2032
+   },
+   {
+    "zhi": "子",
+    "num": 2033
+   },
+   {
+    "zhi": "丑",
+    "num": 2034
+   },
+   {
+    "zhi": "寅",
+    "num": 2035
+   },
+   {
+    "zhi": "卯",
+    "num": 2036
+   },
+   {
+    "zhi": "辰",
+    "num": 2037
+   }
+  ],
+  "basePair": {
+   "zhi": "巳",
+   "num": 2026
+  },
+  "page": 0
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "one": {
+  "num": 15,
+  "xianNum": 1,
+  "houNum": 5,
+  "text": "X",
+  "wangShuai": "X",
+  "palace": "X",
+  "zhi": [
+   "X"
+  ],
+  "luck": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ],
+  "symbol": "X"
+ },
+ "baZiInfo": {
+  "bazi": "乙巳 戊子 丙子 戊戌",
+  "lunarDate": "二〇二五年冬月十四",
+  "solarDate": "2026-01-02",
+  "lunarToNum": "2025-11-14",
+  "dayXun": "甲戌",
+  "jieQi": "冬至",
+  "year": {
+   "gan": "乙",
+   "ganColor": "green",
+   "zhi": "巳",
+   "zhiColor": "red",
+   "naYin": "覆灯火",
+   "xunkong": "寅卯"
+  },
+  "month": {
+   "gan": "戊",
+   "ganColor": "brown",
+   "zhi": "子",
+   "zhiColor": "blue",
+   "naYin": "霹雳火",
+   "xunkong": "午未"
+  },
+  "day": {
+   "gan": "丙",
+   "ganColor": "red",
+   "zhi": "子",
+   "zhiColor": "blue",
+   "naYin": "涧下水",
+   "xunkong": "申酉"
+  },
+  "time": {
+   "gan": "戊",
+   "ganColor": "brown",
+   "zhi": "戌",
+   "zhiColor": "brown",
+   "naYin": "平地木",
+   "xunkong": "辰巳"
+  }
+ },
+ "two": {
+  "num": 23,
+  "xianNum": 2,
+  "houNum": 3,
+  "text": "X",
+  "wangShuai": "X",
+  "palace": "X",
+  "zhi": [
+   "X",
+   "X"
+  ],
+  "luck": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ],
+  "symbol": "X"
+ },
+ "three": {
+  "num": 38,
+  "xianNum": 3,
+  "houNum": 8,
+  "text": "X",
+  "wangShuai": "X",
+  "palace": "X",
+  "zhi": [
+   "X"
+  ],
+  "luck": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ],
+  "symbol": "X"
+ },
+ "four": {
+  "num": 46,
+  "xianNum": 4,
+  "houNum": 6,
+  "text": "X",
+  "wangShuai": "X",
+  "palace": "X",
+  "zhi": [
+   "X",
+   "X"
+  ],
+  "luck": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ],
+  "symbol": "X"
+ },
+ "five": {
+  "num": 57,
+  "xianNum": 5,
+  "houNum": 7,
+  "text": "X",
+  "wangShuai": "X",
+  "palace": "X",
+  "zhi": [
+   "X"
+  ],
+  "luck": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ],
+  "symbol": "X"
+ },
+ "six": {
+  "num": 62,
+  "xianNum": 6,
+  "houNum": 2,
+  "text": "X",
+  "wangShuai": "X",
+  "palace": "X",
+  "zhi": [
+   "X",
+   "X"
+  ],
+  "luck": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ],
+  "symbol": "X"
+ },
+ "seven": {
+  "num": 70,
+  "xianNum": 7,
+  "houNum": 0,
+  "text": "X",
+  "wangShuai": "",
+  "palace": "X",
+  "zhi": [
+   "X"
+  ],
+  "luck": "",
+  "symbol": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ]
+ },
+ "eight": {
+  "num": 80,
+  "xianNum": 8,
+  "houNum": 0,
+  "text": "X",
+  "wangShuai": "",
+  "palace": "X",
+  "zhi": [
+   "X",
+   "X"
+  ],
+  "luck": "",
+  "symbol": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ]
+ },
+ "nine": {
+  "num": 98,
+  "xianNum": 9,
+  "houNum": 8,
+  "text": "X",
+  "wangShuai": "X",
+  "palace": "X",
+  "zhi": [
+   "X"
+  ],
+  "luck": "X",
+  "orgName": "X",
+  "details": [
+   "X",
+   "X"
+  ],
+  "symbol": "X"
+ },
+ "branchYearWindow": {
+  "window12": [
+   {
+    "zhi": "巳",
+    "num": 2026
+   },
+   {
+    "zhi": "午",
+    "num": 2027
+   },
+   {
+    "zhi": "未",
+    "num": 2028
+   },
+   {
+    "zhi": "申",
+    "num": 2029
+   },
+   {
+    "zhi": "酉",
+    "num": 2030
+   },
+   {
+    "zhi": "戌",
+    "num": 2031
+   },
+   {
+    "zhi": "亥",
+    "num": 2032
+   },
+   {
+    "zhi": "子",
+    "num": 2033
+   },
+   {
+    "zhi": "丑",
+    "num": 2034
+   },
+   {
+    "zhi": "寅",
+    "num": 2035
+   },
+   {
+    "zhi": "卯",
+    "num": 2036
+   },
+   {
+    "zhi": "辰",
+    "num": 2037
+   }
+  ],
+  "basePair": {
+   "zhi": "巳",
+   "num": 2026
+  },
+  "page": 0
+ }
+}

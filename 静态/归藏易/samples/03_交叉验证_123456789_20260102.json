@@ -1,0 +1,267 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "one": {
+   "num": 11,
+   "xianNum": 1,
+   "houNum": 1,
+   "text": "动",
+   "wangShuai": "甲",
+   "palace": "坎",
+   "zhi": [
+    "子"
+   ],
+   "luck": "平",
+   "orgName": "杀",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☵"
+  },
+  "baZiInfo": {
+   "bazi": "乙巳 戊子 丙子 戊戌",
+   "lunarDate": "二〇二五年冬月十四",
+   "solarDate": "2026-01-02",
+   "lunarToNum": "2025-11-14",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "乙",
+    "ganColor": "green",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "覆灯火",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "戊",
+    "ganColor": "brown",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "霹雳火",
+    "xunkong": "午未"
+   },
+   "day": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "涧下水",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "戊",
+    "ganColor": "brown",
+    "zhi": "戌",
+    "zhiColor": "brown",
+    "naYin": "平地木",
+    "xunkong": "辰巳"
+   }
+  },
+  "two": {
+   "num": 22,
+   "xianNum": 2,
+   "houNum": 2,
+   "text": "动",
+   "wangShuai": "甲",
+   "palace": "坤",
+   "zhi": [
+    "未",
+    "申"
+   ],
+   "luck": "平",
+   "orgName": "动",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☷"
+  },
+  "three": {
+   "num": 33,
+   "xianNum": 3,
+   "houNum": 3,
+   "text": "动",
+   "wangShuai": "丁",
+   "palace": "震",
+   "zhi": [
+    "卯"
+   ],
+   "luck": "平",
+   "orgName": "藏",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☳"
+  },
+  "four": {
+   "num": 44,
+   "xianNum": 4,
+   "houNum": 4,
+   "text": "动",
+   "wangShuai": "丁",
+   "palace": "巽",
+   "zhi": [
+    "辰",
+    "巳"
+   ],
+   "luck": "平",
+   "orgName": "长",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☴"
+  },
+  "five": {
+   "num": 55,
+   "xianNum": 5,
+   "houNum": 5,
+   "text": "动",
+   "wangShuai": "x5",
+   "palace": "",
+   "zhi": [],
+   "luck": "",
+   "orgName": "动",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☷"
+  },
+  "six": {
+   "num": 66,
+   "xianNum": 6,
+   "houNum": 6,
+   "text": "动",
+   "wangShuai": "丙",
+   "palace": "乾",
+   "zhi": [
+    "戌",
+    "亥"
+   ],
+   "luck": "平",
+   "orgName": "归",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☰"
+  },
+  "seven": {
+   "num": 77,
+   "xianNum": 7,
+   "houNum": 7,
+   "text": "动",
+   "wangShuai": "丙",
+   "palace": "兑",
+   "zhi": [
+    "酉"
+   ],
+   "luck": "平",
+   "orgName": "止",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☱"
+  },
+  "eight": {
+   "num": 88,
+   "xianNum": 8,
+   "houNum": 8,
+   "text": "动",
+   "wangShuai": "乙",
+   "palace": "艮",
+   "zhi": [
+    "丑",
+    "寅"
+   ],
+   "luck": "平",
+   "orgName": "生",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☶"
+  },
+  "nine": {
+   "num": 99,
+   "xianNum": 9,
+   "houNum": 9,
+   "text": "动",
+   "wangShuai": "乙",
+   "palace": "离",
+   "zhi": [
+    "午"
+   ],
+   "luck": "平",
+   "orgName": "育",
+   "details": [
+    "被动，保守，谨慎，不敢冒险，错失良机。",
+    "※流年逢之，当年整体运势平平，无太大起伏变化。"
+   ],
+   "symbol": "☲"
+  },
+  "branchYearWindow": {
+   "window12": [
+    {
+     "zhi": "巳",
+     "num": 2026
+    },
+    {
+     "zhi": "午",
+     "num": 2027
+    },
+    {
+     "zhi": "未",
+     "num": 2028
+    },
+    {
+     "zhi": "申",
+     "num": 2029
+    },
+    {
+     "zhi": "酉",
+     "num": 2030
+    },
+    {
+     "zhi": "戌",
+     "num": 2031
+    },
+    {
+     "zhi": "亥",
+     "num": 2032
+    },
+    {
+     "zhi": "子",
+     "num": 2033
+    },
+    {
+     "zhi": "丑",
+     "num": 2034
+    },
+    {
+     "zhi": "寅",
+     "num": 2035
+    },
+    {
+     "zhi": "卯",
+     "num": 2036
+    },
+    {
+     "zhi": "辰",
+     "num": 2037
+    }
+   ],
+   "basePair": {
+    "zhi": "巳",
+    "num": 2026
+   },
+   "page": 0
+  }
+ }
+}

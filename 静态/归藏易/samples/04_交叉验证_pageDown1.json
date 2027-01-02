@@ -1,0 +1,269 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "one": {
+   "num": 15,
+   "xianNum": 1,
+   "houNum": 5,
+   "text": "杀",
+   "wangShuai": "x5",
+   "palace": "坎",
+   "zhi": [
+    "子"
+   ],
+   "luck": "凶",
+   "orgName": "杀",
+   "details": [
+    "破财，存不住钱，花销大，主官司。",
+    "※流年逢之，当年整体运势凶，主破财。"
+   ],
+   "symbol": "☵"
+  },
+  "baZiInfo": {
+   "bazi": "乙巳 戊子 丙子 戊戌",
+   "lunarDate": "二〇二五年冬月十四",
+   "solarDate": "2026-01-02",
+   "lunarToNum": "2025-11-14",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "乙",
+    "ganColor": "green",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "覆灯火",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "戊",
+    "ganColor": "brown",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "霹雳火",
+    "xunkong": "午未"
+   },
+   "day": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "涧下水",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "戊",
+    "ganColor": "brown",
+    "zhi": "戌",
+    "zhiColor": "brown",
+    "naYin": "平地木",
+    "xunkong": "辰巳"
+   }
+  },
+  "two": {
+   "num": 23,
+   "xianNum": 2,
+   "houNum": 3,
+   "text": "藏",
+   "wangShuai": "丁",
+   "palace": "坤",
+   "zhi": [
+    "未",
+    "申"
+   ],
+   "luck": "凶",
+   "orgName": "动",
+   "details": [
+    "口才好，犯小人，口舌是非多，嘴硬，身体差。",
+    "※流年逢之，当年整体运势凶，口舌、是非小人比较多，身体不好。"
+   ],
+   "symbol": "☷"
+  },
+  "three": {
+   "num": 38,
+   "xianNum": 3,
+   "houNum": 8,
+   "text": "育",
+   "wangShuai": "丙",
+   "palace": "震",
+   "zhi": [
+    "卯"
+   ],
+   "luck": "凶",
+   "orgName": "藏",
+   "details": [
+    "消极，抑郁，欲望强，好色，人际关系差。",
+    "※流年逢之，当年整体运势凶，那一年整体比较消极。"
+   ],
+   "symbol": "☳"
+  },
+  "four": {
+   "num": 46,
+   "xianNum": 4,
+   "houNum": 6,
+   "text": "藏",
+   "wangShuai": "丙",
+   "palace": "巽",
+   "zhi": [
+    "辰",
+    "巳"
+   ],
+   "luck": "凶",
+   "orgName": "长",
+   "details": [
+    "口才好，犯小人，口舌是非多，嘴硬，身体差。",
+    "※流年逢之，当年整体运势凶，口舌、是非小人比较多，身体不好。"
+   ],
+   "symbol": "☴"
+  },
+  "five": {
+   "num": 57,
+   "xianNum": 5,
+   "houNum": 7,
+   "text": "止",
+   "wangShuai": "x5",
+   "palace": "兑",
+   "zhi": [
+    "酉"
+   ],
+   "luck": "吉",
+   "orgName": "止",
+   "details": [
+    "利财，善良，天真，容易被骗，有玄学天赋。",
+    "※流年逢之，当年整体运势吉，财运不错。"
+   ],
+   "symbol": "☱"
+  },
+  "six": {
+   "num": 62,
+   "xianNum": 6,
+   "houNum": 2,
+   "text": "归",
+   "wangShuai": "丁",
+   "palace": "乾",
+   "zhi": [
+    "戌",
+    "亥"
+   ],
+   "luck": "吉",
+   "orgName": "归",
+   "details": [
+    "利财，辛苦，压力大，权势，技术，专业，睡眠、颈椎差。",
+    "※流年逢之，当年整体运势吉，财运不错，但是压力也比较大，睡眠不好或者颈椎差。"
+   ],
+   "symbol": "☰"
+  },
+  "seven": {
+   "num": 70,
+   "xianNum": 7,
+   "houNum": 0,
+   "text": "空亡",
+   "wangShuai": "",
+   "palace": "兑",
+   "zhi": [
+    "酉"
+   ],
+   "luck": "",
+   "symbol": "☱",
+   "orgName": "止",
+   "details": [
+    "空亡，无运，无贵，无禄，无贵禄。",
+    "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+   ]
+  },
+  "eight": {
+   "num": 80,
+   "xianNum": 8,
+   "houNum": 0,
+   "text": "空亡",
+   "wangShuai": "",
+   "palace": "艮",
+   "zhi": [
+    "丑",
+    "寅"
+   ],
+   "luck": "",
+   "symbol": "☶",
+   "orgName": "生",
+   "details": [
+    "空亡，无运，无贵，无禄，无贵禄。",
+    "※流年逢之，当年整体运无贵禄，无贵，无禄，无运。"
+   ]
+  },
+  "nine": {
+   "num": 98,
+   "xianNum": 9,
+   "houNum": 8,
+   "text": "藏",
+   "wangShuai": "乙",
+   "palace": "离",
+   "zhi": [
+    "午"
+   ],
+   "luck": "凶",
+   "orgName": "育",
+   "details": [
+    "口才好，犯小人，口舌是非多，嘴硬，身体差。",
+    "※流年逢之，当年整体运势凶，口舌、是非小人比较多，身体不好。"
+   ],
+   "symbol": "☲"
+  },
+  "branchYearWindow": {
+   "window12": [
+    {
+     "zhi": "巳",
+     "num": 2038
+    },
+    {
+     "zhi": "午",
+     "num": 2039
+    },
+    {
+     "zhi": "未",
+     "num": 2040
+    },
+    {
+     "zhi": "申",
+     "num": 2041
+    },
+    {
+     "zhi": "酉",
+     "num": 2042
+    },
+    {
+     "zhi": "戌",
+     "num": 2043
+    },
+    {
+     "zhi": "亥",
+     "num": 2044
+    },
+    {
+     "zhi": "子",
+     "num": 2045
+    },
+    {
+     "zhi": "丑",
+     "num": 2046
+    },
+    {
+     "zhi": "寅",
+     "num": 2047
+    },
+    {
+     "zhi": "卯",
+     "num": 2048
+    },
+    {
+     "zhi": "辰",
+     "num": 2049
+    }
+   ],
+   "basePair": {
+    "zhi": "巳",
+    "num": 2026
+   },
+   "page": 1
+  }
+ }
+}
