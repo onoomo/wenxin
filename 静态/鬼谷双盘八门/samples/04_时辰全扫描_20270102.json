@@ -1,0 +1,218 @@
+[
+ {
+  "time": "00:30",
+  "bazi": "丙午庚子辛巳戊子",
+  "zhishiSum": 31,
+  "zhishiMod9": 4,
+  "shenSum": 23,
+  "xunshou": "甲申",
+  "zhishi": "后天巽宫"
+ },
+ {
+  "time": "01:30",
+  "bazi": "丙午庚子辛巳己丑",
+  "zhishiSum": 32,
+  "zhishiMod9": 5,
+  "shenSum": 24,
+  "xunshou": "甲申",
+  "zhishi": "后天艮宫"
+ },
+ {
+  "time": "02:30",
+  "bazi": "丙午庚子辛巳己丑",
+  "zhishiSum": 32,
+  "zhishiMod9": 5,
+  "shenSum": 24,
+  "xunshou": "甲申",
+  "zhishi": "后天艮宫"
+ },
+ {
+  "time": "03:30",
+  "bazi": "丙午庚子辛巳庚寅",
+  "zhishiSum": 21,
+  "zhishiMod9": 3,
+  "shenSum": 25,
+  "xunshou": "甲申",
+  "zhishi": "后天震宫"
+ },
+ {
+  "time": "04:30",
+  "bazi": "丙午庚子辛巳庚寅",
+  "zhishiSum": 21,
+  "zhishiMod9": 3,
+  "shenSum": 25,
+  "xunshou": "甲申",
+  "zhishi": "后天震宫"
+ },
+ {
+  "time": "05:30",
+  "bazi": "丙午庚子辛巳辛卯",
+  "zhishiSum": 22,
+  "zhishiMod9": 4,
+  "shenSum": 26,
+  "xunshou": "甲申",
+  "zhishi": "后天巽宫"
+ },
+ {
+  "time": "06:30",
+  "bazi": "丙午庚子辛巳辛卯",
+  "zhishiSum": 22,
+  "zhishiMod9": 4,
+  "shenSum": 26,
+  "xunshou": "甲申",
+  "zhishi": "后天巽宫"
+ },
+ {
+  "time": "07:30",
+  "bazi": "丙午庚子辛巳壬辰",
+  "zhishiSum": 23,
+  "zhishiMod9": 5,
+  "shenSum": 27,
+  "xunshou": "甲申",
+  "zhishi": "后天艮宫"
+ },
+ {
+  "time": "08:30",
+  "bazi": "丙午庚子辛巳壬辰",
+  "zhishiSum": 23,
+  "zhishiMod9": 5,
+  "shenSum": 27,
+  "xunshou": "甲申",
+  "zhishi": "后天艮宫"
+ },
+ {
+  "time": "09:30",
+  "bazi": "丙午庚子辛巳癸巳",
+  "zhishiSum": 24,
+  "zhishiMod9": 6,
+  "shenSum": 28,
+  "xunshou": "甲申",
+  "zhishi": "后天乾宫"
+ },
+ {
+  "time": "10:30",
+  "bazi": "丙午庚子辛巳癸巳",
+  "zhishiSum": 24,
+  "zhishiMod9": 6,
+  "shenSum": 28,
+  "xunshou": "甲申",
+  "zhishi": "后天乾宫"
+ },
+ {
+  "time": "11:30",
+  "bazi": "丙午庚子辛巳甲午",
+  "zhishiSum": 25,
+  "zhishiMod9": 7,
+  "shenSum": 19,
+  "xunshou": "甲午",
+  "zhishi": "后天兑宫"
+ },
+ {
+  "time": "12:30",
+  "bazi": "丙午庚子辛巳甲午",
+  "zhishiSum": 25,
+  "zhishiMod9": 7,
+  "shenSum": 19,
+  "xunshou": "甲午",
+  "zhishi": "后天兑宫"
+ },
+ {
+  "time": "13:30",
+  "bazi": "丙午庚子辛巳乙未",
+  "zhishiSum": 26,
+  "zhishiMod9": 8,
+  "shenSum": 20,
+  "xunshou": "甲午",
+  "zhishi": "后天艮宫"
+ },
+ {
+  "time": "14:30",
+  "bazi": "丙午庚子辛巳乙未",
+  "zhishiSum": 26,
+  "zhishiMod9": 8,
+  "shenSum": 20,
+  "xunshou": "甲午",
+  "zhishi": "后天艮宫"
+ },
+ {
+  "time": "15:30",
+  "bazi": "丙午庚子辛巳丙申",
+  "zhishiSum": 27,
+  "zhishiMod9": 9,
+  "shenSum": 21,
+  "xunshou": "甲午",
+  "zhishi": "后天离宫"
+ },
+ {
+  "time": "16:30",
+  "bazi": "丙午庚子辛巳丙申",
+  "zhishiSum": 27,
+  "zhishiMod9": 9,
+  "shenSum": 21,
+  "xunshou": "甲午",
+  "zhishi": "后天离宫"
+ },
+ {
+  "time": "17:30",
+  "bazi": "丙午庚子辛巳丁酉",
+  "zhishiSum": 28,
+  "zhishiMod9": 1,
+  "shenSum": 22,
+  "xunshou": "甲午",
+  "zhishi": "后天坎宫"
+ },
+ {
+  "time": "18:30",
+  "bazi": "丙午庚子辛巳丁酉",
+  "zhishiSum": 28,
+  "zhishiMod9": 1,
+  "shenSum": 22,
+  "xunshou": "甲午",
+  "zhishi": "后天坎宫"
+ },
+ {
+  "time": "19:30",
+  "bazi": "丙午庚子辛巳戊戌",
+  "zhishiSum": 29,
+  "zhishiMod9": 2,
+  "shenSum": 23,
+  "xunshou": "甲午",
+  "zhishi": "后天坤宫"
+ },
+ {
+  "time": "20:30",
+  "bazi": "丙午庚子辛巳戊戌",
+  "zhishiSum": 29,
+  "zhishiMod9": 2,
+  "shenSum": 23,
+  "xunshou": "甲午",
+  "zhishi": "后天坤宫"
+ },
+ {
+  "time": "21:30",
+  "bazi": "丙午庚子辛巳己亥",
+  "zhishiSum": 30,
+  "zhishiMod9": 3,
+  "shenSum": 24,
+  "xunshou": "甲午",
+  "zhishi": "后天震宫"
+ },
+ {
+  "time": "22:30",
+  "bazi": "丙午庚子辛巳己亥",
+  "zhishiSum": 30,
+  "zhishiMod9": 3,
+  "shenSum": 24,
+  "xunshou": "甲午",
+  "zhishi": "后天震宫"
+ },
+ {
+  "time": "23:30",
+  "bazi": "丙午庚子壬午庚子",
+  "zhishiSum": 32,
+  "zhishiMod9": 5,
+  "shenSum": 26,
+  "xunshou": "甲午",
+  "zhishi": "后天艮宫"
+ }
+]
