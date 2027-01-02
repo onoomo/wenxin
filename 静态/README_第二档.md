@@ -29,7 +29,7 @@
 | [八神法](八神法_已完成/README_八神法.md) | `/bashen/index` | date,time,type,jieQi,gan,zhi | 干支 60×节气 24 | ✅ **完整**：主/客宫 60 时柱表 + 旺衰 25 格 + 葬 120 格 + 关系吉凶 25 格（612 样本 3672 字段全中） |
 | [乾坤四象占](乾坤四象占/README_乾坤四象占.md) | `/qiankunsixiangzhan/index` | date,time,type,sex | 卦对 64×增一卦 | ❌ 盘面 720 格黑盒（22 样本证非仿射），需重写引擎 |
 | [清华简筮法](清华简筮法/README_清华简筮法.md) | `/qinghuajian/index`（`index2` 已 404） | date,time,type,liFaType(+a/b/c/d) | 卦象组合 | 🔶 部分：象辞部分内嵌，算法待重写 |
-| [鬼谷神算掌](鬼谷神算掌/README_鬼谷神算掌.md) | `/yinyangxiaoxi/index` | date,time,sex,type | 日期×性别×盘式 | ❌ 仅界面：12 宫盘随日期连续变化，需重写引擎 |
+| [鬼谷神算掌](鬼谷神算掌_已完成/README_鬼谷神算掌.md) | `/yinyangxiaoxi/index` | date,time,sex,type | 日期×性别×盘式 | ❌ 仅界面：12 宫盘随日期连续变化，需重写引擎 |
 | [气孕数](气孕数_已完成/README_气孕数.md) | `/qiyunshu/index` | date,time,sex,type | 大运/流年随日期变 | ✅ 完整：《涤器遗诀》引擎全字段破解（288 项全中） |
 | [冲天妙数](冲天妙数_已完成/README_冲天妙数.md) | `/chongtianmiaoshu/index` | date,time,sex,type | 报数×性别 | ✅ **完整**：干支分值 60/60 + 总分断语 67/67（真实历法可达全集，81/81 复算一致） |
 | [范围数](范围数_已完成/README_范围数.md) | `/fanweishu/index` | date,time,type(,dayun) | 报数×范围 | ✅ 完整（引擎已破解）：全数字字段公式 23样本184项全中，神煞表122条 |
