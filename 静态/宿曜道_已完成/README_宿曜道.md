@@ -69,3 +69,30 @@ GET /index/index?panType=...&token=
 ## 移植提示
 
 同页含两套接口；`yueClick` 的月→宿对照表（约 12×28 项）可小流量抓取后离线。
+
+
+## 离线引擎（2027-01-02 收口）
+
+`宿曜道引擎_参考实现.py`：全离线复刻 /suyaodao/index，输出与 data[0] 同构
+（baziInfo/jian/shiermenRes/shiergongRes/xingxiuIndex/mingxiuRes/qizhengRes/
+liuNianYears/enNanChouYongMap 全字段）。
+
+- 验证：存量 2 样例 + 40 组全字段盲测（32 天连续覆盖全部 27 个命宿 idx + 8 离散日期）0 差异；
+- 本轮新拟合规则：
+  - 请求形态：App 实际传 `year/month/day`（无 time、无农历，type 被服务端忽略）——
+    此时**时柱恒为未时**、liuNianYears.year 正常填充；若传 `date+time` 则时柱按 time、
+    liuNianYears.year=null。引擎 `paipan(date, time=None)` 分别复刻两种形态；
+  - jian = 年柱地支（立春分界）；
+  - shiermenRes：建除十二门，门首 = (3 − 年支idx) mod 12，门序 建除满平定执破危成收开闭；
+  - shiergongRes：十二宫，宫首 = (−农历月 − (农历日≥16 ? 1 : 0)) mod 12
+    （十六进下半月起步进 −1，十五/十六边界双点验证），
+    宫序 田宅男女僮仆夫妻病厄迁移官禄福相祸害命运财帛兄弟；
+  - mingxiuRes：命宿环按 (k + 17 − idx) mod 27 旋转（「命」落位 = xingxiuIndex；
+    注意方向为 17−idx，早期 idx−17 方向在 idx=17 时巧合相同）；
+  - qizhengRes：七政环 (k + 8 − idx) mod 9，环 土水金日火计月木罗；
+  - enNanChouYongMap：d = (政五行[qizhengRes[k]] − 命宿政五行) mod 5 → 无/用/仇/难/恩；
+    政五行：日/火/罗=火、月/水=水、计/土=土；命宿政=古典 27 宿政五行
+    （金土火水火水木 ×3 + 土火水火水木）；**特例：日政宿（昴/星/房/虚，idx 2/9/16/22）
+    不成五行 cycle，为固定元素映射 木难/火用/土仇/金恩/水恩**（32 天连续真值发现）；
+  - liuNianYears：100 年，position=(idx+i) mod 27。
+- 月宿索引模型沿用月表收口（1619+48+38 点全中），未改动。

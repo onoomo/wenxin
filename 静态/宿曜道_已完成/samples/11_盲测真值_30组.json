@@ -1,0 +1,15812 @@
+{
+ "2027-01-02": {
+  "baziInfo": {
+   "bazi": "丙午 庚子 辛巳 乙未",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位"
+  ],
+  "xingxiuIndex": 17,
+  "mingxiuRes": [
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业"
+  ],
+  "qizhengRes": [
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2027,
+    "position": 17
+   },
+   {
+    "year": 2028,
+    "position": 18
+   },
+   {
+    "year": 2029,
+    "position": 19
+   },
+   {
+    "year": 2030,
+    "position": 20
+   },
+   {
+    "year": 2031,
+    "position": 21
+   },
+   {
+    "year": 2032,
+    "position": 22
+   },
+   {
+    "year": 2033,
+    "position": 23
+   },
+   {
+    "year": 2034,
+    "position": 24
+   },
+   {
+    "year": 2035,
+    "position": 25
+   },
+   {
+    "year": 2036,
+    "position": 26
+   },
+   {
+    "year": 2037,
+    "position": 0
+   },
+   {
+    "year": 2038,
+    "position": 1
+   },
+   {
+    "year": 2039,
+    "position": 2
+   },
+   {
+    "year": 2040,
+    "position": 3
+   },
+   {
+    "year": 2041,
+    "position": 4
+   },
+   {
+    "year": 2042,
+    "position": 5
+   },
+   {
+    "year": 2043,
+    "position": 6
+   },
+   {
+    "year": 2044,
+    "position": 7
+   },
+   {
+    "year": 2045,
+    "position": 8
+   },
+   {
+    "year": 2046,
+    "position": 9
+   },
+   {
+    "year": 2047,
+    "position": 10
+   },
+   {
+    "year": 2048,
+    "position": 11
+   },
+   {
+    "year": 2049,
+    "position": 12
+   },
+   {
+    "year": 2050,
+    "position": 13
+   },
+   {
+    "year": 2051,
+    "position": 14
+   },
+   {
+    "year": 2052,
+    "position": 15
+   },
+   {
+    "year": 2053,
+    "position": 16
+   },
+   {
+    "year": 2054,
+    "position": 17
+   },
+   {
+    "year": 2055,
+    "position": 18
+   },
+   {
+    "year": 2056,
+    "position": 19
+   },
+   {
+    "year": 2057,
+    "position": 20
+   },
+   {
+    "year": 2058,
+    "position": 21
+   },
+   {
+    "year": 2059,
+    "position": 22
+   },
+   {
+    "year": 2060,
+    "position": 23
+   },
+   {
+    "year": 2061,
+    "position": 24
+   },
+   {
+    "year": 2062,
+    "position": 25
+   },
+   {
+    "year": 2063,
+    "position": 26
+   },
+   {
+    "year": 2064,
+    "position": 0
+   },
+   {
+    "year": 2065,
+    "position": 1
+   },
+   {
+    "year": 2066,
+    "position": 2
+   },
+   {
+    "year": 2067,
+    "position": 3
+   },
+   {
+    "year": 2068,
+    "position": 4
+   },
+   {
+    "year": 2069,
+    "position": 5
+   },
+   {
+    "year": 2070,
+    "position": 6
+   },
+   {
+    "year": 2071,
+    "position": 7
+   },
+   {
+    "year": 2072,
+    "position": 8
+   },
+   {
+    "year": 2073,
+    "position": 9
+   },
+   {
+    "year": 2074,
+    "position": 10
+   },
+   {
+    "year": 2075,
+    "position": 11
+   },
+   {
+    "year": 2076,
+    "position": 12
+   },
+   {
+    "year": 2077,
+    "position": 13
+   },
+   {
+    "year": 2078,
+    "position": 14
+   },
+   {
+    "year": 2079,
+    "position": 15
+   },
+   {
+    "year": 2080,
+    "position": 16
+   },
+   {
+    "year": 2081,
+    "position": 17
+   },
+   {
+    "year": 2082,
+    "position": 18
+   },
+   {
+    "year": 2083,
+    "position": 19
+   },
+   {
+    "year": 2084,
+    "position": 20
+   },
+   {
+    "year": 2085,
+    "position": 21
+   },
+   {
+    "year": 2086,
+    "position": 22
+   },
+   {
+    "year": 2087,
+    "position": 23
+   },
+   {
+    "year": 2088,
+    "position": 24
+   },
+   {
+    "year": 2089,
+    "position": 25
+   },
+   {
+    "year": 2090,
+    "position": 26
+   },
+   {
+    "year": 2091,
+    "position": 0
+   },
+   {
+    "year": 2092,
+    "position": 1
+   },
+   {
+    "year": 2093,
+    "position": 2
+   },
+   {
+    "year": 2094,
+    "position": 3
+   },
+   {
+    "year": 2095,
+    "position": 4
+   },
+   {
+    "year": 2096,
+    "position": 5
+   },
+   {
+    "year": 2097,
+    "position": 6
+   },
+   {
+    "year": 2098,
+    "position": 7
+   },
+   {
+    "year": 2099,
+    "position": 8
+   },
+   {
+    "year": 2100,
+    "position": 9
+   },
+   {
+    "year": 2101,
+    "position": 10
+   },
+   {
+    "year": 2102,
+    "position": 11
+   },
+   {
+    "year": 2103,
+    "position": 12
+   },
+   {
+    "year": 2104,
+    "position": 13
+   },
+   {
+    "year": 2105,
+    "position": 14
+   },
+   {
+    "year": 2106,
+    "position": 15
+   },
+   {
+    "year": 2107,
+    "position": 16
+   },
+   {
+    "year": 2108,
+    "position": 17
+   },
+   {
+    "year": 2109,
+    "position": 18
+   },
+   {
+    "year": 2110,
+    "position": 19
+   },
+   {
+    "year": 2111,
+    "position": 20
+   },
+   {
+    "year": 2112,
+    "position": 21
+   },
+   {
+    "year": 2113,
+    "position": 22
+   },
+   {
+    "year": 2114,
+    "position": 23
+   },
+   {
+    "year": 2115,
+    "position": 24
+   },
+   {
+    "year": 2116,
+    "position": 25
+   },
+   {
+    "year": 2117,
+    "position": 26
+   },
+   {
+    "year": 2118,
+    "position": 0
+   },
+   {
+    "year": 2119,
+    "position": 1
+   },
+   {
+    "year": 2120,
+    "position": 2
+   },
+   {
+    "year": 2121,
+    "position": 3
+   },
+   {
+    "year": 2122,
+    "position": 4
+   },
+   {
+    "year": 2123,
+    "position": 5
+   },
+   {
+    "year": 2124,
+    "position": 6
+   },
+   {
+    "year": 2125,
+    "position": 7
+   },
+   {
+    "year": 2126,
+    "position": 8
+   }
+  ],
+  "enNanChouYongMap": [
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星"
+  ]
+ },
+ "2027-01-05": {
+  "baziInfo": {
+   "bazi": "丙午 庚子 甲申 辛未",
+   "lunarDate": "二〇二六年冬月廿八",
+   "solarDate": "2027-01-05",
+   "lunarToNum": "2026-11-28"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位"
+  ],
+  "xingxiuIndex": 20,
+  "mingxiuRes": [
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏"
+  ],
+  "qizhengRes": [
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2027,
+    "position": 20
+   },
+   {
+    "year": 2028,
+    "position": 21
+   },
+   {
+    "year": 2029,
+    "position": 22
+   },
+   {
+    "year": 2030,
+    "position": 23
+   },
+   {
+    "year": 2031,
+    "position": 24
+   },
+   {
+    "year": 2032,
+    "position": 25
+   },
+   {
+    "year": 2033,
+    "position": 26
+   },
+   {
+    "year": 2034,
+    "position": 0
+   },
+   {
+    "year": 2035,
+    "position": 1
+   },
+   {
+    "year": 2036,
+    "position": 2
+   },
+   {
+    "year": 2037,
+    "position": 3
+   },
+   {
+    "year": 2038,
+    "position": 4
+   },
+   {
+    "year": 2039,
+    "position": 5
+   },
+   {
+    "year": 2040,
+    "position": 6
+   },
+   {
+    "year": 2041,
+    "position": 7
+   },
+   {
+    "year": 2042,
+    "position": 8
+   },
+   {
+    "year": 2043,
+    "position": 9
+   },
+   {
+    "year": 2044,
+    "position": 10
+   },
+   {
+    "year": 2045,
+    "position": 11
+   },
+   {
+    "year": 2046,
+    "position": 12
+   },
+   {
+    "year": 2047,
+    "position": 13
+   },
+   {
+    "year": 2048,
+    "position": 14
+   },
+   {
+    "year": 2049,
+    "position": 15
+   },
+   {
+    "year": 2050,
+    "position": 16
+   },
+   {
+    "year": 2051,
+    "position": 17
+   },
+   {
+    "year": 2052,
+    "position": 18
+   },
+   {
+    "year": 2053,
+    "position": 19
+   },
+   {
+    "year": 2054,
+    "position": 20
+   },
+   {
+    "year": 2055,
+    "position": 21
+   },
+   {
+    "year": 2056,
+    "position": 22
+   },
+   {
+    "year": 2057,
+    "position": 23
+   },
+   {
+    "year": 2058,
+    "position": 24
+   },
+   {
+    "year": 2059,
+    "position": 25
+   },
+   {
+    "year": 2060,
+    "position": 26
+   },
+   {
+    "year": 2061,
+    "position": 0
+   },
+   {
+    "year": 2062,
+    "position": 1
+   },
+   {
+    "year": 2063,
+    "position": 2
+   },
+   {
+    "year": 2064,
+    "position": 3
+   },
+   {
+    "year": 2065,
+    "position": 4
+   },
+   {
+    "year": 2066,
+    "position": 5
+   },
+   {
+    "year": 2067,
+    "position": 6
+   },
+   {
+    "year": 2068,
+    "position": 7
+   },
+   {
+    "year": 2069,
+    "position": 8
+   },
+   {
+    "year": 2070,
+    "position": 9
+   },
+   {
+    "year": 2071,
+    "position": 10
+   },
+   {
+    "year": 2072,
+    "position": 11
+   },
+   {
+    "year": 2073,
+    "position": 12
+   },
+   {
+    "year": 2074,
+    "position": 13
+   },
+   {
+    "year": 2075,
+    "position": 14
+   },
+   {
+    "year": 2076,
+    "position": 15
+   },
+   {
+    "year": 2077,
+    "position": 16
+   },
+   {
+    "year": 2078,
+    "position": 17
+   },
+   {
+    "year": 2079,
+    "position": 18
+   },
+   {
+    "year": 2080,
+    "position": 19
+   },
+   {
+    "year": 2081,
+    "position": 20
+   },
+   {
+    "year": 2082,
+    "position": 21
+   },
+   {
+    "year": 2083,
+    "position": 22
+   },
+   {
+    "year": 2084,
+    "position": 23
+   },
+   {
+    "year": 2085,
+    "position": 24
+   },
+   {
+    "year": 2086,
+    "position": 25
+   },
+   {
+    "year": 2087,
+    "position": 26
+   },
+   {
+    "year": 2088,
+    "position": 0
+   },
+   {
+    "year": 2089,
+    "position": 1
+   },
+   {
+    "year": 2090,
+    "position": 2
+   },
+   {
+    "year": 2091,
+    "position": 3
+   },
+   {
+    "year": 2092,
+    "position": 4
+   },
+   {
+    "year": 2093,
+    "position": 5
+   },
+   {
+    "year": 2094,
+    "position": 6
+   },
+   {
+    "year": 2095,
+    "position": 7
+   },
+   {
+    "year": 2096,
+    "position": 8
+   },
+   {
+    "year": 2097,
+    "position": 9
+   },
+   {
+    "year": 2098,
+    "position": 10
+   },
+   {
+    "year": 2099,
+    "position": 11
+   },
+   {
+    "year": 2100,
+    "position": 12
+   },
+   {
+    "year": 2101,
+    "position": 13
+   },
+   {
+    "year": 2102,
+    "position": 14
+   },
+   {
+    "year": 2103,
+    "position": 15
+   },
+   {
+    "year": 2104,
+    "position": 16
+   },
+   {
+    "year": 2105,
+    "position": 17
+   },
+   {
+    "year": 2106,
+    "position": 18
+   },
+   {
+    "year": 2107,
+    "position": 19
+   },
+   {
+    "year": 2108,
+    "position": 20
+   },
+   {
+    "year": 2109,
+    "position": 21
+   },
+   {
+    "year": 2110,
+    "position": 22
+   },
+   {
+    "year": 2111,
+    "position": 23
+   },
+   {
+    "year": 2112,
+    "position": 24
+   },
+   {
+    "year": 2113,
+    "position": 25
+   },
+   {
+    "year": 2114,
+    "position": 26
+   },
+   {
+    "year": 2115,
+    "position": 0
+   },
+   {
+    "year": 2116,
+    "position": 1
+   },
+   {
+    "year": 2117,
+    "position": 2
+   },
+   {
+    "year": 2118,
+    "position": 3
+   },
+   {
+    "year": 2119,
+    "position": 4
+   },
+   {
+    "year": 2120,
+    "position": 5
+   },
+   {
+    "year": 2121,
+    "position": 6
+   },
+   {
+    "year": 2122,
+    "position": 7
+   },
+   {
+    "year": 2123,
+    "position": 8
+   },
+   {
+    "year": 2124,
+    "position": 9
+   },
+   {
+    "year": 2125,
+    "position": 10
+   },
+   {
+    "year": 2126,
+    "position": 11
+   }
+  ],
+  "enNanChouYongMap": [
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "用星",
+   "仇星",
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "用星",
+   "仇星",
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "用星",
+   "仇星"
+  ]
+ },
+ "2027-01-09": {
+  "baziInfo": {
+   "bazi": "丙午 辛丑 戊子 己未",
+   "lunarDate": "二〇二六年腊月初二",
+   "solarDate": "2027-01-09",
+   "lunarToNum": "2026-12-2"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位"
+  ],
+  "xingxiuIndex": 23,
+  "mingxiuRes": [
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安"
+  ],
+  "qizhengRes": [
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2027,
+    "position": 23
+   },
+   {
+    "year": 2028,
+    "position": 24
+   },
+   {
+    "year": 2029,
+    "position": 25
+   },
+   {
+    "year": 2030,
+    "position": 26
+   },
+   {
+    "year": 2031,
+    "position": 0
+   },
+   {
+    "year": 2032,
+    "position": 1
+   },
+   {
+    "year": 2033,
+    "position": 2
+   },
+   {
+    "year": 2034,
+    "position": 3
+   },
+   {
+    "year": 2035,
+    "position": 4
+   },
+   {
+    "year": 2036,
+    "position": 5
+   },
+   {
+    "year": 2037,
+    "position": 6
+   },
+   {
+    "year": 2038,
+    "position": 7
+   },
+   {
+    "year": 2039,
+    "position": 8
+   },
+   {
+    "year": 2040,
+    "position": 9
+   },
+   {
+    "year": 2041,
+    "position": 10
+   },
+   {
+    "year": 2042,
+    "position": 11
+   },
+   {
+    "year": 2043,
+    "position": 12
+   },
+   {
+    "year": 2044,
+    "position": 13
+   },
+   {
+    "year": 2045,
+    "position": 14
+   },
+   {
+    "year": 2046,
+    "position": 15
+   },
+   {
+    "year": 2047,
+    "position": 16
+   },
+   {
+    "year": 2048,
+    "position": 17
+   },
+   {
+    "year": 2049,
+    "position": 18
+   },
+   {
+    "year": 2050,
+    "position": 19
+   },
+   {
+    "year": 2051,
+    "position": 20
+   },
+   {
+    "year": 2052,
+    "position": 21
+   },
+   {
+    "year": 2053,
+    "position": 22
+   },
+   {
+    "year": 2054,
+    "position": 23
+   },
+   {
+    "year": 2055,
+    "position": 24
+   },
+   {
+    "year": 2056,
+    "position": 25
+   },
+   {
+    "year": 2057,
+    "position": 26
+   },
+   {
+    "year": 2058,
+    "position": 0
+   },
+   {
+    "year": 2059,
+    "position": 1
+   },
+   {
+    "year": 2060,
+    "position": 2
+   },
+   {
+    "year": 2061,
+    "position": 3
+   },
+   {
+    "year": 2062,
+    "position": 4
+   },
+   {
+    "year": 2063,
+    "position": 5
+   },
+   {
+    "year": 2064,
+    "position": 6
+   },
+   {
+    "year": 2065,
+    "position": 7
+   },
+   {
+    "year": 2066,
+    "position": 8
+   },
+   {
+    "year": 2067,
+    "position": 9
+   },
+   {
+    "year": 2068,
+    "position": 10
+   },
+   {
+    "year": 2069,
+    "position": 11
+   },
+   {
+    "year": 2070,
+    "position": 12
+   },
+   {
+    "year": 2071,
+    "position": 13
+   },
+   {
+    "year": 2072,
+    "position": 14
+   },
+   {
+    "year": 2073,
+    "position": 15
+   },
+   {
+    "year": 2074,
+    "position": 16
+   },
+   {
+    "year": 2075,
+    "position": 17
+   },
+   {
+    "year": 2076,
+    "position": 18
+   },
+   {
+    "year": 2077,
+    "position": 19
+   },
+   {
+    "year": 2078,
+    "position": 20
+   },
+   {
+    "year": 2079,
+    "position": 21
+   },
+   {
+    "year": 2080,
+    "position": 22
+   },
+   {
+    "year": 2081,
+    "position": 23
+   },
+   {
+    "year": 2082,
+    "position": 24
+   },
+   {
+    "year": 2083,
+    "position": 25
+   },
+   {
+    "year": 2084,
+    "position": 26
+   },
+   {
+    "year": 2085,
+    "position": 0
+   },
+   {
+    "year": 2086,
+    "position": 1
+   },
+   {
+    "year": 2087,
+    "position": 2
+   },
+   {
+    "year": 2088,
+    "position": 3
+   },
+   {
+    "year": 2089,
+    "position": 4
+   },
+   {
+    "year": 2090,
+    "position": 5
+   },
+   {
+    "year": 2091,
+    "position": 6
+   },
+   {
+    "year": 2092,
+    "position": 7
+   },
+   {
+    "year": 2093,
+    "position": 8
+   },
+   {
+    "year": 2094,
+    "position": 9
+   },
+   {
+    "year": 2095,
+    "position": 10
+   },
+   {
+    "year": 2096,
+    "position": 11
+   },
+   {
+    "year": 2097,
+    "position": 12
+   },
+   {
+    "year": 2098,
+    "position": 13
+   },
+   {
+    "year": 2099,
+    "position": 14
+   },
+   {
+    "year": 2100,
+    "position": 15
+   },
+   {
+    "year": 2101,
+    "position": 16
+   },
+   {
+    "year": 2102,
+    "position": 17
+   },
+   {
+    "year": 2103,
+    "position": 18
+   },
+   {
+    "year": 2104,
+    "position": 19
+   },
+   {
+    "year": 2105,
+    "position": 20
+   },
+   {
+    "year": 2106,
+    "position": 21
+   },
+   {
+    "year": 2107,
+    "position": 22
+   },
+   {
+    "year": 2108,
+    "position": 23
+   },
+   {
+    "year": 2109,
+    "position": 24
+   },
+   {
+    "year": 2110,
+    "position": 25
+   },
+   {
+    "year": 2111,
+    "position": 26
+   },
+   {
+    "year": 2112,
+    "position": 0
+   },
+   {
+    "year": 2113,
+    "position": 1
+   },
+   {
+    "year": 2114,
+    "position": 2
+   },
+   {
+    "year": 2115,
+    "position": 3
+   },
+   {
+    "year": 2116,
+    "position": 4
+   },
+   {
+    "year": 2117,
+    "position": 5
+   },
+   {
+    "year": 2118,
+    "position": 6
+   },
+   {
+    "year": 2119,
+    "position": 7
+   },
+   {
+    "year": 2120,
+    "position": 8
+   },
+   {
+    "year": 2121,
+    "position": 9
+   },
+   {
+    "year": 2122,
+    "position": 10
+   },
+   {
+    "year": 2123,
+    "position": 11
+   },
+   {
+    "year": 2124,
+    "position": 12
+   },
+   {
+    "year": 2125,
+    "position": 13
+   },
+   {
+    "year": 2126,
+    "position": 14
+   }
+  ],
+  "enNanChouYongMap": [
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星"
+  ]
+ },
+ "2027-01-14": {
+  "baziInfo": {
+   "bazi": "丙午 辛丑 癸巳 己未",
+   "lunarDate": "二〇二六年腊月初七",
+   "solarDate": "2027-01-14",
+   "lunarToNum": "2026-12-7"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位"
+  ],
+  "xingxiuIndex": 1,
+  "mingxiuRes": [
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友"
+  ],
+  "qizhengRes": [
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2027,
+    "position": 1
+   },
+   {
+    "year": 2028,
+    "position": 2
+   },
+   {
+    "year": 2029,
+    "position": 3
+   },
+   {
+    "year": 2030,
+    "position": 4
+   },
+   {
+    "year": 2031,
+    "position": 5
+   },
+   {
+    "year": 2032,
+    "position": 6
+   },
+   {
+    "year": 2033,
+    "position": 7
+   },
+   {
+    "year": 2034,
+    "position": 8
+   },
+   {
+    "year": 2035,
+    "position": 9
+   },
+   {
+    "year": 2036,
+    "position": 10
+   },
+   {
+    "year": 2037,
+    "position": 11
+   },
+   {
+    "year": 2038,
+    "position": 12
+   },
+   {
+    "year": 2039,
+    "position": 13
+   },
+   {
+    "year": 2040,
+    "position": 14
+   },
+   {
+    "year": 2041,
+    "position": 15
+   },
+   {
+    "year": 2042,
+    "position": 16
+   },
+   {
+    "year": 2043,
+    "position": 17
+   },
+   {
+    "year": 2044,
+    "position": 18
+   },
+   {
+    "year": 2045,
+    "position": 19
+   },
+   {
+    "year": 2046,
+    "position": 20
+   },
+   {
+    "year": 2047,
+    "position": 21
+   },
+   {
+    "year": 2048,
+    "position": 22
+   },
+   {
+    "year": 2049,
+    "position": 23
+   },
+   {
+    "year": 2050,
+    "position": 24
+   },
+   {
+    "year": 2051,
+    "position": 25
+   },
+   {
+    "year": 2052,
+    "position": 26
+   },
+   {
+    "year": 2053,
+    "position": 0
+   },
+   {
+    "year": 2054,
+    "position": 1
+   },
+   {
+    "year": 2055,
+    "position": 2
+   },
+   {
+    "year": 2056,
+    "position": 3
+   },
+   {
+    "year": 2057,
+    "position": 4
+   },
+   {
+    "year": 2058,
+    "position": 5
+   },
+   {
+    "year": 2059,
+    "position": 6
+   },
+   {
+    "year": 2060,
+    "position": 7
+   },
+   {
+    "year": 2061,
+    "position": 8
+   },
+   {
+    "year": 2062,
+    "position": 9
+   },
+   {
+    "year": 2063,
+    "position": 10
+   },
+   {
+    "year": 2064,
+    "position": 11
+   },
+   {
+    "year": 2065,
+    "position": 12
+   },
+   {
+    "year": 2066,
+    "position": 13
+   },
+   {
+    "year": 2067,
+    "position": 14
+   },
+   {
+    "year": 2068,
+    "position": 15
+   },
+   {
+    "year": 2069,
+    "position": 16
+   },
+   {
+    "year": 2070,
+    "position": 17
+   },
+   {
+    "year": 2071,
+    "position": 18
+   },
+   {
+    "year": 2072,
+    "position": 19
+   },
+   {
+    "year": 2073,
+    "position": 20
+   },
+   {
+    "year": 2074,
+    "position": 21
+   },
+   {
+    "year": 2075,
+    "position": 22
+   },
+   {
+    "year": 2076,
+    "position": 23
+   },
+   {
+    "year": 2077,
+    "position": 24
+   },
+   {
+    "year": 2078,
+    "position": 25
+   },
+   {
+    "year": 2079,
+    "position": 26
+   },
+   {
+    "year": 2080,
+    "position": 0
+   },
+   {
+    "year": 2081,
+    "position": 1
+   },
+   {
+    "year": 2082,
+    "position": 2
+   },
+   {
+    "year": 2083,
+    "position": 3
+   },
+   {
+    "year": 2084,
+    "position": 4
+   },
+   {
+    "year": 2085,
+    "position": 5
+   },
+   {
+    "year": 2086,
+    "position": 6
+   },
+   {
+    "year": 2087,
+    "position": 7
+   },
+   {
+    "year": 2088,
+    "position": 8
+   },
+   {
+    "year": 2089,
+    "position": 9
+   },
+   {
+    "year": 2090,
+    "position": 10
+   },
+   {
+    "year": 2091,
+    "position": 11
+   },
+   {
+    "year": 2092,
+    "position": 12
+   },
+   {
+    "year": 2093,
+    "position": 13
+   },
+   {
+    "year": 2094,
+    "position": 14
+   },
+   {
+    "year": 2095,
+    "position": 15
+   },
+   {
+    "year": 2096,
+    "position": 16
+   },
+   {
+    "year": 2097,
+    "position": 17
+   },
+   {
+    "year": 2098,
+    "position": 18
+   },
+   {
+    "year": 2099,
+    "position": 19
+   },
+   {
+    "year": 2100,
+    "position": 20
+   },
+   {
+    "year": 2101,
+    "position": 21
+   },
+   {
+    "year": 2102,
+    "position": 22
+   },
+   {
+    "year": 2103,
+    "position": 23
+   },
+   {
+    "year": 2104,
+    "position": 24
+   },
+   {
+    "year": 2105,
+    "position": 25
+   },
+   {
+    "year": 2106,
+    "position": 26
+   },
+   {
+    "year": 2107,
+    "position": 0
+   },
+   {
+    "year": 2108,
+    "position": 1
+   },
+   {
+    "year": 2109,
+    "position": 2
+   },
+   {
+    "year": 2110,
+    "position": 3
+   },
+   {
+    "year": 2111,
+    "position": 4
+   },
+   {
+    "year": 2112,
+    "position": 5
+   },
+   {
+    "year": 2113,
+    "position": 6
+   },
+   {
+    "year": 2114,
+    "position": 7
+   },
+   {
+    "year": 2115,
+    "position": 8
+   },
+   {
+    "year": 2116,
+    "position": 9
+   },
+   {
+    "year": 2117,
+    "position": 10
+   },
+   {
+    "year": 2118,
+    "position": 11
+   },
+   {
+    "year": 2119,
+    "position": 12
+   },
+   {
+    "year": 2120,
+    "position": 13
+   },
+   {
+    "year": 2121,
+    "position": 14
+   },
+   {
+    "year": 2122,
+    "position": 15
+   },
+   {
+    "year": 2123,
+    "position": 16
+   },
+   {
+    "year": 2124,
+    "position": 17
+   },
+   {
+    "year": 2125,
+    "position": 18
+   },
+   {
+    "year": 2126,
+    "position": 19
+   }
+  ],
+  "enNanChouYongMap": [
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星"
+  ]
+ },
+ "2027-01-16": {
+  "baziInfo": {
+   "bazi": "丙午 辛丑 乙未 癸未",
+   "lunarDate": "二〇二六年腊月初九",
+   "solarDate": "2027-01-16",
+   "lunarToNum": "2026-12-9"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位"
+  ],
+  "xingxiuIndex": 3,
+  "mingxiuRes": [
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成"
+  ],
+  "qizhengRes": [
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2027,
+    "position": 3
+   },
+   {
+    "year": 2028,
+    "position": 4
+   },
+   {
+    "year": 2029,
+    "position": 5
+   },
+   {
+    "year": 2030,
+    "position": 6
+   },
+   {
+    "year": 2031,
+    "position": 7
+   },
+   {
+    "year": 2032,
+    "position": 8
+   },
+   {
+    "year": 2033,
+    "position": 9
+   },
+   {
+    "year": 2034,
+    "position": 10
+   },
+   {
+    "year": 2035,
+    "position": 11
+   },
+   {
+    "year": 2036,
+    "position": 12
+   },
+   {
+    "year": 2037,
+    "position": 13
+   },
+   {
+    "year": 2038,
+    "position": 14
+   },
+   {
+    "year": 2039,
+    "position": 15
+   },
+   {
+    "year": 2040,
+    "position": 16
+   },
+   {
+    "year": 2041,
+    "position": 17
+   },
+   {
+    "year": 2042,
+    "position": 18
+   },
+   {
+    "year": 2043,
+    "position": 19
+   },
+   {
+    "year": 2044,
+    "position": 20
+   },
+   {
+    "year": 2045,
+    "position": 21
+   },
+   {
+    "year": 2046,
+    "position": 22
+   },
+   {
+    "year": 2047,
+    "position": 23
+   },
+   {
+    "year": 2048,
+    "position": 24
+   },
+   {
+    "year": 2049,
+    "position": 25
+   },
+   {
+    "year": 2050,
+    "position": 26
+   },
+   {
+    "year": 2051,
+    "position": 0
+   },
+   {
+    "year": 2052,
+    "position": 1
+   },
+   {
+    "year": 2053,
+    "position": 2
+   },
+   {
+    "year": 2054,
+    "position": 3
+   },
+   {
+    "year": 2055,
+    "position": 4
+   },
+   {
+    "year": 2056,
+    "position": 5
+   },
+   {
+    "year": 2057,
+    "position": 6
+   },
+   {
+    "year": 2058,
+    "position": 7
+   },
+   {
+    "year": 2059,
+    "position": 8
+   },
+   {
+    "year": 2060,
+    "position": 9
+   },
+   {
+    "year": 2061,
+    "position": 10
+   },
+   {
+    "year": 2062,
+    "position": 11
+   },
+   {
+    "year": 2063,
+    "position": 12
+   },
+   {
+    "year": 2064,
+    "position": 13
+   },
+   {
+    "year": 2065,
+    "position": 14
+   },
+   {
+    "year": 2066,
+    "position": 15
+   },
+   {
+    "year": 2067,
+    "position": 16
+   },
+   {
+    "year": 2068,
+    "position": 17
+   },
+   {
+    "year": 2069,
+    "position": 18
+   },
+   {
+    "year": 2070,
+    "position": 19
+   },
+   {
+    "year": 2071,
+    "position": 20
+   },
+   {
+    "year": 2072,
+    "position": 21
+   },
+   {
+    "year": 2073,
+    "position": 22
+   },
+   {
+    "year": 2074,
+    "position": 23
+   },
+   {
+    "year": 2075,
+    "position": 24
+   },
+   {
+    "year": 2076,
+    "position": 25
+   },
+   {
+    "year": 2077,
+    "position": 26
+   },
+   {
+    "year": 2078,
+    "position": 0
+   },
+   {
+    "year": 2079,
+    "position": 1
+   },
+   {
+    "year": 2080,
+    "position": 2
+   },
+   {
+    "year": 2081,
+    "position": 3
+   },
+   {
+    "year": 2082,
+    "position": 4
+   },
+   {
+    "year": 2083,
+    "position": 5
+   },
+   {
+    "year": 2084,
+    "position": 6
+   },
+   {
+    "year": 2085,
+    "position": 7
+   },
+   {
+    "year": 2086,
+    "position": 8
+   },
+   {
+    "year": 2087,
+    "position": 9
+   },
+   {
+    "year": 2088,
+    "position": 10
+   },
+   {
+    "year": 2089,
+    "position": 11
+   },
+   {
+    "year": 2090,
+    "position": 12
+   },
+   {
+    "year": 2091,
+    "position": 13
+   },
+   {
+    "year": 2092,
+    "position": 14
+   },
+   {
+    "year": 2093,
+    "position": 15
+   },
+   {
+    "year": 2094,
+    "position": 16
+   },
+   {
+    "year": 2095,
+    "position": 17
+   },
+   {
+    "year": 2096,
+    "position": 18
+   },
+   {
+    "year": 2097,
+    "position": 19
+   },
+   {
+    "year": 2098,
+    "position": 20
+   },
+   {
+    "year": 2099,
+    "position": 21
+   },
+   {
+    "year": 2100,
+    "position": 22
+   },
+   {
+    "year": 2101,
+    "position": 23
+   },
+   {
+    "year": 2102,
+    "position": 24
+   },
+   {
+    "year": 2103,
+    "position": 25
+   },
+   {
+    "year": 2104,
+    "position": 26
+   },
+   {
+    "year": 2105,
+    "position": 0
+   },
+   {
+    "year": 2106,
+    "position": 1
+   },
+   {
+    "year": 2107,
+    "position": 2
+   },
+   {
+    "year": 2108,
+    "position": 3
+   },
+   {
+    "year": 2109,
+    "position": 4
+   },
+   {
+    "year": 2110,
+    "position": 5
+   },
+   {
+    "year": 2111,
+    "position": 6
+   },
+   {
+    "year": 2112,
+    "position": 7
+   },
+   {
+    "year": 2113,
+    "position": 8
+   },
+   {
+    "year": 2114,
+    "position": 9
+   },
+   {
+    "year": 2115,
+    "position": 10
+   },
+   {
+    "year": 2116,
+    "position": 11
+   },
+   {
+    "year": 2117,
+    "position": 12
+   },
+   {
+    "year": 2118,
+    "position": 13
+   },
+   {
+    "year": 2119,
+    "position": 14
+   },
+   {
+    "year": 2120,
+    "position": 15
+   },
+   {
+    "year": 2121,
+    "position": 16
+   },
+   {
+    "year": 2122,
+    "position": 17
+   },
+   {
+    "year": 2123,
+    "position": 18
+   },
+   {
+    "year": 2124,
+    "position": 19
+   },
+   {
+    "year": 2125,
+    "position": 20
+   },
+   {
+    "year": 2126,
+    "position": 21
+   }
+  ],
+  "enNanChouYongMap": [
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星"
+  ]
+ },
+ "2027-01-20": {
+  "baziInfo": {
+   "bazi": "丙午 辛丑 己亥 辛未",
+   "lunarDate": "二〇二六年腊月十三",
+   "solarDate": "2027-01-20",
+   "lunarToNum": "2026-12-13"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位"
+  ],
+  "xingxiuIndex": 7,
+  "mingxiuRes": [
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣"
+  ],
+  "qizhengRes": [
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2027,
+    "position": 7
+   },
+   {
+    "year": 2028,
+    "position": 8
+   },
+   {
+    "year": 2029,
+    "position": 9
+   },
+   {
+    "year": 2030,
+    "position": 10
+   },
+   {
+    "year": 2031,
+    "position": 11
+   },
+   {
+    "year": 2032,
+    "position": 12
+   },
+   {
+    "year": 2033,
+    "position": 13
+   },
+   {
+    "year": 2034,
+    "position": 14
+   },
+   {
+    "year": 2035,
+    "position": 15
+   },
+   {
+    "year": 2036,
+    "position": 16
+   },
+   {
+    "year": 2037,
+    "position": 17
+   },
+   {
+    "year": 2038,
+    "position": 18
+   },
+   {
+    "year": 2039,
+    "position": 19
+   },
+   {
+    "year": 2040,
+    "position": 20
+   },
+   {
+    "year": 2041,
+    "position": 21
+   },
+   {
+    "year": 2042,
+    "position": 22
+   },
+   {
+    "year": 2043,
+    "position": 23
+   },
+   {
+    "year": 2044,
+    "position": 24
+   },
+   {
+    "year": 2045,
+    "position": 25
+   },
+   {
+    "year": 2046,
+    "position": 26
+   },
+   {
+    "year": 2047,
+    "position": 0
+   },
+   {
+    "year": 2048,
+    "position": 1
+   },
+   {
+    "year": 2049,
+    "position": 2
+   },
+   {
+    "year": 2050,
+    "position": 3
+   },
+   {
+    "year": 2051,
+    "position": 4
+   },
+   {
+    "year": 2052,
+    "position": 5
+   },
+   {
+    "year": 2053,
+    "position": 6
+   },
+   {
+    "year": 2054,
+    "position": 7
+   },
+   {
+    "year": 2055,
+    "position": 8
+   },
+   {
+    "year": 2056,
+    "position": 9
+   },
+   {
+    "year": 2057,
+    "position": 10
+   },
+   {
+    "year": 2058,
+    "position": 11
+   },
+   {
+    "year": 2059,
+    "position": 12
+   },
+   {
+    "year": 2060,
+    "position": 13
+   },
+   {
+    "year": 2061,
+    "position": 14
+   },
+   {
+    "year": 2062,
+    "position": 15
+   },
+   {
+    "year": 2063,
+    "position": 16
+   },
+   {
+    "year": 2064,
+    "position": 17
+   },
+   {
+    "year": 2065,
+    "position": 18
+   },
+   {
+    "year": 2066,
+    "position": 19
+   },
+   {
+    "year": 2067,
+    "position": 20
+   },
+   {
+    "year": 2068,
+    "position": 21
+   },
+   {
+    "year": 2069,
+    "position": 22
+   },
+   {
+    "year": 2070,
+    "position": 23
+   },
+   {
+    "year": 2071,
+    "position": 24
+   },
+   {
+    "year": 2072,
+    "position": 25
+   },
+   {
+    "year": 2073,
+    "position": 26
+   },
+   {
+    "year": 2074,
+    "position": 0
+   },
+   {
+    "year": 2075,
+    "position": 1
+   },
+   {
+    "year": 2076,
+    "position": 2
+   },
+   {
+    "year": 2077,
+    "position": 3
+   },
+   {
+    "year": 2078,
+    "position": 4
+   },
+   {
+    "year": 2079,
+    "position": 5
+   },
+   {
+    "year": 2080,
+    "position": 6
+   },
+   {
+    "year": 2081,
+    "position": 7
+   },
+   {
+    "year": 2082,
+    "position": 8
+   },
+   {
+    "year": 2083,
+    "position": 9
+   },
+   {
+    "year": 2084,
+    "position": 10
+   },
+   {
+    "year": 2085,
+    "position": 11
+   },
+   {
+    "year": 2086,
+    "position": 12
+   },
+   {
+    "year": 2087,
+    "position": 13
+   },
+   {
+    "year": 2088,
+    "position": 14
+   },
+   {
+    "year": 2089,
+    "position": 15
+   },
+   {
+    "year": 2090,
+    "position": 16
+   },
+   {
+    "year": 2091,
+    "position": 17
+   },
+   {
+    "year": 2092,
+    "position": 18
+   },
+   {
+    "year": 2093,
+    "position": 19
+   },
+   {
+    "year": 2094,
+    "position": 20
+   },
+   {
+    "year": 2095,
+    "position": 21
+   },
+   {
+    "year": 2096,
+    "position": 22
+   },
+   {
+    "year": 2097,
+    "position": 23
+   },
+   {
+    "year": 2098,
+    "position": 24
+   },
+   {
+    "year": 2099,
+    "position": 25
+   },
+   {
+    "year": 2100,
+    "position": 26
+   },
+   {
+    "year": 2101,
+    "position": 0
+   },
+   {
+    "year": 2102,
+    "position": 1
+   },
+   {
+    "year": 2103,
+    "position": 2
+   },
+   {
+    "year": 2104,
+    "position": 3
+   },
+   {
+    "year": 2105,
+    "position": 4
+   },
+   {
+    "year": 2106,
+    "position": 5
+   },
+   {
+    "year": 2107,
+    "position": 6
+   },
+   {
+    "year": 2108,
+    "position": 7
+   },
+   {
+    "year": 2109,
+    "position": 8
+   },
+   {
+    "year": 2110,
+    "position": 9
+   },
+   {
+    "year": 2111,
+    "position": 10
+   },
+   {
+    "year": 2112,
+    "position": 11
+   },
+   {
+    "year": 2113,
+    "position": 12
+   },
+   {
+    "year": 2114,
+    "position": 13
+   },
+   {
+    "year": 2115,
+    "position": 14
+   },
+   {
+    "year": 2116,
+    "position": 15
+   },
+   {
+    "year": 2117,
+    "position": 16
+   },
+   {
+    "year": 2118,
+    "position": 17
+   },
+   {
+    "year": 2119,
+    "position": 18
+   },
+   {
+    "year": 2120,
+    "position": 19
+   },
+   {
+    "year": 2121,
+    "position": 20
+   },
+   {
+    "year": 2122,
+    "position": 21
+   },
+   {
+    "year": 2123,
+    "position": 22
+   },
+   {
+    "year": 2124,
+    "position": 23
+   },
+   {
+    "year": 2125,
+    "position": 24
+   },
+   {
+    "year": 2126,
+    "position": 25
+   }
+  ],
+  "enNanChouYongMap": [
+   "用星",
+   "无",
+   "难星",
+   "难星",
+   "恩星",
+   "用星",
+   "仇星",
+   "难星",
+   "恩星",
+   "用星",
+   "无",
+   "难星",
+   "难星",
+   "恩星",
+   "用星",
+   "仇星",
+   "难星",
+   "恩星",
+   "用星",
+   "无",
+   "难星",
+   "难星",
+   "恩星",
+   "用星",
+   "仇星",
+   "难星",
+   "恩星"
+  ]
+ },
+ "2027-02-10": {
+  "baziInfo": {
+   "bazi": "丁未 壬寅 庚申 癸未",
+   "lunarDate": "二〇二七年正月初五",
+   "solarDate": "2027-02-10",
+   "lunarToNum": "2027-1-5"
+  },
+  "jian": "未",
+  "shiermenRes": [
+   "成门",
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门"
+  ],
+  "shiergongRes": [
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位"
+  ],
+  "xingxiuIndex": 1,
+  "mingxiuRes": [
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友"
+  ],
+  "qizhengRes": [
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2027,
+    "position": 1
+   },
+   {
+    "year": 2028,
+    "position": 2
+   },
+   {
+    "year": 2029,
+    "position": 3
+   },
+   {
+    "year": 2030,
+    "position": 4
+   },
+   {
+    "year": 2031,
+    "position": 5
+   },
+   {
+    "year": 2032,
+    "position": 6
+   },
+   {
+    "year": 2033,
+    "position": 7
+   },
+   {
+    "year": 2034,
+    "position": 8
+   },
+   {
+    "year": 2035,
+    "position": 9
+   },
+   {
+    "year": 2036,
+    "position": 10
+   },
+   {
+    "year": 2037,
+    "position": 11
+   },
+   {
+    "year": 2038,
+    "position": 12
+   },
+   {
+    "year": 2039,
+    "position": 13
+   },
+   {
+    "year": 2040,
+    "position": 14
+   },
+   {
+    "year": 2041,
+    "position": 15
+   },
+   {
+    "year": 2042,
+    "position": 16
+   },
+   {
+    "year": 2043,
+    "position": 17
+   },
+   {
+    "year": 2044,
+    "position": 18
+   },
+   {
+    "year": 2045,
+    "position": 19
+   },
+   {
+    "year": 2046,
+    "position": 20
+   },
+   {
+    "year": 2047,
+    "position": 21
+   },
+   {
+    "year": 2048,
+    "position": 22
+   },
+   {
+    "year": 2049,
+    "position": 23
+   },
+   {
+    "year": 2050,
+    "position": 24
+   },
+   {
+    "year": 2051,
+    "position": 25
+   },
+   {
+    "year": 2052,
+    "position": 26
+   },
+   {
+    "year": 2053,
+    "position": 0
+   },
+   {
+    "year": 2054,
+    "position": 1
+   },
+   {
+    "year": 2055,
+    "position": 2
+   },
+   {
+    "year": 2056,
+    "position": 3
+   },
+   {
+    "year": 2057,
+    "position": 4
+   },
+   {
+    "year": 2058,
+    "position": 5
+   },
+   {
+    "year": 2059,
+    "position": 6
+   },
+   {
+    "year": 2060,
+    "position": 7
+   },
+   {
+    "year": 2061,
+    "position": 8
+   },
+   {
+    "year": 2062,
+    "position": 9
+   },
+   {
+    "year": 2063,
+    "position": 10
+   },
+   {
+    "year": 2064,
+    "position": 11
+   },
+   {
+    "year": 2065,
+    "position": 12
+   },
+   {
+    "year": 2066,
+    "position": 13
+   },
+   {
+    "year": 2067,
+    "position": 14
+   },
+   {
+    "year": 2068,
+    "position": 15
+   },
+   {
+    "year": 2069,
+    "position": 16
+   },
+   {
+    "year": 2070,
+    "position": 17
+   },
+   {
+    "year": 2071,
+    "position": 18
+   },
+   {
+    "year": 2072,
+    "position": 19
+   },
+   {
+    "year": 2073,
+    "position": 20
+   },
+   {
+    "year": 2074,
+    "position": 21
+   },
+   {
+    "year": 2075,
+    "position": 22
+   },
+   {
+    "year": 2076,
+    "position": 23
+   },
+   {
+    "year": 2077,
+    "position": 24
+   },
+   {
+    "year": 2078,
+    "position": 25
+   },
+   {
+    "year": 2079,
+    "position": 26
+   },
+   {
+    "year": 2080,
+    "position": 0
+   },
+   {
+    "year": 2081,
+    "position": 1
+   },
+   {
+    "year": 2082,
+    "position": 2
+   },
+   {
+    "year": 2083,
+    "position": 3
+   },
+   {
+    "year": 2084,
+    "position": 4
+   },
+   {
+    "year": 2085,
+    "position": 5
+   },
+   {
+    "year": 2086,
+    "position": 6
+   },
+   {
+    "year": 2087,
+    "position": 7
+   },
+   {
+    "year": 2088,
+    "position": 8
+   },
+   {
+    "year": 2089,
+    "position": 9
+   },
+   {
+    "year": 2090,
+    "position": 10
+   },
+   {
+    "year": 2091,
+    "position": 11
+   },
+   {
+    "year": 2092,
+    "position": 12
+   },
+   {
+    "year": 2093,
+    "position": 13
+   },
+   {
+    "year": 2094,
+    "position": 14
+   },
+   {
+    "year": 2095,
+    "position": 15
+   },
+   {
+    "year": 2096,
+    "position": 16
+   },
+   {
+    "year": 2097,
+    "position": 17
+   },
+   {
+    "year": 2098,
+    "position": 18
+   },
+   {
+    "year": 2099,
+    "position": 19
+   },
+   {
+    "year": 2100,
+    "position": 20
+   },
+   {
+    "year": 2101,
+    "position": 21
+   },
+   {
+    "year": 2102,
+    "position": 22
+   },
+   {
+    "year": 2103,
+    "position": 23
+   },
+   {
+    "year": 2104,
+    "position": 24
+   },
+   {
+    "year": 2105,
+    "position": 25
+   },
+   {
+    "year": 2106,
+    "position": 26
+   },
+   {
+    "year": 2107,
+    "position": 0
+   },
+   {
+    "year": 2108,
+    "position": 1
+   },
+   {
+    "year": 2109,
+    "position": 2
+   },
+   {
+    "year": 2110,
+    "position": 3
+   },
+   {
+    "year": 2111,
+    "position": 4
+   },
+   {
+    "year": 2112,
+    "position": 5
+   },
+   {
+    "year": 2113,
+    "position": 6
+   },
+   {
+    "year": 2114,
+    "position": 7
+   },
+   {
+    "year": 2115,
+    "position": 8
+   },
+   {
+    "year": 2116,
+    "position": 9
+   },
+   {
+    "year": 2117,
+    "position": 10
+   },
+   {
+    "year": 2118,
+    "position": 11
+   },
+   {
+    "year": 2119,
+    "position": 12
+   },
+   {
+    "year": 2120,
+    "position": 13
+   },
+   {
+    "year": 2121,
+    "position": 14
+   },
+   {
+    "year": 2122,
+    "position": 15
+   },
+   {
+    "year": 2123,
+    "position": 16
+   },
+   {
+    "year": 2124,
+    "position": 17
+   },
+   {
+    "year": 2125,
+    "position": 18
+   },
+   {
+    "year": 2126,
+    "position": 19
+   }
+  ],
+  "enNanChouYongMap": [
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星"
+  ]
+ },
+ "2026-06-15": {
+  "baziInfo": {
+   "bazi": "丙午 甲午 庚申 癸未",
+   "lunarDate": "二〇二六年五月初一",
+   "solarDate": "2026-06-15",
+   "lunarToNum": "2026-5-1"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位"
+  ],
+  "xingxiuIndex": 5,
+  "mingxiuRes": [
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安"
+  ],
+  "qizhengRes": [
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 5
+   },
+   {
+    "year": 2027,
+    "position": 6
+   },
+   {
+    "year": 2028,
+    "position": 7
+   },
+   {
+    "year": 2029,
+    "position": 8
+   },
+   {
+    "year": 2030,
+    "position": 9
+   },
+   {
+    "year": 2031,
+    "position": 10
+   },
+   {
+    "year": 2032,
+    "position": 11
+   },
+   {
+    "year": 2033,
+    "position": 12
+   },
+   {
+    "year": 2034,
+    "position": 13
+   },
+   {
+    "year": 2035,
+    "position": 14
+   },
+   {
+    "year": 2036,
+    "position": 15
+   },
+   {
+    "year": 2037,
+    "position": 16
+   },
+   {
+    "year": 2038,
+    "position": 17
+   },
+   {
+    "year": 2039,
+    "position": 18
+   },
+   {
+    "year": 2040,
+    "position": 19
+   },
+   {
+    "year": 2041,
+    "position": 20
+   },
+   {
+    "year": 2042,
+    "position": 21
+   },
+   {
+    "year": 2043,
+    "position": 22
+   },
+   {
+    "year": 2044,
+    "position": 23
+   },
+   {
+    "year": 2045,
+    "position": 24
+   },
+   {
+    "year": 2046,
+    "position": 25
+   },
+   {
+    "year": 2047,
+    "position": 26
+   },
+   {
+    "year": 2048,
+    "position": 0
+   },
+   {
+    "year": 2049,
+    "position": 1
+   },
+   {
+    "year": 2050,
+    "position": 2
+   },
+   {
+    "year": 2051,
+    "position": 3
+   },
+   {
+    "year": 2052,
+    "position": 4
+   },
+   {
+    "year": 2053,
+    "position": 5
+   },
+   {
+    "year": 2054,
+    "position": 6
+   },
+   {
+    "year": 2055,
+    "position": 7
+   },
+   {
+    "year": 2056,
+    "position": 8
+   },
+   {
+    "year": 2057,
+    "position": 9
+   },
+   {
+    "year": 2058,
+    "position": 10
+   },
+   {
+    "year": 2059,
+    "position": 11
+   },
+   {
+    "year": 2060,
+    "position": 12
+   },
+   {
+    "year": 2061,
+    "position": 13
+   },
+   {
+    "year": 2062,
+    "position": 14
+   },
+   {
+    "year": 2063,
+    "position": 15
+   },
+   {
+    "year": 2064,
+    "position": 16
+   },
+   {
+    "year": 2065,
+    "position": 17
+   },
+   {
+    "year": 2066,
+    "position": 18
+   },
+   {
+    "year": 2067,
+    "position": 19
+   },
+   {
+    "year": 2068,
+    "position": 20
+   },
+   {
+    "year": 2069,
+    "position": 21
+   },
+   {
+    "year": 2070,
+    "position": 22
+   },
+   {
+    "year": 2071,
+    "position": 23
+   },
+   {
+    "year": 2072,
+    "position": 24
+   },
+   {
+    "year": 2073,
+    "position": 25
+   },
+   {
+    "year": 2074,
+    "position": 26
+   },
+   {
+    "year": 2075,
+    "position": 0
+   },
+   {
+    "year": 2076,
+    "position": 1
+   },
+   {
+    "year": 2077,
+    "position": 2
+   },
+   {
+    "year": 2078,
+    "position": 3
+   },
+   {
+    "year": 2079,
+    "position": 4
+   },
+   {
+    "year": 2080,
+    "position": 5
+   },
+   {
+    "year": 2081,
+    "position": 6
+   },
+   {
+    "year": 2082,
+    "position": 7
+   },
+   {
+    "year": 2083,
+    "position": 8
+   },
+   {
+    "year": 2084,
+    "position": 9
+   },
+   {
+    "year": 2085,
+    "position": 10
+   },
+   {
+    "year": 2086,
+    "position": 11
+   },
+   {
+    "year": 2087,
+    "position": 12
+   },
+   {
+    "year": 2088,
+    "position": 13
+   },
+   {
+    "year": 2089,
+    "position": 14
+   },
+   {
+    "year": 2090,
+    "position": 15
+   },
+   {
+    "year": 2091,
+    "position": 16
+   },
+   {
+    "year": 2092,
+    "position": 17
+   },
+   {
+    "year": 2093,
+    "position": 18
+   },
+   {
+    "year": 2094,
+    "position": 19
+   },
+   {
+    "year": 2095,
+    "position": 20
+   },
+   {
+    "year": 2096,
+    "position": 21
+   },
+   {
+    "year": 2097,
+    "position": 22
+   },
+   {
+    "year": 2098,
+    "position": 23
+   },
+   {
+    "year": 2099,
+    "position": 24
+   },
+   {
+    "year": 2100,
+    "position": 25
+   },
+   {
+    "year": 2101,
+    "position": 26
+   },
+   {
+    "year": 2102,
+    "position": 0
+   },
+   {
+    "year": 2103,
+    "position": 1
+   },
+   {
+    "year": 2104,
+    "position": 2
+   },
+   {
+    "year": 2105,
+    "position": 3
+   },
+   {
+    "year": 2106,
+    "position": 4
+   },
+   {
+    "year": 2107,
+    "position": 5
+   },
+   {
+    "year": 2108,
+    "position": 6
+   },
+   {
+    "year": 2109,
+    "position": 7
+   },
+   {
+    "year": 2110,
+    "position": 8
+   },
+   {
+    "year": 2111,
+    "position": 9
+   },
+   {
+    "year": 2112,
+    "position": 10
+   },
+   {
+    "year": 2113,
+    "position": 11
+   },
+   {
+    "year": 2114,
+    "position": 12
+   },
+   {
+    "year": 2115,
+    "position": 13
+   },
+   {
+    "year": 2116,
+    "position": 14
+   },
+   {
+    "year": 2117,
+    "position": 15
+   },
+   {
+    "year": 2118,
+    "position": 16
+   },
+   {
+    "year": 2119,
+    "position": 17
+   },
+   {
+    "year": 2120,
+    "position": 18
+   },
+   {
+    "year": 2121,
+    "position": 19
+   },
+   {
+    "year": 2122,
+    "position": 20
+   },
+   {
+    "year": 2123,
+    "position": 21
+   },
+   {
+    "year": 2124,
+    "position": 22
+   },
+   {
+    "year": 2125,
+    "position": 23
+   }
+  ],
+  "enNanChouYongMap": [
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星"
+  ]
+ },
+ "2026-08-14": {
+  "baziInfo": {
+   "bazi": "丙午 丙申 庚申 癸未",
+   "lunarDate": "二〇二六年七月初二",
+   "solarDate": "2026-08-14",
+   "lunarToNum": "2026-7-2"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位"
+  ],
+  "xingxiuIndex": 11,
+  "mingxiuRes": [
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏"
+  ],
+  "qizhengRes": [
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 11
+   },
+   {
+    "year": 2027,
+    "position": 12
+   },
+   {
+    "year": 2028,
+    "position": 13
+   },
+   {
+    "year": 2029,
+    "position": 14
+   },
+   {
+    "year": 2030,
+    "position": 15
+   },
+   {
+    "year": 2031,
+    "position": 16
+   },
+   {
+    "year": 2032,
+    "position": 17
+   },
+   {
+    "year": 2033,
+    "position": 18
+   },
+   {
+    "year": 2034,
+    "position": 19
+   },
+   {
+    "year": 2035,
+    "position": 20
+   },
+   {
+    "year": 2036,
+    "position": 21
+   },
+   {
+    "year": 2037,
+    "position": 22
+   },
+   {
+    "year": 2038,
+    "position": 23
+   },
+   {
+    "year": 2039,
+    "position": 24
+   },
+   {
+    "year": 2040,
+    "position": 25
+   },
+   {
+    "year": 2041,
+    "position": 26
+   },
+   {
+    "year": 2042,
+    "position": 0
+   },
+   {
+    "year": 2043,
+    "position": 1
+   },
+   {
+    "year": 2044,
+    "position": 2
+   },
+   {
+    "year": 2045,
+    "position": 3
+   },
+   {
+    "year": 2046,
+    "position": 4
+   },
+   {
+    "year": 2047,
+    "position": 5
+   },
+   {
+    "year": 2048,
+    "position": 6
+   },
+   {
+    "year": 2049,
+    "position": 7
+   },
+   {
+    "year": 2050,
+    "position": 8
+   },
+   {
+    "year": 2051,
+    "position": 9
+   },
+   {
+    "year": 2052,
+    "position": 10
+   },
+   {
+    "year": 2053,
+    "position": 11
+   },
+   {
+    "year": 2054,
+    "position": 12
+   },
+   {
+    "year": 2055,
+    "position": 13
+   },
+   {
+    "year": 2056,
+    "position": 14
+   },
+   {
+    "year": 2057,
+    "position": 15
+   },
+   {
+    "year": 2058,
+    "position": 16
+   },
+   {
+    "year": 2059,
+    "position": 17
+   },
+   {
+    "year": 2060,
+    "position": 18
+   },
+   {
+    "year": 2061,
+    "position": 19
+   },
+   {
+    "year": 2062,
+    "position": 20
+   },
+   {
+    "year": 2063,
+    "position": 21
+   },
+   {
+    "year": 2064,
+    "position": 22
+   },
+   {
+    "year": 2065,
+    "position": 23
+   },
+   {
+    "year": 2066,
+    "position": 24
+   },
+   {
+    "year": 2067,
+    "position": 25
+   },
+   {
+    "year": 2068,
+    "position": 26
+   },
+   {
+    "year": 2069,
+    "position": 0
+   },
+   {
+    "year": 2070,
+    "position": 1
+   },
+   {
+    "year": 2071,
+    "position": 2
+   },
+   {
+    "year": 2072,
+    "position": 3
+   },
+   {
+    "year": 2073,
+    "position": 4
+   },
+   {
+    "year": 2074,
+    "position": 5
+   },
+   {
+    "year": 2075,
+    "position": 6
+   },
+   {
+    "year": 2076,
+    "position": 7
+   },
+   {
+    "year": 2077,
+    "position": 8
+   },
+   {
+    "year": 2078,
+    "position": 9
+   },
+   {
+    "year": 2079,
+    "position": 10
+   },
+   {
+    "year": 2080,
+    "position": 11
+   },
+   {
+    "year": 2081,
+    "position": 12
+   },
+   {
+    "year": 2082,
+    "position": 13
+   },
+   {
+    "year": 2083,
+    "position": 14
+   },
+   {
+    "year": 2084,
+    "position": 15
+   },
+   {
+    "year": 2085,
+    "position": 16
+   },
+   {
+    "year": 2086,
+    "position": 17
+   },
+   {
+    "year": 2087,
+    "position": 18
+   },
+   {
+    "year": 2088,
+    "position": 19
+   },
+   {
+    "year": 2089,
+    "position": 20
+   },
+   {
+    "year": 2090,
+    "position": 21
+   },
+   {
+    "year": 2091,
+    "position": 22
+   },
+   {
+    "year": 2092,
+    "position": 23
+   },
+   {
+    "year": 2093,
+    "position": 24
+   },
+   {
+    "year": 2094,
+    "position": 25
+   },
+   {
+    "year": 2095,
+    "position": 26
+   },
+   {
+    "year": 2096,
+    "position": 0
+   },
+   {
+    "year": 2097,
+    "position": 1
+   },
+   {
+    "year": 2098,
+    "position": 2
+   },
+   {
+    "year": 2099,
+    "position": 3
+   },
+   {
+    "year": 2100,
+    "position": 4
+   },
+   {
+    "year": 2101,
+    "position": 5
+   },
+   {
+    "year": 2102,
+    "position": 6
+   },
+   {
+    "year": 2103,
+    "position": 7
+   },
+   {
+    "year": 2104,
+    "position": 8
+   },
+   {
+    "year": 2105,
+    "position": 9
+   },
+   {
+    "year": 2106,
+    "position": 10
+   },
+   {
+    "year": 2107,
+    "position": 11
+   },
+   {
+    "year": 2108,
+    "position": 12
+   },
+   {
+    "year": 2109,
+    "position": 13
+   },
+   {
+    "year": 2110,
+    "position": 14
+   },
+   {
+    "year": 2111,
+    "position": 15
+   },
+   {
+    "year": 2112,
+    "position": 16
+   },
+   {
+    "year": 2113,
+    "position": 17
+   },
+   {
+    "year": 2114,
+    "position": 18
+   },
+   {
+    "year": 2115,
+    "position": 19
+   },
+   {
+    "year": 2116,
+    "position": 20
+   },
+   {
+    "year": 2117,
+    "position": 21
+   },
+   {
+    "year": 2118,
+    "position": 22
+   },
+   {
+    "year": 2119,
+    "position": 23
+   },
+   {
+    "year": 2120,
+    "position": 24
+   },
+   {
+    "year": 2121,
+    "position": 25
+   },
+   {
+    "year": 2122,
+    "position": 26
+   },
+   {
+    "year": 2123,
+    "position": 0
+   },
+   {
+    "year": 2124,
+    "position": 1
+   },
+   {
+    "year": 2125,
+    "position": 2
+   }
+  ],
+  "enNanChouYongMap": [
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星"
+  ]
+ },
+ "2026-10-13": {
+  "baziInfo": {
+   "bazi": "丙午 戊戌 庚申 癸未",
+   "lunarDate": "二〇二六年九月初四",
+   "solarDate": "2026-10-13",
+   "lunarToNum": "2026-9-4"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位"
+  ],
+  "xingxiuIndex": 18,
+  "mingxiuRes": [
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲"
+  ],
+  "qizhengRes": [
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 18
+   },
+   {
+    "year": 2027,
+    "position": 19
+   },
+   {
+    "year": 2028,
+    "position": 20
+   },
+   {
+    "year": 2029,
+    "position": 21
+   },
+   {
+    "year": 2030,
+    "position": 22
+   },
+   {
+    "year": 2031,
+    "position": 23
+   },
+   {
+    "year": 2032,
+    "position": 24
+   },
+   {
+    "year": 2033,
+    "position": 25
+   },
+   {
+    "year": 2034,
+    "position": 26
+   },
+   {
+    "year": 2035,
+    "position": 0
+   },
+   {
+    "year": 2036,
+    "position": 1
+   },
+   {
+    "year": 2037,
+    "position": 2
+   },
+   {
+    "year": 2038,
+    "position": 3
+   },
+   {
+    "year": 2039,
+    "position": 4
+   },
+   {
+    "year": 2040,
+    "position": 5
+   },
+   {
+    "year": 2041,
+    "position": 6
+   },
+   {
+    "year": 2042,
+    "position": 7
+   },
+   {
+    "year": 2043,
+    "position": 8
+   },
+   {
+    "year": 2044,
+    "position": 9
+   },
+   {
+    "year": 2045,
+    "position": 10
+   },
+   {
+    "year": 2046,
+    "position": 11
+   },
+   {
+    "year": 2047,
+    "position": 12
+   },
+   {
+    "year": 2048,
+    "position": 13
+   },
+   {
+    "year": 2049,
+    "position": 14
+   },
+   {
+    "year": 2050,
+    "position": 15
+   },
+   {
+    "year": 2051,
+    "position": 16
+   },
+   {
+    "year": 2052,
+    "position": 17
+   },
+   {
+    "year": 2053,
+    "position": 18
+   },
+   {
+    "year": 2054,
+    "position": 19
+   },
+   {
+    "year": 2055,
+    "position": 20
+   },
+   {
+    "year": 2056,
+    "position": 21
+   },
+   {
+    "year": 2057,
+    "position": 22
+   },
+   {
+    "year": 2058,
+    "position": 23
+   },
+   {
+    "year": 2059,
+    "position": 24
+   },
+   {
+    "year": 2060,
+    "position": 25
+   },
+   {
+    "year": 2061,
+    "position": 26
+   },
+   {
+    "year": 2062,
+    "position": 0
+   },
+   {
+    "year": 2063,
+    "position": 1
+   },
+   {
+    "year": 2064,
+    "position": 2
+   },
+   {
+    "year": 2065,
+    "position": 3
+   },
+   {
+    "year": 2066,
+    "position": 4
+   },
+   {
+    "year": 2067,
+    "position": 5
+   },
+   {
+    "year": 2068,
+    "position": 6
+   },
+   {
+    "year": 2069,
+    "position": 7
+   },
+   {
+    "year": 2070,
+    "position": 8
+   },
+   {
+    "year": 2071,
+    "position": 9
+   },
+   {
+    "year": 2072,
+    "position": 10
+   },
+   {
+    "year": 2073,
+    "position": 11
+   },
+   {
+    "year": 2074,
+    "position": 12
+   },
+   {
+    "year": 2075,
+    "position": 13
+   },
+   {
+    "year": 2076,
+    "position": 14
+   },
+   {
+    "year": 2077,
+    "position": 15
+   },
+   {
+    "year": 2078,
+    "position": 16
+   },
+   {
+    "year": 2079,
+    "position": 17
+   },
+   {
+    "year": 2080,
+    "position": 18
+   },
+   {
+    "year": 2081,
+    "position": 19
+   },
+   {
+    "year": 2082,
+    "position": 20
+   },
+   {
+    "year": 2083,
+    "position": 21
+   },
+   {
+    "year": 2084,
+    "position": 22
+   },
+   {
+    "year": 2085,
+    "position": 23
+   },
+   {
+    "year": 2086,
+    "position": 24
+   },
+   {
+    "year": 2087,
+    "position": 25
+   },
+   {
+    "year": 2088,
+    "position": 26
+   },
+   {
+    "year": 2089,
+    "position": 0
+   },
+   {
+    "year": 2090,
+    "position": 1
+   },
+   {
+    "year": 2091,
+    "position": 2
+   },
+   {
+    "year": 2092,
+    "position": 3
+   },
+   {
+    "year": 2093,
+    "position": 4
+   },
+   {
+    "year": 2094,
+    "position": 5
+   },
+   {
+    "year": 2095,
+    "position": 6
+   },
+   {
+    "year": 2096,
+    "position": 7
+   },
+   {
+    "year": 2097,
+    "position": 8
+   },
+   {
+    "year": 2098,
+    "position": 9
+   },
+   {
+    "year": 2099,
+    "position": 10
+   },
+   {
+    "year": 2100,
+    "position": 11
+   },
+   {
+    "year": 2101,
+    "position": 12
+   },
+   {
+    "year": 2102,
+    "position": 13
+   },
+   {
+    "year": 2103,
+    "position": 14
+   },
+   {
+    "year": 2104,
+    "position": 15
+   },
+   {
+    "year": 2105,
+    "position": 16
+   },
+   {
+    "year": 2106,
+    "position": 17
+   },
+   {
+    "year": 2107,
+    "position": 18
+   },
+   {
+    "year": 2108,
+    "position": 19
+   },
+   {
+    "year": 2109,
+    "position": 20
+   },
+   {
+    "year": 2110,
+    "position": 21
+   },
+   {
+    "year": 2111,
+    "position": 22
+   },
+   {
+    "year": 2112,
+    "position": 23
+   },
+   {
+    "year": 2113,
+    "position": 24
+   },
+   {
+    "year": 2114,
+    "position": 25
+   },
+   {
+    "year": 2115,
+    "position": 26
+   },
+   {
+    "year": 2116,
+    "position": 0
+   },
+   {
+    "year": 2117,
+    "position": 1
+   },
+   {
+    "year": 2118,
+    "position": 2
+   },
+   {
+    "year": 2119,
+    "position": 3
+   },
+   {
+    "year": 2120,
+    "position": 4
+   },
+   {
+    "year": 2121,
+    "position": 5
+   },
+   {
+    "year": 2122,
+    "position": 6
+   },
+   {
+    "year": 2123,
+    "position": 7
+   },
+   {
+    "year": 2124,
+    "position": 8
+   },
+   {
+    "year": 2125,
+    "position": 9
+   }
+  ],
+  "enNanChouYongMap": [
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星"
+  ]
+ },
+ "2026-12-12": {
+  "baziInfo": {
+   "bazi": "丙午 庚子 庚申 癸未",
+   "lunarDate": "二〇二六年冬月初四",
+   "solarDate": "2026-12-12",
+   "lunarToNum": "2026-11-4"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位"
+  ],
+  "xingxiuIndex": 23,
+  "mingxiuRes": [
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安"
+  ],
+  "qizhengRes": [
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 23
+   },
+   {
+    "year": 2027,
+    "position": 24
+   },
+   {
+    "year": 2028,
+    "position": 25
+   },
+   {
+    "year": 2029,
+    "position": 26
+   },
+   {
+    "year": 2030,
+    "position": 0
+   },
+   {
+    "year": 2031,
+    "position": 1
+   },
+   {
+    "year": 2032,
+    "position": 2
+   },
+   {
+    "year": 2033,
+    "position": 3
+   },
+   {
+    "year": 2034,
+    "position": 4
+   },
+   {
+    "year": 2035,
+    "position": 5
+   },
+   {
+    "year": 2036,
+    "position": 6
+   },
+   {
+    "year": 2037,
+    "position": 7
+   },
+   {
+    "year": 2038,
+    "position": 8
+   },
+   {
+    "year": 2039,
+    "position": 9
+   },
+   {
+    "year": 2040,
+    "position": 10
+   },
+   {
+    "year": 2041,
+    "position": 11
+   },
+   {
+    "year": 2042,
+    "position": 12
+   },
+   {
+    "year": 2043,
+    "position": 13
+   },
+   {
+    "year": 2044,
+    "position": 14
+   },
+   {
+    "year": 2045,
+    "position": 15
+   },
+   {
+    "year": 2046,
+    "position": 16
+   },
+   {
+    "year": 2047,
+    "position": 17
+   },
+   {
+    "year": 2048,
+    "position": 18
+   },
+   {
+    "year": 2049,
+    "position": 19
+   },
+   {
+    "year": 2050,
+    "position": 20
+   },
+   {
+    "year": 2051,
+    "position": 21
+   },
+   {
+    "year": 2052,
+    "position": 22
+   },
+   {
+    "year": 2053,
+    "position": 23
+   },
+   {
+    "year": 2054,
+    "position": 24
+   },
+   {
+    "year": 2055,
+    "position": 25
+   },
+   {
+    "year": 2056,
+    "position": 26
+   },
+   {
+    "year": 2057,
+    "position": 0
+   },
+   {
+    "year": 2058,
+    "position": 1
+   },
+   {
+    "year": 2059,
+    "position": 2
+   },
+   {
+    "year": 2060,
+    "position": 3
+   },
+   {
+    "year": 2061,
+    "position": 4
+   },
+   {
+    "year": 2062,
+    "position": 5
+   },
+   {
+    "year": 2063,
+    "position": 6
+   },
+   {
+    "year": 2064,
+    "position": 7
+   },
+   {
+    "year": 2065,
+    "position": 8
+   },
+   {
+    "year": 2066,
+    "position": 9
+   },
+   {
+    "year": 2067,
+    "position": 10
+   },
+   {
+    "year": 2068,
+    "position": 11
+   },
+   {
+    "year": 2069,
+    "position": 12
+   },
+   {
+    "year": 2070,
+    "position": 13
+   },
+   {
+    "year": 2071,
+    "position": 14
+   },
+   {
+    "year": 2072,
+    "position": 15
+   },
+   {
+    "year": 2073,
+    "position": 16
+   },
+   {
+    "year": 2074,
+    "position": 17
+   },
+   {
+    "year": 2075,
+    "position": 18
+   },
+   {
+    "year": 2076,
+    "position": 19
+   },
+   {
+    "year": 2077,
+    "position": 20
+   },
+   {
+    "year": 2078,
+    "position": 21
+   },
+   {
+    "year": 2079,
+    "position": 22
+   },
+   {
+    "year": 2080,
+    "position": 23
+   },
+   {
+    "year": 2081,
+    "position": 24
+   },
+   {
+    "year": 2082,
+    "position": 25
+   },
+   {
+    "year": 2083,
+    "position": 26
+   },
+   {
+    "year": 2084,
+    "position": 0
+   },
+   {
+    "year": 2085,
+    "position": 1
+   },
+   {
+    "year": 2086,
+    "position": 2
+   },
+   {
+    "year": 2087,
+    "position": 3
+   },
+   {
+    "year": 2088,
+    "position": 4
+   },
+   {
+    "year": 2089,
+    "position": 5
+   },
+   {
+    "year": 2090,
+    "position": 6
+   },
+   {
+    "year": 2091,
+    "position": 7
+   },
+   {
+    "year": 2092,
+    "position": 8
+   },
+   {
+    "year": 2093,
+    "position": 9
+   },
+   {
+    "year": 2094,
+    "position": 10
+   },
+   {
+    "year": 2095,
+    "position": 11
+   },
+   {
+    "year": 2096,
+    "position": 12
+   },
+   {
+    "year": 2097,
+    "position": 13
+   },
+   {
+    "year": 2098,
+    "position": 14
+   },
+   {
+    "year": 2099,
+    "position": 15
+   },
+   {
+    "year": 2100,
+    "position": 16
+   },
+   {
+    "year": 2101,
+    "position": 17
+   },
+   {
+    "year": 2102,
+    "position": 18
+   },
+   {
+    "year": 2103,
+    "position": 19
+   },
+   {
+    "year": 2104,
+    "position": 20
+   },
+   {
+    "year": 2105,
+    "position": 21
+   },
+   {
+    "year": 2106,
+    "position": 22
+   },
+   {
+    "year": 2107,
+    "position": 23
+   },
+   {
+    "year": 2108,
+    "position": 24
+   },
+   {
+    "year": 2109,
+    "position": 25
+   },
+   {
+    "year": 2110,
+    "position": 26
+   },
+   {
+    "year": 2111,
+    "position": 0
+   },
+   {
+    "year": 2112,
+    "position": 1
+   },
+   {
+    "year": 2113,
+    "position": 2
+   },
+   {
+    "year": 2114,
+    "position": 3
+   },
+   {
+    "year": 2115,
+    "position": 4
+   },
+   {
+    "year": 2116,
+    "position": 5
+   },
+   {
+    "year": 2117,
+    "position": 6
+   },
+   {
+    "year": 2118,
+    "position": 7
+   },
+   {
+    "year": 2119,
+    "position": 8
+   },
+   {
+    "year": 2120,
+    "position": 9
+   },
+   {
+    "year": 2121,
+    "position": 10
+   },
+   {
+    "year": 2122,
+    "position": 11
+   },
+   {
+    "year": 2123,
+    "position": 12
+   },
+   {
+    "year": 2124,
+    "position": 13
+   },
+   {
+    "year": 2125,
+    "position": 14
+   }
+  ],
+  "enNanChouYongMap": [
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星"
+  ]
+ },
+ "2025-03-21": {
+  "baziInfo": {
+   "bazi": "乙巳 己卯 己丑 辛未",
+   "lunarDate": "二〇二五年二月廿二",
+   "solarDate": "2025-03-21",
+   "lunarToNum": "2025-2-22"
+  },
+  "jian": "巳",
+  "shiermenRes": [
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门"
+  ],
+  "shiergongRes": [
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位"
+  ],
+  "xingxiuIndex": 20,
+  "mingxiuRes": [
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏"
+  ],
+  "qizhengRes": [
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2025,
+    "position": 20
+   },
+   {
+    "year": 2026,
+    "position": 21
+   },
+   {
+    "year": 2027,
+    "position": 22
+   },
+   {
+    "year": 2028,
+    "position": 23
+   },
+   {
+    "year": 2029,
+    "position": 24
+   },
+   {
+    "year": 2030,
+    "position": 25
+   },
+   {
+    "year": 2031,
+    "position": 26
+   },
+   {
+    "year": 2032,
+    "position": 0
+   },
+   {
+    "year": 2033,
+    "position": 1
+   },
+   {
+    "year": 2034,
+    "position": 2
+   },
+   {
+    "year": 2035,
+    "position": 3
+   },
+   {
+    "year": 2036,
+    "position": 4
+   },
+   {
+    "year": 2037,
+    "position": 5
+   },
+   {
+    "year": 2038,
+    "position": 6
+   },
+   {
+    "year": 2039,
+    "position": 7
+   },
+   {
+    "year": 2040,
+    "position": 8
+   },
+   {
+    "year": 2041,
+    "position": 9
+   },
+   {
+    "year": 2042,
+    "position": 10
+   },
+   {
+    "year": 2043,
+    "position": 11
+   },
+   {
+    "year": 2044,
+    "position": 12
+   },
+   {
+    "year": 2045,
+    "position": 13
+   },
+   {
+    "year": 2046,
+    "position": 14
+   },
+   {
+    "year": 2047,
+    "position": 15
+   },
+   {
+    "year": 2048,
+    "position": 16
+   },
+   {
+    "year": 2049,
+    "position": 17
+   },
+   {
+    "year": 2050,
+    "position": 18
+   },
+   {
+    "year": 2051,
+    "position": 19
+   },
+   {
+    "year": 2052,
+    "position": 20
+   },
+   {
+    "year": 2053,
+    "position": 21
+   },
+   {
+    "year": 2054,
+    "position": 22
+   },
+   {
+    "year": 2055,
+    "position": 23
+   },
+   {
+    "year": 2056,
+    "position": 24
+   },
+   {
+    "year": 2057,
+    "position": 25
+   },
+   {
+    "year": 2058,
+    "position": 26
+   },
+   {
+    "year": 2059,
+    "position": 0
+   },
+   {
+    "year": 2060,
+    "position": 1
+   },
+   {
+    "year": 2061,
+    "position": 2
+   },
+   {
+    "year": 2062,
+    "position": 3
+   },
+   {
+    "year": 2063,
+    "position": 4
+   },
+   {
+    "year": 2064,
+    "position": 5
+   },
+   {
+    "year": 2065,
+    "position": 6
+   },
+   {
+    "year": 2066,
+    "position": 7
+   },
+   {
+    "year": 2067,
+    "position": 8
+   },
+   {
+    "year": 2068,
+    "position": 9
+   },
+   {
+    "year": 2069,
+    "position": 10
+   },
+   {
+    "year": 2070,
+    "position": 11
+   },
+   {
+    "year": 2071,
+    "position": 12
+   },
+   {
+    "year": 2072,
+    "position": 13
+   },
+   {
+    "year": 2073,
+    "position": 14
+   },
+   {
+    "year": 2074,
+    "position": 15
+   },
+   {
+    "year": 2075,
+    "position": 16
+   },
+   {
+    "year": 2076,
+    "position": 17
+   },
+   {
+    "year": 2077,
+    "position": 18
+   },
+   {
+    "year": 2078,
+    "position": 19
+   },
+   {
+    "year": 2079,
+    "position": 20
+   },
+   {
+    "year": 2080,
+    "position": 21
+   },
+   {
+    "year": 2081,
+    "position": 22
+   },
+   {
+    "year": 2082,
+    "position": 23
+   },
+   {
+    "year": 2083,
+    "position": 24
+   },
+   {
+    "year": 2084,
+    "position": 25
+   },
+   {
+    "year": 2085,
+    "position": 26
+   },
+   {
+    "year": 2086,
+    "position": 0
+   },
+   {
+    "year": 2087,
+    "position": 1
+   },
+   {
+    "year": 2088,
+    "position": 2
+   },
+   {
+    "year": 2089,
+    "position": 3
+   },
+   {
+    "year": 2090,
+    "position": 4
+   },
+   {
+    "year": 2091,
+    "position": 5
+   },
+   {
+    "year": 2092,
+    "position": 6
+   },
+   {
+    "year": 2093,
+    "position": 7
+   },
+   {
+    "year": 2094,
+    "position": 8
+   },
+   {
+    "year": 2095,
+    "position": 9
+   },
+   {
+    "year": 2096,
+    "position": 10
+   },
+   {
+    "year": 2097,
+    "position": 11
+   },
+   {
+    "year": 2098,
+    "position": 12
+   },
+   {
+    "year": 2099,
+    "position": 13
+   },
+   {
+    "year": 2100,
+    "position": 14
+   },
+   {
+    "year": 2101,
+    "position": 15
+   },
+   {
+    "year": 2102,
+    "position": 16
+   },
+   {
+    "year": 2103,
+    "position": 17
+   },
+   {
+    "year": 2104,
+    "position": 18
+   },
+   {
+    "year": 2105,
+    "position": 19
+   },
+   {
+    "year": 2106,
+    "position": 20
+   },
+   {
+    "year": 2107,
+    "position": 21
+   },
+   {
+    "year": 2108,
+    "position": 22
+   },
+   {
+    "year": 2109,
+    "position": 23
+   },
+   {
+    "year": 2110,
+    "position": 24
+   },
+   {
+    "year": 2111,
+    "position": 25
+   },
+   {
+    "year": 2112,
+    "position": 26
+   },
+   {
+    "year": 2113,
+    "position": 0
+   },
+   {
+    "year": 2114,
+    "position": 1
+   },
+   {
+    "year": 2115,
+    "position": 2
+   },
+   {
+    "year": 2116,
+    "position": 3
+   },
+   {
+    "year": 2117,
+    "position": 4
+   },
+   {
+    "year": 2118,
+    "position": 5
+   },
+   {
+    "year": 2119,
+    "position": 6
+   },
+   {
+    "year": 2120,
+    "position": 7
+   },
+   {
+    "year": 2121,
+    "position": 8
+   },
+   {
+    "year": 2122,
+    "position": 9
+   },
+   {
+    "year": 2123,
+    "position": 10
+   },
+   {
+    "year": 2124,
+    "position": 11
+   }
+  ],
+  "enNanChouYongMap": [
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "用星",
+   "仇星",
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "用星",
+   "仇星",
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "用星",
+   "仇星"
+  ]
+ },
+ "2024-11-08": {
+  "baziInfo": {
+   "bazi": "甲辰 乙亥 丙子 乙未",
+   "lunarDate": "二〇二四年十月初八",
+   "solarDate": "2024-11-08",
+   "lunarToNum": "2024-10-8"
+  },
+  "jian": "辰",
+  "shiermenRes": [
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门",
+   "开门"
+  ],
+  "shiergongRes": [
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位"
+  ],
+  "xingxiuIndex": 24,
+  "mingxiuRes": [
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰"
+  ],
+  "qizhengRes": [
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2024,
+    "position": 24
+   },
+   {
+    "year": 2025,
+    "position": 25
+   },
+   {
+    "year": 2026,
+    "position": 26
+   },
+   {
+    "year": 2027,
+    "position": 0
+   },
+   {
+    "year": 2028,
+    "position": 1
+   },
+   {
+    "year": 2029,
+    "position": 2
+   },
+   {
+    "year": 2030,
+    "position": 3
+   },
+   {
+    "year": 2031,
+    "position": 4
+   },
+   {
+    "year": 2032,
+    "position": 5
+   },
+   {
+    "year": 2033,
+    "position": 6
+   },
+   {
+    "year": 2034,
+    "position": 7
+   },
+   {
+    "year": 2035,
+    "position": 8
+   },
+   {
+    "year": 2036,
+    "position": 9
+   },
+   {
+    "year": 2037,
+    "position": 10
+   },
+   {
+    "year": 2038,
+    "position": 11
+   },
+   {
+    "year": 2039,
+    "position": 12
+   },
+   {
+    "year": 2040,
+    "position": 13
+   },
+   {
+    "year": 2041,
+    "position": 14
+   },
+   {
+    "year": 2042,
+    "position": 15
+   },
+   {
+    "year": 2043,
+    "position": 16
+   },
+   {
+    "year": 2044,
+    "position": 17
+   },
+   {
+    "year": 2045,
+    "position": 18
+   },
+   {
+    "year": 2046,
+    "position": 19
+   },
+   {
+    "year": 2047,
+    "position": 20
+   },
+   {
+    "year": 2048,
+    "position": 21
+   },
+   {
+    "year": 2049,
+    "position": 22
+   },
+   {
+    "year": 2050,
+    "position": 23
+   },
+   {
+    "year": 2051,
+    "position": 24
+   },
+   {
+    "year": 2052,
+    "position": 25
+   },
+   {
+    "year": 2053,
+    "position": 26
+   },
+   {
+    "year": 2054,
+    "position": 0
+   },
+   {
+    "year": 2055,
+    "position": 1
+   },
+   {
+    "year": 2056,
+    "position": 2
+   },
+   {
+    "year": 2057,
+    "position": 3
+   },
+   {
+    "year": 2058,
+    "position": 4
+   },
+   {
+    "year": 2059,
+    "position": 5
+   },
+   {
+    "year": 2060,
+    "position": 6
+   },
+   {
+    "year": 2061,
+    "position": 7
+   },
+   {
+    "year": 2062,
+    "position": 8
+   },
+   {
+    "year": 2063,
+    "position": 9
+   },
+   {
+    "year": 2064,
+    "position": 10
+   },
+   {
+    "year": 2065,
+    "position": 11
+   },
+   {
+    "year": 2066,
+    "position": 12
+   },
+   {
+    "year": 2067,
+    "position": 13
+   },
+   {
+    "year": 2068,
+    "position": 14
+   },
+   {
+    "year": 2069,
+    "position": 15
+   },
+   {
+    "year": 2070,
+    "position": 16
+   },
+   {
+    "year": 2071,
+    "position": 17
+   },
+   {
+    "year": 2072,
+    "position": 18
+   },
+   {
+    "year": 2073,
+    "position": 19
+   },
+   {
+    "year": 2074,
+    "position": 20
+   },
+   {
+    "year": 2075,
+    "position": 21
+   },
+   {
+    "year": 2076,
+    "position": 22
+   },
+   {
+    "year": 2077,
+    "position": 23
+   },
+   {
+    "year": 2078,
+    "position": 24
+   },
+   {
+    "year": 2079,
+    "position": 25
+   },
+   {
+    "year": 2080,
+    "position": 26
+   },
+   {
+    "year": 2081,
+    "position": 0
+   },
+   {
+    "year": 2082,
+    "position": 1
+   },
+   {
+    "year": 2083,
+    "position": 2
+   },
+   {
+    "year": 2084,
+    "position": 3
+   },
+   {
+    "year": 2085,
+    "position": 4
+   },
+   {
+    "year": 2086,
+    "position": 5
+   },
+   {
+    "year": 2087,
+    "position": 6
+   },
+   {
+    "year": 2088,
+    "position": 7
+   },
+   {
+    "year": 2089,
+    "position": 8
+   },
+   {
+    "year": 2090,
+    "position": 9
+   },
+   {
+    "year": 2091,
+    "position": 10
+   },
+   {
+    "year": 2092,
+    "position": 11
+   },
+   {
+    "year": 2093,
+    "position": 12
+   },
+   {
+    "year": 2094,
+    "position": 13
+   },
+   {
+    "year": 2095,
+    "position": 14
+   },
+   {
+    "year": 2096,
+    "position": 15
+   },
+   {
+    "year": 2097,
+    "position": 16
+   },
+   {
+    "year": 2098,
+    "position": 17
+   },
+   {
+    "year": 2099,
+    "position": 18
+   },
+   {
+    "year": 2100,
+    "position": 19
+   },
+   {
+    "year": 2101,
+    "position": 20
+   },
+   {
+    "year": 2102,
+    "position": 21
+   },
+   {
+    "year": 2103,
+    "position": 22
+   },
+   {
+    "year": 2104,
+    "position": 23
+   },
+   {
+    "year": 2105,
+    "position": 24
+   },
+   {
+    "year": 2106,
+    "position": 25
+   },
+   {
+    "year": 2107,
+    "position": 26
+   },
+   {
+    "year": 2108,
+    "position": 0
+   },
+   {
+    "year": 2109,
+    "position": 1
+   },
+   {
+    "year": 2110,
+    "position": 2
+   },
+   {
+    "year": 2111,
+    "position": 3
+   },
+   {
+    "year": 2112,
+    "position": 4
+   },
+   {
+    "year": 2113,
+    "position": 5
+   },
+   {
+    "year": 2114,
+    "position": 6
+   },
+   {
+    "year": 2115,
+    "position": 7
+   },
+   {
+    "year": 2116,
+    "position": 8
+   },
+   {
+    "year": 2117,
+    "position": 9
+   },
+   {
+    "year": 2118,
+    "position": 10
+   },
+   {
+    "year": 2119,
+    "position": 11
+   },
+   {
+    "year": 2120,
+    "position": 12
+   },
+   {
+    "year": 2121,
+    "position": 13
+   },
+   {
+    "year": 2122,
+    "position": 14
+   },
+   {
+    "year": 2123,
+    "position": 15
+   }
+  ],
+  "enNanChouYongMap": [
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星"
+  ]
+ },
+ "2023-08-19": {
+  "baziInfo": {
+   "bazi": "癸卯 庚申 己酉 辛未",
+   "lunarDate": "二〇二三年七月初四",
+   "solarDate": "2023-08-19",
+   "lunarToNum": "2023-7-4"
+  },
+  "jian": "卯",
+  "shiermenRes": [
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门",
+   "开门",
+   "闭门"
+  ],
+  "shiergongRes": [
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位"
+  ],
+  "xingxiuIndex": 13,
+  "mingxiuRes": [
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危"
+  ],
+  "qizhengRes": [
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2023,
+    "position": 13
+   },
+   {
+    "year": 2024,
+    "position": 14
+   },
+   {
+    "year": 2025,
+    "position": 15
+   },
+   {
+    "year": 2026,
+    "position": 16
+   },
+   {
+    "year": 2027,
+    "position": 17
+   },
+   {
+    "year": 2028,
+    "position": 18
+   },
+   {
+    "year": 2029,
+    "position": 19
+   },
+   {
+    "year": 2030,
+    "position": 20
+   },
+   {
+    "year": 2031,
+    "position": 21
+   },
+   {
+    "year": 2032,
+    "position": 22
+   },
+   {
+    "year": 2033,
+    "position": 23
+   },
+   {
+    "year": 2034,
+    "position": 24
+   },
+   {
+    "year": 2035,
+    "position": 25
+   },
+   {
+    "year": 2036,
+    "position": 26
+   },
+   {
+    "year": 2037,
+    "position": 0
+   },
+   {
+    "year": 2038,
+    "position": 1
+   },
+   {
+    "year": 2039,
+    "position": 2
+   },
+   {
+    "year": 2040,
+    "position": 3
+   },
+   {
+    "year": 2041,
+    "position": 4
+   },
+   {
+    "year": 2042,
+    "position": 5
+   },
+   {
+    "year": 2043,
+    "position": 6
+   },
+   {
+    "year": 2044,
+    "position": 7
+   },
+   {
+    "year": 2045,
+    "position": 8
+   },
+   {
+    "year": 2046,
+    "position": 9
+   },
+   {
+    "year": 2047,
+    "position": 10
+   },
+   {
+    "year": 2048,
+    "position": 11
+   },
+   {
+    "year": 2049,
+    "position": 12
+   },
+   {
+    "year": 2050,
+    "position": 13
+   },
+   {
+    "year": 2051,
+    "position": 14
+   },
+   {
+    "year": 2052,
+    "position": 15
+   },
+   {
+    "year": 2053,
+    "position": 16
+   },
+   {
+    "year": 2054,
+    "position": 17
+   },
+   {
+    "year": 2055,
+    "position": 18
+   },
+   {
+    "year": 2056,
+    "position": 19
+   },
+   {
+    "year": 2057,
+    "position": 20
+   },
+   {
+    "year": 2058,
+    "position": 21
+   },
+   {
+    "year": 2059,
+    "position": 22
+   },
+   {
+    "year": 2060,
+    "position": 23
+   },
+   {
+    "year": 2061,
+    "position": 24
+   },
+   {
+    "year": 2062,
+    "position": 25
+   },
+   {
+    "year": 2063,
+    "position": 26
+   },
+   {
+    "year": 2064,
+    "position": 0
+   },
+   {
+    "year": 2065,
+    "position": 1
+   },
+   {
+    "year": 2066,
+    "position": 2
+   },
+   {
+    "year": 2067,
+    "position": 3
+   },
+   {
+    "year": 2068,
+    "position": 4
+   },
+   {
+    "year": 2069,
+    "position": 5
+   },
+   {
+    "year": 2070,
+    "position": 6
+   },
+   {
+    "year": 2071,
+    "position": 7
+   },
+   {
+    "year": 2072,
+    "position": 8
+   },
+   {
+    "year": 2073,
+    "position": 9
+   },
+   {
+    "year": 2074,
+    "position": 10
+   },
+   {
+    "year": 2075,
+    "position": 11
+   },
+   {
+    "year": 2076,
+    "position": 12
+   },
+   {
+    "year": 2077,
+    "position": 13
+   },
+   {
+    "year": 2078,
+    "position": 14
+   },
+   {
+    "year": 2079,
+    "position": 15
+   },
+   {
+    "year": 2080,
+    "position": 16
+   },
+   {
+    "year": 2081,
+    "position": 17
+   },
+   {
+    "year": 2082,
+    "position": 18
+   },
+   {
+    "year": 2083,
+    "position": 19
+   },
+   {
+    "year": 2084,
+    "position": 20
+   },
+   {
+    "year": 2085,
+    "position": 21
+   },
+   {
+    "year": 2086,
+    "position": 22
+   },
+   {
+    "year": 2087,
+    "position": 23
+   },
+   {
+    "year": 2088,
+    "position": 24
+   },
+   {
+    "year": 2089,
+    "position": 25
+   },
+   {
+    "year": 2090,
+    "position": 26
+   },
+   {
+    "year": 2091,
+    "position": 0
+   },
+   {
+    "year": 2092,
+    "position": 1
+   },
+   {
+    "year": 2093,
+    "position": 2
+   },
+   {
+    "year": 2094,
+    "position": 3
+   },
+   {
+    "year": 2095,
+    "position": 4
+   },
+   {
+    "year": 2096,
+    "position": 5
+   },
+   {
+    "year": 2097,
+    "position": 6
+   },
+   {
+    "year": 2098,
+    "position": 7
+   },
+   {
+    "year": 2099,
+    "position": 8
+   },
+   {
+    "year": 2100,
+    "position": 9
+   },
+   {
+    "year": 2101,
+    "position": 10
+   },
+   {
+    "year": 2102,
+    "position": 11
+   },
+   {
+    "year": 2103,
+    "position": 12
+   },
+   {
+    "year": 2104,
+    "position": 13
+   },
+   {
+    "year": 2105,
+    "position": 14
+   },
+   {
+    "year": 2106,
+    "position": 15
+   },
+   {
+    "year": 2107,
+    "position": 16
+   },
+   {
+    "year": 2108,
+    "position": 17
+   },
+   {
+    "year": 2109,
+    "position": 18
+   },
+   {
+    "year": 2110,
+    "position": 19
+   },
+   {
+    "year": 2111,
+    "position": 20
+   },
+   {
+    "year": 2112,
+    "position": 21
+   },
+   {
+    "year": 2113,
+    "position": 22
+   },
+   {
+    "year": 2114,
+    "position": 23
+   },
+   {
+    "year": 2115,
+    "position": 24
+   },
+   {
+    "year": 2116,
+    "position": 25
+   },
+   {
+    "year": 2117,
+    "position": 26
+   },
+   {
+    "year": 2118,
+    "position": 0
+   },
+   {
+    "year": 2119,
+    "position": 1
+   },
+   {
+    "year": 2120,
+    "position": 2
+   },
+   {
+    "year": 2121,
+    "position": 3
+   },
+   {
+    "year": 2122,
+    "position": 4
+   }
+  ],
+  "enNanChouYongMap": [
+   "用星",
+   "仇星",
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "用星",
+   "仇星",
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "用星",
+   "仇星",
+   "恩星",
+   "无",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星"
+  ]
+ },
+ "2026-05-01": {
+  "baziInfo": {
+   "bazi": "丙午 壬辰 乙亥 癸未",
+   "lunarDate": "二〇二六年三月十五",
+   "solarDate": "2026-05-01",
+   "lunarToNum": "2026-3-15"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位"
+  ],
+  "xingxiuIndex": 15,
+  "mingxiuRes": [
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰"
+  ],
+  "qizhengRes": [
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 15
+   },
+   {
+    "year": 2027,
+    "position": 16
+   },
+   {
+    "year": 2028,
+    "position": 17
+   },
+   {
+    "year": 2029,
+    "position": 18
+   },
+   {
+    "year": 2030,
+    "position": 19
+   },
+   {
+    "year": 2031,
+    "position": 20
+   },
+   {
+    "year": 2032,
+    "position": 21
+   },
+   {
+    "year": 2033,
+    "position": 22
+   },
+   {
+    "year": 2034,
+    "position": 23
+   },
+   {
+    "year": 2035,
+    "position": 24
+   },
+   {
+    "year": 2036,
+    "position": 25
+   },
+   {
+    "year": 2037,
+    "position": 26
+   },
+   {
+    "year": 2038,
+    "position": 0
+   },
+   {
+    "year": 2039,
+    "position": 1
+   },
+   {
+    "year": 2040,
+    "position": 2
+   },
+   {
+    "year": 2041,
+    "position": 3
+   },
+   {
+    "year": 2042,
+    "position": 4
+   },
+   {
+    "year": 2043,
+    "position": 5
+   },
+   {
+    "year": 2044,
+    "position": 6
+   },
+   {
+    "year": 2045,
+    "position": 7
+   },
+   {
+    "year": 2046,
+    "position": 8
+   },
+   {
+    "year": 2047,
+    "position": 9
+   },
+   {
+    "year": 2048,
+    "position": 10
+   },
+   {
+    "year": 2049,
+    "position": 11
+   },
+   {
+    "year": 2050,
+    "position": 12
+   },
+   {
+    "year": 2051,
+    "position": 13
+   },
+   {
+    "year": 2052,
+    "position": 14
+   },
+   {
+    "year": 2053,
+    "position": 15
+   },
+   {
+    "year": 2054,
+    "position": 16
+   },
+   {
+    "year": 2055,
+    "position": 17
+   },
+   {
+    "year": 2056,
+    "position": 18
+   },
+   {
+    "year": 2057,
+    "position": 19
+   },
+   {
+    "year": 2058,
+    "position": 20
+   },
+   {
+    "year": 2059,
+    "position": 21
+   },
+   {
+    "year": 2060,
+    "position": 22
+   },
+   {
+    "year": 2061,
+    "position": 23
+   },
+   {
+    "year": 2062,
+    "position": 24
+   },
+   {
+    "year": 2063,
+    "position": 25
+   },
+   {
+    "year": 2064,
+    "position": 26
+   },
+   {
+    "year": 2065,
+    "position": 0
+   },
+   {
+    "year": 2066,
+    "position": 1
+   },
+   {
+    "year": 2067,
+    "position": 2
+   },
+   {
+    "year": 2068,
+    "position": 3
+   },
+   {
+    "year": 2069,
+    "position": 4
+   },
+   {
+    "year": 2070,
+    "position": 5
+   },
+   {
+    "year": 2071,
+    "position": 6
+   },
+   {
+    "year": 2072,
+    "position": 7
+   },
+   {
+    "year": 2073,
+    "position": 8
+   },
+   {
+    "year": 2074,
+    "position": 9
+   },
+   {
+    "year": 2075,
+    "position": 10
+   },
+   {
+    "year": 2076,
+    "position": 11
+   },
+   {
+    "year": 2077,
+    "position": 12
+   },
+   {
+    "year": 2078,
+    "position": 13
+   },
+   {
+    "year": 2079,
+    "position": 14
+   },
+   {
+    "year": 2080,
+    "position": 15
+   },
+   {
+    "year": 2081,
+    "position": 16
+   },
+   {
+    "year": 2082,
+    "position": 17
+   },
+   {
+    "year": 2083,
+    "position": 18
+   },
+   {
+    "year": 2084,
+    "position": 19
+   },
+   {
+    "year": 2085,
+    "position": 20
+   },
+   {
+    "year": 2086,
+    "position": 21
+   },
+   {
+    "year": 2087,
+    "position": 22
+   },
+   {
+    "year": 2088,
+    "position": 23
+   },
+   {
+    "year": 2089,
+    "position": 24
+   },
+   {
+    "year": 2090,
+    "position": 25
+   },
+   {
+    "year": 2091,
+    "position": 26
+   },
+   {
+    "year": 2092,
+    "position": 0
+   },
+   {
+    "year": 2093,
+    "position": 1
+   },
+   {
+    "year": 2094,
+    "position": 2
+   },
+   {
+    "year": 2095,
+    "position": 3
+   },
+   {
+    "year": 2096,
+    "position": 4
+   },
+   {
+    "year": 2097,
+    "position": 5
+   },
+   {
+    "year": 2098,
+    "position": 6
+   },
+   {
+    "year": 2099,
+    "position": 7
+   },
+   {
+    "year": 2100,
+    "position": 8
+   },
+   {
+    "year": 2101,
+    "position": 9
+   },
+   {
+    "year": 2102,
+    "position": 10
+   },
+   {
+    "year": 2103,
+    "position": 11
+   },
+   {
+    "year": 2104,
+    "position": 12
+   },
+   {
+    "year": 2105,
+    "position": 13
+   },
+   {
+    "year": 2106,
+    "position": 14
+   },
+   {
+    "year": 2107,
+    "position": 15
+   },
+   {
+    "year": 2108,
+    "position": 16
+   },
+   {
+    "year": 2109,
+    "position": 17
+   },
+   {
+    "year": 2110,
+    "position": 18
+   },
+   {
+    "year": 2111,
+    "position": 19
+   },
+   {
+    "year": 2112,
+    "position": 20
+   },
+   {
+    "year": 2113,
+    "position": 21
+   },
+   {
+    "year": 2114,
+    "position": 22
+   },
+   {
+    "year": 2115,
+    "position": 23
+   },
+   {
+    "year": 2116,
+    "position": 24
+   },
+   {
+    "year": 2117,
+    "position": 25
+   },
+   {
+    "year": 2118,
+    "position": 26
+   },
+   {
+    "year": 2119,
+    "position": 0
+   },
+   {
+    "year": 2120,
+    "position": 1
+   },
+   {
+    "year": 2121,
+    "position": 2
+   },
+   {
+    "year": 2122,
+    "position": 3
+   },
+   {
+    "year": 2123,
+    "position": 4
+   },
+   {
+    "year": 2124,
+    "position": 5
+   },
+   {
+    "year": 2125,
+    "position": 6
+   }
+  ],
+  "enNanChouYongMap": [
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星"
+  ]
+ },
+ "2026-09-09": {
+  "baziInfo": {
+   "bazi": "丙午 丁酉 丙戌 乙未",
+   "lunarDate": "二〇二六年七月廿八",
+   "solarDate": "2026-09-09",
+   "lunarToNum": "2026-7-28"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位"
+  ],
+  "xingxiuIndex": 10,
+  "mingxiuRes": [
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友"
+  ],
+  "qizhengRes": [
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 10
+   },
+   {
+    "year": 2027,
+    "position": 11
+   },
+   {
+    "year": 2028,
+    "position": 12
+   },
+   {
+    "year": 2029,
+    "position": 13
+   },
+   {
+    "year": 2030,
+    "position": 14
+   },
+   {
+    "year": 2031,
+    "position": 15
+   },
+   {
+    "year": 2032,
+    "position": 16
+   },
+   {
+    "year": 2033,
+    "position": 17
+   },
+   {
+    "year": 2034,
+    "position": 18
+   },
+   {
+    "year": 2035,
+    "position": 19
+   },
+   {
+    "year": 2036,
+    "position": 20
+   },
+   {
+    "year": 2037,
+    "position": 21
+   },
+   {
+    "year": 2038,
+    "position": 22
+   },
+   {
+    "year": 2039,
+    "position": 23
+   },
+   {
+    "year": 2040,
+    "position": 24
+   },
+   {
+    "year": 2041,
+    "position": 25
+   },
+   {
+    "year": 2042,
+    "position": 26
+   },
+   {
+    "year": 2043,
+    "position": 0
+   },
+   {
+    "year": 2044,
+    "position": 1
+   },
+   {
+    "year": 2045,
+    "position": 2
+   },
+   {
+    "year": 2046,
+    "position": 3
+   },
+   {
+    "year": 2047,
+    "position": 4
+   },
+   {
+    "year": 2048,
+    "position": 5
+   },
+   {
+    "year": 2049,
+    "position": 6
+   },
+   {
+    "year": 2050,
+    "position": 7
+   },
+   {
+    "year": 2051,
+    "position": 8
+   },
+   {
+    "year": 2052,
+    "position": 9
+   },
+   {
+    "year": 2053,
+    "position": 10
+   },
+   {
+    "year": 2054,
+    "position": 11
+   },
+   {
+    "year": 2055,
+    "position": 12
+   },
+   {
+    "year": 2056,
+    "position": 13
+   },
+   {
+    "year": 2057,
+    "position": 14
+   },
+   {
+    "year": 2058,
+    "position": 15
+   },
+   {
+    "year": 2059,
+    "position": 16
+   },
+   {
+    "year": 2060,
+    "position": 17
+   },
+   {
+    "year": 2061,
+    "position": 18
+   },
+   {
+    "year": 2062,
+    "position": 19
+   },
+   {
+    "year": 2063,
+    "position": 20
+   },
+   {
+    "year": 2064,
+    "position": 21
+   },
+   {
+    "year": 2065,
+    "position": 22
+   },
+   {
+    "year": 2066,
+    "position": 23
+   },
+   {
+    "year": 2067,
+    "position": 24
+   },
+   {
+    "year": 2068,
+    "position": 25
+   },
+   {
+    "year": 2069,
+    "position": 26
+   },
+   {
+    "year": 2070,
+    "position": 0
+   },
+   {
+    "year": 2071,
+    "position": 1
+   },
+   {
+    "year": 2072,
+    "position": 2
+   },
+   {
+    "year": 2073,
+    "position": 3
+   },
+   {
+    "year": 2074,
+    "position": 4
+   },
+   {
+    "year": 2075,
+    "position": 5
+   },
+   {
+    "year": 2076,
+    "position": 6
+   },
+   {
+    "year": 2077,
+    "position": 7
+   },
+   {
+    "year": 2078,
+    "position": 8
+   },
+   {
+    "year": 2079,
+    "position": 9
+   },
+   {
+    "year": 2080,
+    "position": 10
+   },
+   {
+    "year": 2081,
+    "position": 11
+   },
+   {
+    "year": 2082,
+    "position": 12
+   },
+   {
+    "year": 2083,
+    "position": 13
+   },
+   {
+    "year": 2084,
+    "position": 14
+   },
+   {
+    "year": 2085,
+    "position": 15
+   },
+   {
+    "year": 2086,
+    "position": 16
+   },
+   {
+    "year": 2087,
+    "position": 17
+   },
+   {
+    "year": 2088,
+    "position": 18
+   },
+   {
+    "year": 2089,
+    "position": 19
+   },
+   {
+    "year": 2090,
+    "position": 20
+   },
+   {
+    "year": 2091,
+    "position": 21
+   },
+   {
+    "year": 2092,
+    "position": 22
+   },
+   {
+    "year": 2093,
+    "position": 23
+   },
+   {
+    "year": 2094,
+    "position": 24
+   },
+   {
+    "year": 2095,
+    "position": 25
+   },
+   {
+    "year": 2096,
+    "position": 26
+   },
+   {
+    "year": 2097,
+    "position": 0
+   },
+   {
+    "year": 2098,
+    "position": 1
+   },
+   {
+    "year": 2099,
+    "position": 2
+   },
+   {
+    "year": 2100,
+    "position": 3
+   },
+   {
+    "year": 2101,
+    "position": 4
+   },
+   {
+    "year": 2102,
+    "position": 5
+   },
+   {
+    "year": 2103,
+    "position": 6
+   },
+   {
+    "year": 2104,
+    "position": 7
+   },
+   {
+    "year": 2105,
+    "position": 8
+   },
+   {
+    "year": 2106,
+    "position": 9
+   },
+   {
+    "year": 2107,
+    "position": 10
+   },
+   {
+    "year": 2108,
+    "position": 11
+   },
+   {
+    "year": 2109,
+    "position": 12
+   },
+   {
+    "year": 2110,
+    "position": 13
+   },
+   {
+    "year": 2111,
+    "position": 14
+   },
+   {
+    "year": 2112,
+    "position": 15
+   },
+   {
+    "year": 2113,
+    "position": 16
+   },
+   {
+    "year": 2114,
+    "position": 17
+   },
+   {
+    "year": 2115,
+    "position": 18
+   },
+   {
+    "year": 2116,
+    "position": 19
+   },
+   {
+    "year": 2117,
+    "position": 20
+   },
+   {
+    "year": 2118,
+    "position": 21
+   },
+   {
+    "year": 2119,
+    "position": 22
+   },
+   {
+    "year": 2120,
+    "position": 23
+   },
+   {
+    "year": 2121,
+    "position": 24
+   },
+   {
+    "year": 2122,
+    "position": 25
+   },
+   {
+    "year": 2123,
+    "position": 26
+   },
+   {
+    "year": 2124,
+    "position": 0
+   },
+   {
+    "year": 2125,
+    "position": 1
+   }
+  ],
+  "enNanChouYongMap": [
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无"
+  ]
+ },
+ "2026-04-04": {
+  "baziInfo": {
+   "bazi": "丙午 辛卯 戊申 己未",
+   "lunarDate": "二〇二六年二月十七",
+   "solarDate": "2026-04-04",
+   "lunarToNum": "2026-2-17"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位"
+  ],
+  "xingxiuIndex": 15,
+  "mingxiuRes": [
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰"
+  ],
+  "qizhengRes": [
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 15
+   },
+   {
+    "year": 2027,
+    "position": 16
+   },
+   {
+    "year": 2028,
+    "position": 17
+   },
+   {
+    "year": 2029,
+    "position": 18
+   },
+   {
+    "year": 2030,
+    "position": 19
+   },
+   {
+    "year": 2031,
+    "position": 20
+   },
+   {
+    "year": 2032,
+    "position": 21
+   },
+   {
+    "year": 2033,
+    "position": 22
+   },
+   {
+    "year": 2034,
+    "position": 23
+   },
+   {
+    "year": 2035,
+    "position": 24
+   },
+   {
+    "year": 2036,
+    "position": 25
+   },
+   {
+    "year": 2037,
+    "position": 26
+   },
+   {
+    "year": 2038,
+    "position": 0
+   },
+   {
+    "year": 2039,
+    "position": 1
+   },
+   {
+    "year": 2040,
+    "position": 2
+   },
+   {
+    "year": 2041,
+    "position": 3
+   },
+   {
+    "year": 2042,
+    "position": 4
+   },
+   {
+    "year": 2043,
+    "position": 5
+   },
+   {
+    "year": 2044,
+    "position": 6
+   },
+   {
+    "year": 2045,
+    "position": 7
+   },
+   {
+    "year": 2046,
+    "position": 8
+   },
+   {
+    "year": 2047,
+    "position": 9
+   },
+   {
+    "year": 2048,
+    "position": 10
+   },
+   {
+    "year": 2049,
+    "position": 11
+   },
+   {
+    "year": 2050,
+    "position": 12
+   },
+   {
+    "year": 2051,
+    "position": 13
+   },
+   {
+    "year": 2052,
+    "position": 14
+   },
+   {
+    "year": 2053,
+    "position": 15
+   },
+   {
+    "year": 2054,
+    "position": 16
+   },
+   {
+    "year": 2055,
+    "position": 17
+   },
+   {
+    "year": 2056,
+    "position": 18
+   },
+   {
+    "year": 2057,
+    "position": 19
+   },
+   {
+    "year": 2058,
+    "position": 20
+   },
+   {
+    "year": 2059,
+    "position": 21
+   },
+   {
+    "year": 2060,
+    "position": 22
+   },
+   {
+    "year": 2061,
+    "position": 23
+   },
+   {
+    "year": 2062,
+    "position": 24
+   },
+   {
+    "year": 2063,
+    "position": 25
+   },
+   {
+    "year": 2064,
+    "position": 26
+   },
+   {
+    "year": 2065,
+    "position": 0
+   },
+   {
+    "year": 2066,
+    "position": 1
+   },
+   {
+    "year": 2067,
+    "position": 2
+   },
+   {
+    "year": 2068,
+    "position": 3
+   },
+   {
+    "year": 2069,
+    "position": 4
+   },
+   {
+    "year": 2070,
+    "position": 5
+   },
+   {
+    "year": 2071,
+    "position": 6
+   },
+   {
+    "year": 2072,
+    "position": 7
+   },
+   {
+    "year": 2073,
+    "position": 8
+   },
+   {
+    "year": 2074,
+    "position": 9
+   },
+   {
+    "year": 2075,
+    "position": 10
+   },
+   {
+    "year": 2076,
+    "position": 11
+   },
+   {
+    "year": 2077,
+    "position": 12
+   },
+   {
+    "year": 2078,
+    "position": 13
+   },
+   {
+    "year": 2079,
+    "position": 14
+   },
+   {
+    "year": 2080,
+    "position": 15
+   },
+   {
+    "year": 2081,
+    "position": 16
+   },
+   {
+    "year": 2082,
+    "position": 17
+   },
+   {
+    "year": 2083,
+    "position": 18
+   },
+   {
+    "year": 2084,
+    "position": 19
+   },
+   {
+    "year": 2085,
+    "position": 20
+   },
+   {
+    "year": 2086,
+    "position": 21
+   },
+   {
+    "year": 2087,
+    "position": 22
+   },
+   {
+    "year": 2088,
+    "position": 23
+   },
+   {
+    "year": 2089,
+    "position": 24
+   },
+   {
+    "year": 2090,
+    "position": 25
+   },
+   {
+    "year": 2091,
+    "position": 26
+   },
+   {
+    "year": 2092,
+    "position": 0
+   },
+   {
+    "year": 2093,
+    "position": 1
+   },
+   {
+    "year": 2094,
+    "position": 2
+   },
+   {
+    "year": 2095,
+    "position": 3
+   },
+   {
+    "year": 2096,
+    "position": 4
+   },
+   {
+    "year": 2097,
+    "position": 5
+   },
+   {
+    "year": 2098,
+    "position": 6
+   },
+   {
+    "year": 2099,
+    "position": 7
+   },
+   {
+    "year": 2100,
+    "position": 8
+   },
+   {
+    "year": 2101,
+    "position": 9
+   },
+   {
+    "year": 2102,
+    "position": 10
+   },
+   {
+    "year": 2103,
+    "position": 11
+   },
+   {
+    "year": 2104,
+    "position": 12
+   },
+   {
+    "year": 2105,
+    "position": 13
+   },
+   {
+    "year": 2106,
+    "position": 14
+   },
+   {
+    "year": 2107,
+    "position": 15
+   },
+   {
+    "year": 2108,
+    "position": 16
+   },
+   {
+    "year": 2109,
+    "position": 17
+   },
+   {
+    "year": 2110,
+    "position": 18
+   },
+   {
+    "year": 2111,
+    "position": 19
+   },
+   {
+    "year": 2112,
+    "position": 20
+   },
+   {
+    "year": 2113,
+    "position": 21
+   },
+   {
+    "year": 2114,
+    "position": 22
+   },
+   {
+    "year": 2115,
+    "position": 23
+   },
+   {
+    "year": 2116,
+    "position": 24
+   },
+   {
+    "year": 2117,
+    "position": 25
+   },
+   {
+    "year": 2118,
+    "position": 26
+   },
+   {
+    "year": 2119,
+    "position": 0
+   },
+   {
+    "year": 2120,
+    "position": 1
+   },
+   {
+    "year": 2121,
+    "position": 2
+   },
+   {
+    "year": 2122,
+    "position": 3
+   },
+   {
+    "year": 2123,
+    "position": 4
+   },
+   {
+    "year": 2124,
+    "position": 5
+   },
+   {
+    "year": 2125,
+    "position": 6
+   }
+  ],
+  "enNanChouYongMap": [
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星"
+  ]
+ },
+ "2025-12-25": {
+  "baziInfo": {
+   "bazi": "乙巳 戊子 戊辰 己未",
+   "lunarDate": "二〇二五年冬月初六",
+   "solarDate": "2025-12-25",
+   "lunarToNum": "2025-11-6"
+  },
+  "jian": "巳",
+  "shiermenRes": [
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门"
+  ],
+  "shiergongRes": [
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位"
+  ],
+  "xingxiuIndex": 25,
+  "mingxiuRes": [
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣"
+  ],
+  "qizhengRes": [
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2025,
+    "position": 25
+   },
+   {
+    "year": 2026,
+    "position": 26
+   },
+   {
+    "year": 2027,
+    "position": 0
+   },
+   {
+    "year": 2028,
+    "position": 1
+   },
+   {
+    "year": 2029,
+    "position": 2
+   },
+   {
+    "year": 2030,
+    "position": 3
+   },
+   {
+    "year": 2031,
+    "position": 4
+   },
+   {
+    "year": 2032,
+    "position": 5
+   },
+   {
+    "year": 2033,
+    "position": 6
+   },
+   {
+    "year": 2034,
+    "position": 7
+   },
+   {
+    "year": 2035,
+    "position": 8
+   },
+   {
+    "year": 2036,
+    "position": 9
+   },
+   {
+    "year": 2037,
+    "position": 10
+   },
+   {
+    "year": 2038,
+    "position": 11
+   },
+   {
+    "year": 2039,
+    "position": 12
+   },
+   {
+    "year": 2040,
+    "position": 13
+   },
+   {
+    "year": 2041,
+    "position": 14
+   },
+   {
+    "year": 2042,
+    "position": 15
+   },
+   {
+    "year": 2043,
+    "position": 16
+   },
+   {
+    "year": 2044,
+    "position": 17
+   },
+   {
+    "year": 2045,
+    "position": 18
+   },
+   {
+    "year": 2046,
+    "position": 19
+   },
+   {
+    "year": 2047,
+    "position": 20
+   },
+   {
+    "year": 2048,
+    "position": 21
+   },
+   {
+    "year": 2049,
+    "position": 22
+   },
+   {
+    "year": 2050,
+    "position": 23
+   },
+   {
+    "year": 2051,
+    "position": 24
+   },
+   {
+    "year": 2052,
+    "position": 25
+   },
+   {
+    "year": 2053,
+    "position": 26
+   },
+   {
+    "year": 2054,
+    "position": 0
+   },
+   {
+    "year": 2055,
+    "position": 1
+   },
+   {
+    "year": 2056,
+    "position": 2
+   },
+   {
+    "year": 2057,
+    "position": 3
+   },
+   {
+    "year": 2058,
+    "position": 4
+   },
+   {
+    "year": 2059,
+    "position": 5
+   },
+   {
+    "year": 2060,
+    "position": 6
+   },
+   {
+    "year": 2061,
+    "position": 7
+   },
+   {
+    "year": 2062,
+    "position": 8
+   },
+   {
+    "year": 2063,
+    "position": 9
+   },
+   {
+    "year": 2064,
+    "position": 10
+   },
+   {
+    "year": 2065,
+    "position": 11
+   },
+   {
+    "year": 2066,
+    "position": 12
+   },
+   {
+    "year": 2067,
+    "position": 13
+   },
+   {
+    "year": 2068,
+    "position": 14
+   },
+   {
+    "year": 2069,
+    "position": 15
+   },
+   {
+    "year": 2070,
+    "position": 16
+   },
+   {
+    "year": 2071,
+    "position": 17
+   },
+   {
+    "year": 2072,
+    "position": 18
+   },
+   {
+    "year": 2073,
+    "position": 19
+   },
+   {
+    "year": 2074,
+    "position": 20
+   },
+   {
+    "year": 2075,
+    "position": 21
+   },
+   {
+    "year": 2076,
+    "position": 22
+   },
+   {
+    "year": 2077,
+    "position": 23
+   },
+   {
+    "year": 2078,
+    "position": 24
+   },
+   {
+    "year": 2079,
+    "position": 25
+   },
+   {
+    "year": 2080,
+    "position": 26
+   },
+   {
+    "year": 2081,
+    "position": 0
+   },
+   {
+    "year": 2082,
+    "position": 1
+   },
+   {
+    "year": 2083,
+    "position": 2
+   },
+   {
+    "year": 2084,
+    "position": 3
+   },
+   {
+    "year": 2085,
+    "position": 4
+   },
+   {
+    "year": 2086,
+    "position": 5
+   },
+   {
+    "year": 2087,
+    "position": 6
+   },
+   {
+    "year": 2088,
+    "position": 7
+   },
+   {
+    "year": 2089,
+    "position": 8
+   },
+   {
+    "year": 2090,
+    "position": 9
+   },
+   {
+    "year": 2091,
+    "position": 10
+   },
+   {
+    "year": 2092,
+    "position": 11
+   },
+   {
+    "year": 2093,
+    "position": 12
+   },
+   {
+    "year": 2094,
+    "position": 13
+   },
+   {
+    "year": 2095,
+    "position": 14
+   },
+   {
+    "year": 2096,
+    "position": 15
+   },
+   {
+    "year": 2097,
+    "position": 16
+   },
+   {
+    "year": 2098,
+    "position": 17
+   },
+   {
+    "year": 2099,
+    "position": 18
+   },
+   {
+    "year": 2100,
+    "position": 19
+   },
+   {
+    "year": 2101,
+    "position": 20
+   },
+   {
+    "year": 2102,
+    "position": 21
+   },
+   {
+    "year": 2103,
+    "position": 22
+   },
+   {
+    "year": 2104,
+    "position": 23
+   },
+   {
+    "year": 2105,
+    "position": 24
+   },
+   {
+    "year": 2106,
+    "position": 25
+   },
+   {
+    "year": 2107,
+    "position": 26
+   },
+   {
+    "year": 2108,
+    "position": 0
+   },
+   {
+    "year": 2109,
+    "position": 1
+   },
+   {
+    "year": 2110,
+    "position": 2
+   },
+   {
+    "year": 2111,
+    "position": 3
+   },
+   {
+    "year": 2112,
+    "position": 4
+   },
+   {
+    "year": 2113,
+    "position": 5
+   },
+   {
+    "year": 2114,
+    "position": 6
+   },
+   {
+    "year": 2115,
+    "position": 7
+   },
+   {
+    "year": 2116,
+    "position": 8
+   },
+   {
+    "year": 2117,
+    "position": 9
+   },
+   {
+    "year": 2118,
+    "position": 10
+   },
+   {
+    "year": 2119,
+    "position": 11
+   },
+   {
+    "year": 2120,
+    "position": 12
+   },
+   {
+    "year": 2121,
+    "position": 13
+   },
+   {
+    "year": 2122,
+    "position": 14
+   },
+   {
+    "year": 2123,
+    "position": 15
+   },
+   {
+    "year": 2124,
+    "position": 16
+   }
+  ],
+  "enNanChouYongMap": [
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星"
+  ]
+ },
+ "2024-06-06": {
+  "baziInfo": {
+   "bazi": "甲辰 庚午 辛丑 乙未",
+   "lunarDate": "二〇二四年五月初一",
+   "solarDate": "2024-06-06",
+   "lunarToNum": "2024-5-1"
+  },
+  "jian": "辰",
+  "shiermenRes": [
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门",
+   "开门"
+  ],
+  "shiergongRes": [
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位"
+  ],
+  "xingxiuIndex": 5,
+  "mingxiuRes": [
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安"
+  ],
+  "qizhengRes": [
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2024,
+    "position": 5
+   },
+   {
+    "year": 2025,
+    "position": 6
+   },
+   {
+    "year": 2026,
+    "position": 7
+   },
+   {
+    "year": 2027,
+    "position": 8
+   },
+   {
+    "year": 2028,
+    "position": 9
+   },
+   {
+    "year": 2029,
+    "position": 10
+   },
+   {
+    "year": 2030,
+    "position": 11
+   },
+   {
+    "year": 2031,
+    "position": 12
+   },
+   {
+    "year": 2032,
+    "position": 13
+   },
+   {
+    "year": 2033,
+    "position": 14
+   },
+   {
+    "year": 2034,
+    "position": 15
+   },
+   {
+    "year": 2035,
+    "position": 16
+   },
+   {
+    "year": 2036,
+    "position": 17
+   },
+   {
+    "year": 2037,
+    "position": 18
+   },
+   {
+    "year": 2038,
+    "position": 19
+   },
+   {
+    "year": 2039,
+    "position": 20
+   },
+   {
+    "year": 2040,
+    "position": 21
+   },
+   {
+    "year": 2041,
+    "position": 22
+   },
+   {
+    "year": 2042,
+    "position": 23
+   },
+   {
+    "year": 2043,
+    "position": 24
+   },
+   {
+    "year": 2044,
+    "position": 25
+   },
+   {
+    "year": 2045,
+    "position": 26
+   },
+   {
+    "year": 2046,
+    "position": 0
+   },
+   {
+    "year": 2047,
+    "position": 1
+   },
+   {
+    "year": 2048,
+    "position": 2
+   },
+   {
+    "year": 2049,
+    "position": 3
+   },
+   {
+    "year": 2050,
+    "position": 4
+   },
+   {
+    "year": 2051,
+    "position": 5
+   },
+   {
+    "year": 2052,
+    "position": 6
+   },
+   {
+    "year": 2053,
+    "position": 7
+   },
+   {
+    "year": 2054,
+    "position": 8
+   },
+   {
+    "year": 2055,
+    "position": 9
+   },
+   {
+    "year": 2056,
+    "position": 10
+   },
+   {
+    "year": 2057,
+    "position": 11
+   },
+   {
+    "year": 2058,
+    "position": 12
+   },
+   {
+    "year": 2059,
+    "position": 13
+   },
+   {
+    "year": 2060,
+    "position": 14
+   },
+   {
+    "year": 2061,
+    "position": 15
+   },
+   {
+    "year": 2062,
+    "position": 16
+   },
+   {
+    "year": 2063,
+    "position": 17
+   },
+   {
+    "year": 2064,
+    "position": 18
+   },
+   {
+    "year": 2065,
+    "position": 19
+   },
+   {
+    "year": 2066,
+    "position": 20
+   },
+   {
+    "year": 2067,
+    "position": 21
+   },
+   {
+    "year": 2068,
+    "position": 22
+   },
+   {
+    "year": 2069,
+    "position": 23
+   },
+   {
+    "year": 2070,
+    "position": 24
+   },
+   {
+    "year": 2071,
+    "position": 25
+   },
+   {
+    "year": 2072,
+    "position": 26
+   },
+   {
+    "year": 2073,
+    "position": 0
+   },
+   {
+    "year": 2074,
+    "position": 1
+   },
+   {
+    "year": 2075,
+    "position": 2
+   },
+   {
+    "year": 2076,
+    "position": 3
+   },
+   {
+    "year": 2077,
+    "position": 4
+   },
+   {
+    "year": 2078,
+    "position": 5
+   },
+   {
+    "year": 2079,
+    "position": 6
+   },
+   {
+    "year": 2080,
+    "position": 7
+   },
+   {
+    "year": 2081,
+    "position": 8
+   },
+   {
+    "year": 2082,
+    "position": 9
+   },
+   {
+    "year": 2083,
+    "position": 10
+   },
+   {
+    "year": 2084,
+    "position": 11
+   },
+   {
+    "year": 2085,
+    "position": 12
+   },
+   {
+    "year": 2086,
+    "position": 13
+   },
+   {
+    "year": 2087,
+    "position": 14
+   },
+   {
+    "year": 2088,
+    "position": 15
+   },
+   {
+    "year": 2089,
+    "position": 16
+   },
+   {
+    "year": 2090,
+    "position": 17
+   },
+   {
+    "year": 2091,
+    "position": 18
+   },
+   {
+    "year": 2092,
+    "position": 19
+   },
+   {
+    "year": 2093,
+    "position": 20
+   },
+   {
+    "year": 2094,
+    "position": 21
+   },
+   {
+    "year": 2095,
+    "position": 22
+   },
+   {
+    "year": 2096,
+    "position": 23
+   },
+   {
+    "year": 2097,
+    "position": 24
+   },
+   {
+    "year": 2098,
+    "position": 25
+   },
+   {
+    "year": 2099,
+    "position": 26
+   },
+   {
+    "year": 2100,
+    "position": 0
+   },
+   {
+    "year": 2101,
+    "position": 1
+   },
+   {
+    "year": 2102,
+    "position": 2
+   },
+   {
+    "year": 2103,
+    "position": 3
+   },
+   {
+    "year": 2104,
+    "position": 4
+   },
+   {
+    "year": 2105,
+    "position": 5
+   },
+   {
+    "year": 2106,
+    "position": 6
+   },
+   {
+    "year": 2107,
+    "position": 7
+   },
+   {
+    "year": 2108,
+    "position": 8
+   },
+   {
+    "year": 2109,
+    "position": 9
+   },
+   {
+    "year": 2110,
+    "position": 10
+   },
+   {
+    "year": 2111,
+    "position": 11
+   },
+   {
+    "year": 2112,
+    "position": 12
+   },
+   {
+    "year": 2113,
+    "position": 13
+   },
+   {
+    "year": 2114,
+    "position": 14
+   },
+   {
+    "year": 2115,
+    "position": 15
+   },
+   {
+    "year": 2116,
+    "position": 16
+   },
+   {
+    "year": 2117,
+    "position": 17
+   },
+   {
+    "year": 2118,
+    "position": 18
+   },
+   {
+    "year": 2119,
+    "position": 19
+   },
+   {
+    "year": 2120,
+    "position": 20
+   },
+   {
+    "year": 2121,
+    "position": 21
+   },
+   {
+    "year": 2122,
+    "position": 22
+   },
+   {
+    "year": 2123,
+    "position": 23
+   }
+  ],
+  "enNanChouYongMap": [
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星"
+  ]
+ },
+ "2026-07-18": {
+  "baziInfo": {
+   "bazi": "丙午 乙未 癸巳 己未",
+   "lunarDate": "二〇二六年六月初五",
+   "solarDate": "2026-07-18",
+   "lunarToNum": "2026-6-5"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位"
+  ],
+  "xingxiuIndex": 11,
+  "mingxiuRes": [
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏"
+  ],
+  "qizhengRes": [
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 11
+   },
+   {
+    "year": 2027,
+    "position": 12
+   },
+   {
+    "year": 2028,
+    "position": 13
+   },
+   {
+    "year": 2029,
+    "position": 14
+   },
+   {
+    "year": 2030,
+    "position": 15
+   },
+   {
+    "year": 2031,
+    "position": 16
+   },
+   {
+    "year": 2032,
+    "position": 17
+   },
+   {
+    "year": 2033,
+    "position": 18
+   },
+   {
+    "year": 2034,
+    "position": 19
+   },
+   {
+    "year": 2035,
+    "position": 20
+   },
+   {
+    "year": 2036,
+    "position": 21
+   },
+   {
+    "year": 2037,
+    "position": 22
+   },
+   {
+    "year": 2038,
+    "position": 23
+   },
+   {
+    "year": 2039,
+    "position": 24
+   },
+   {
+    "year": 2040,
+    "position": 25
+   },
+   {
+    "year": 2041,
+    "position": 26
+   },
+   {
+    "year": 2042,
+    "position": 0
+   },
+   {
+    "year": 2043,
+    "position": 1
+   },
+   {
+    "year": 2044,
+    "position": 2
+   },
+   {
+    "year": 2045,
+    "position": 3
+   },
+   {
+    "year": 2046,
+    "position": 4
+   },
+   {
+    "year": 2047,
+    "position": 5
+   },
+   {
+    "year": 2048,
+    "position": 6
+   },
+   {
+    "year": 2049,
+    "position": 7
+   },
+   {
+    "year": 2050,
+    "position": 8
+   },
+   {
+    "year": 2051,
+    "position": 9
+   },
+   {
+    "year": 2052,
+    "position": 10
+   },
+   {
+    "year": 2053,
+    "position": 11
+   },
+   {
+    "year": 2054,
+    "position": 12
+   },
+   {
+    "year": 2055,
+    "position": 13
+   },
+   {
+    "year": 2056,
+    "position": 14
+   },
+   {
+    "year": 2057,
+    "position": 15
+   },
+   {
+    "year": 2058,
+    "position": 16
+   },
+   {
+    "year": 2059,
+    "position": 17
+   },
+   {
+    "year": 2060,
+    "position": 18
+   },
+   {
+    "year": 2061,
+    "position": 19
+   },
+   {
+    "year": 2062,
+    "position": 20
+   },
+   {
+    "year": 2063,
+    "position": 21
+   },
+   {
+    "year": 2064,
+    "position": 22
+   },
+   {
+    "year": 2065,
+    "position": 23
+   },
+   {
+    "year": 2066,
+    "position": 24
+   },
+   {
+    "year": 2067,
+    "position": 25
+   },
+   {
+    "year": 2068,
+    "position": 26
+   },
+   {
+    "year": 2069,
+    "position": 0
+   },
+   {
+    "year": 2070,
+    "position": 1
+   },
+   {
+    "year": 2071,
+    "position": 2
+   },
+   {
+    "year": 2072,
+    "position": 3
+   },
+   {
+    "year": 2073,
+    "position": 4
+   },
+   {
+    "year": 2074,
+    "position": 5
+   },
+   {
+    "year": 2075,
+    "position": 6
+   },
+   {
+    "year": 2076,
+    "position": 7
+   },
+   {
+    "year": 2077,
+    "position": 8
+   },
+   {
+    "year": 2078,
+    "position": 9
+   },
+   {
+    "year": 2079,
+    "position": 10
+   },
+   {
+    "year": 2080,
+    "position": 11
+   },
+   {
+    "year": 2081,
+    "position": 12
+   },
+   {
+    "year": 2082,
+    "position": 13
+   },
+   {
+    "year": 2083,
+    "position": 14
+   },
+   {
+    "year": 2084,
+    "position": 15
+   },
+   {
+    "year": 2085,
+    "position": 16
+   },
+   {
+    "year": 2086,
+    "position": 17
+   },
+   {
+    "year": 2087,
+    "position": 18
+   },
+   {
+    "year": 2088,
+    "position": 19
+   },
+   {
+    "year": 2089,
+    "position": 20
+   },
+   {
+    "year": 2090,
+    "position": 21
+   },
+   {
+    "year": 2091,
+    "position": 22
+   },
+   {
+    "year": 2092,
+    "position": 23
+   },
+   {
+    "year": 2093,
+    "position": 24
+   },
+   {
+    "year": 2094,
+    "position": 25
+   },
+   {
+    "year": 2095,
+    "position": 26
+   },
+   {
+    "year": 2096,
+    "position": 0
+   },
+   {
+    "year": 2097,
+    "position": 1
+   },
+   {
+    "year": 2098,
+    "position": 2
+   },
+   {
+    "year": 2099,
+    "position": 3
+   },
+   {
+    "year": 2100,
+    "position": 4
+   },
+   {
+    "year": 2101,
+    "position": 5
+   },
+   {
+    "year": 2102,
+    "position": 6
+   },
+   {
+    "year": 2103,
+    "position": 7
+   },
+   {
+    "year": 2104,
+    "position": 8
+   },
+   {
+    "year": 2105,
+    "position": 9
+   },
+   {
+    "year": 2106,
+    "position": 10
+   },
+   {
+    "year": 2107,
+    "position": 11
+   },
+   {
+    "year": 2108,
+    "position": 12
+   },
+   {
+    "year": 2109,
+    "position": 13
+   },
+   {
+    "year": 2110,
+    "position": 14
+   },
+   {
+    "year": 2111,
+    "position": 15
+   },
+   {
+    "year": 2112,
+    "position": 16
+   },
+   {
+    "year": 2113,
+    "position": 17
+   },
+   {
+    "year": 2114,
+    "position": 18
+   },
+   {
+    "year": 2115,
+    "position": 19
+   },
+   {
+    "year": 2116,
+    "position": 20
+   },
+   {
+    "year": 2117,
+    "position": 21
+   },
+   {
+    "year": 2118,
+    "position": 22
+   },
+   {
+    "year": 2119,
+    "position": 23
+   },
+   {
+    "year": 2120,
+    "position": 24
+   },
+   {
+    "year": 2121,
+    "position": 25
+   },
+   {
+    "year": 2122,
+    "position": 26
+   },
+   {
+    "year": 2123,
+    "position": 0
+   },
+   {
+    "year": 2124,
+    "position": 1
+   },
+   {
+    "year": 2125,
+    "position": 2
+   }
+  ],
+  "enNanChouYongMap": [
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星"
+  ]
+ },
+ "2026-02-14": {
+  "baziInfo": {
+   "bazi": "丙午 庚寅 己未 辛未",
+   "lunarDate": "二〇二五年腊月廿七",
+   "solarDate": "2026-02-14",
+   "lunarToNum": "2025-12-27"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位"
+  ],
+  "xingxiuIndex": 21,
+  "mingxiuRes": [
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成"
+  ],
+  "qizhengRes": [
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 21
+   },
+   {
+    "year": 2027,
+    "position": 22
+   },
+   {
+    "year": 2028,
+    "position": 23
+   },
+   {
+    "year": 2029,
+    "position": 24
+   },
+   {
+    "year": 2030,
+    "position": 25
+   },
+   {
+    "year": 2031,
+    "position": 26
+   },
+   {
+    "year": 2032,
+    "position": 0
+   },
+   {
+    "year": 2033,
+    "position": 1
+   },
+   {
+    "year": 2034,
+    "position": 2
+   },
+   {
+    "year": 2035,
+    "position": 3
+   },
+   {
+    "year": 2036,
+    "position": 4
+   },
+   {
+    "year": 2037,
+    "position": 5
+   },
+   {
+    "year": 2038,
+    "position": 6
+   },
+   {
+    "year": 2039,
+    "position": 7
+   },
+   {
+    "year": 2040,
+    "position": 8
+   },
+   {
+    "year": 2041,
+    "position": 9
+   },
+   {
+    "year": 2042,
+    "position": 10
+   },
+   {
+    "year": 2043,
+    "position": 11
+   },
+   {
+    "year": 2044,
+    "position": 12
+   },
+   {
+    "year": 2045,
+    "position": 13
+   },
+   {
+    "year": 2046,
+    "position": 14
+   },
+   {
+    "year": 2047,
+    "position": 15
+   },
+   {
+    "year": 2048,
+    "position": 16
+   },
+   {
+    "year": 2049,
+    "position": 17
+   },
+   {
+    "year": 2050,
+    "position": 18
+   },
+   {
+    "year": 2051,
+    "position": 19
+   },
+   {
+    "year": 2052,
+    "position": 20
+   },
+   {
+    "year": 2053,
+    "position": 21
+   },
+   {
+    "year": 2054,
+    "position": 22
+   },
+   {
+    "year": 2055,
+    "position": 23
+   },
+   {
+    "year": 2056,
+    "position": 24
+   },
+   {
+    "year": 2057,
+    "position": 25
+   },
+   {
+    "year": 2058,
+    "position": 26
+   },
+   {
+    "year": 2059,
+    "position": 0
+   },
+   {
+    "year": 2060,
+    "position": 1
+   },
+   {
+    "year": 2061,
+    "position": 2
+   },
+   {
+    "year": 2062,
+    "position": 3
+   },
+   {
+    "year": 2063,
+    "position": 4
+   },
+   {
+    "year": 2064,
+    "position": 5
+   },
+   {
+    "year": 2065,
+    "position": 6
+   },
+   {
+    "year": 2066,
+    "position": 7
+   },
+   {
+    "year": 2067,
+    "position": 8
+   },
+   {
+    "year": 2068,
+    "position": 9
+   },
+   {
+    "year": 2069,
+    "position": 10
+   },
+   {
+    "year": 2070,
+    "position": 11
+   },
+   {
+    "year": 2071,
+    "position": 12
+   },
+   {
+    "year": 2072,
+    "position": 13
+   },
+   {
+    "year": 2073,
+    "position": 14
+   },
+   {
+    "year": 2074,
+    "position": 15
+   },
+   {
+    "year": 2075,
+    "position": 16
+   },
+   {
+    "year": 2076,
+    "position": 17
+   },
+   {
+    "year": 2077,
+    "position": 18
+   },
+   {
+    "year": 2078,
+    "position": 19
+   },
+   {
+    "year": 2079,
+    "position": 20
+   },
+   {
+    "year": 2080,
+    "position": 21
+   },
+   {
+    "year": 2081,
+    "position": 22
+   },
+   {
+    "year": 2082,
+    "position": 23
+   },
+   {
+    "year": 2083,
+    "position": 24
+   },
+   {
+    "year": 2084,
+    "position": 25
+   },
+   {
+    "year": 2085,
+    "position": 26
+   },
+   {
+    "year": 2086,
+    "position": 0
+   },
+   {
+    "year": 2087,
+    "position": 1
+   },
+   {
+    "year": 2088,
+    "position": 2
+   },
+   {
+    "year": 2089,
+    "position": 3
+   },
+   {
+    "year": 2090,
+    "position": 4
+   },
+   {
+    "year": 2091,
+    "position": 5
+   },
+   {
+    "year": 2092,
+    "position": 6
+   },
+   {
+    "year": 2093,
+    "position": 7
+   },
+   {
+    "year": 2094,
+    "position": 8
+   },
+   {
+    "year": 2095,
+    "position": 9
+   },
+   {
+    "year": 2096,
+    "position": 10
+   },
+   {
+    "year": 2097,
+    "position": 11
+   },
+   {
+    "year": 2098,
+    "position": 12
+   },
+   {
+    "year": 2099,
+    "position": 13
+   },
+   {
+    "year": 2100,
+    "position": 14
+   },
+   {
+    "year": 2101,
+    "position": 15
+   },
+   {
+    "year": 2102,
+    "position": 16
+   },
+   {
+    "year": 2103,
+    "position": 17
+   },
+   {
+    "year": 2104,
+    "position": 18
+   },
+   {
+    "year": 2105,
+    "position": 19
+   },
+   {
+    "year": 2106,
+    "position": 20
+   },
+   {
+    "year": 2107,
+    "position": 21
+   },
+   {
+    "year": 2108,
+    "position": 22
+   },
+   {
+    "year": 2109,
+    "position": 23
+   },
+   {
+    "year": 2110,
+    "position": 24
+   },
+   {
+    "year": 2111,
+    "position": 25
+   },
+   {
+    "year": 2112,
+    "position": 26
+   },
+   {
+    "year": 2113,
+    "position": 0
+   },
+   {
+    "year": 2114,
+    "position": 1
+   },
+   {
+    "year": 2115,
+    "position": 2
+   },
+   {
+    "year": 2116,
+    "position": 3
+   },
+   {
+    "year": 2117,
+    "position": 4
+   },
+   {
+    "year": 2118,
+    "position": 5
+   },
+   {
+    "year": 2119,
+    "position": 6
+   },
+   {
+    "year": 2120,
+    "position": 7
+   },
+   {
+    "year": 2121,
+    "position": 8
+   },
+   {
+    "year": 2122,
+    "position": 9
+   },
+   {
+    "year": 2123,
+    "position": 10
+   },
+   {
+    "year": 2124,
+    "position": 11
+   },
+   {
+    "year": 2125,
+    "position": 12
+   }
+  ],
+  "enNanChouYongMap": [
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星",
+   "无",
+   "仇星",
+   "难星",
+   "恩星",
+   "无",
+   "仇星",
+   "用星",
+   "恩星",
+   "恩星"
+  ]
+ },
+ "2025-06-10": {
+  "baziInfo": {
+   "bazi": "乙巳 壬午 庚戌 癸未",
+   "lunarDate": "二〇二五年五月十五",
+   "solarDate": "2025-06-10",
+   "lunarToNum": "2025-5-15"
+  },
+  "jian": "巳",
+  "shiermenRes": [
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门"
+  ],
+  "shiergongRes": [
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位"
+  ],
+  "xingxiuIndex": 19,
+  "mingxiuRes": [
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友"
+  ],
+  "qizhengRes": [
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2025,
+    "position": 19
+   },
+   {
+    "year": 2026,
+    "position": 20
+   },
+   {
+    "year": 2027,
+    "position": 21
+   },
+   {
+    "year": 2028,
+    "position": 22
+   },
+   {
+    "year": 2029,
+    "position": 23
+   },
+   {
+    "year": 2030,
+    "position": 24
+   },
+   {
+    "year": 2031,
+    "position": 25
+   },
+   {
+    "year": 2032,
+    "position": 26
+   },
+   {
+    "year": 2033,
+    "position": 0
+   },
+   {
+    "year": 2034,
+    "position": 1
+   },
+   {
+    "year": 2035,
+    "position": 2
+   },
+   {
+    "year": 2036,
+    "position": 3
+   },
+   {
+    "year": 2037,
+    "position": 4
+   },
+   {
+    "year": 2038,
+    "position": 5
+   },
+   {
+    "year": 2039,
+    "position": 6
+   },
+   {
+    "year": 2040,
+    "position": 7
+   },
+   {
+    "year": 2041,
+    "position": 8
+   },
+   {
+    "year": 2042,
+    "position": 9
+   },
+   {
+    "year": 2043,
+    "position": 10
+   },
+   {
+    "year": 2044,
+    "position": 11
+   },
+   {
+    "year": 2045,
+    "position": 12
+   },
+   {
+    "year": 2046,
+    "position": 13
+   },
+   {
+    "year": 2047,
+    "position": 14
+   },
+   {
+    "year": 2048,
+    "position": 15
+   },
+   {
+    "year": 2049,
+    "position": 16
+   },
+   {
+    "year": 2050,
+    "position": 17
+   },
+   {
+    "year": 2051,
+    "position": 18
+   },
+   {
+    "year": 2052,
+    "position": 19
+   },
+   {
+    "year": 2053,
+    "position": 20
+   },
+   {
+    "year": 2054,
+    "position": 21
+   },
+   {
+    "year": 2055,
+    "position": 22
+   },
+   {
+    "year": 2056,
+    "position": 23
+   },
+   {
+    "year": 2057,
+    "position": 24
+   },
+   {
+    "year": 2058,
+    "position": 25
+   },
+   {
+    "year": 2059,
+    "position": 26
+   },
+   {
+    "year": 2060,
+    "position": 0
+   },
+   {
+    "year": 2061,
+    "position": 1
+   },
+   {
+    "year": 2062,
+    "position": 2
+   },
+   {
+    "year": 2063,
+    "position": 3
+   },
+   {
+    "year": 2064,
+    "position": 4
+   },
+   {
+    "year": 2065,
+    "position": 5
+   },
+   {
+    "year": 2066,
+    "position": 6
+   },
+   {
+    "year": 2067,
+    "position": 7
+   },
+   {
+    "year": 2068,
+    "position": 8
+   },
+   {
+    "year": 2069,
+    "position": 9
+   },
+   {
+    "year": 2070,
+    "position": 10
+   },
+   {
+    "year": 2071,
+    "position": 11
+   },
+   {
+    "year": 2072,
+    "position": 12
+   },
+   {
+    "year": 2073,
+    "position": 13
+   },
+   {
+    "year": 2074,
+    "position": 14
+   },
+   {
+    "year": 2075,
+    "position": 15
+   },
+   {
+    "year": 2076,
+    "position": 16
+   },
+   {
+    "year": 2077,
+    "position": 17
+   },
+   {
+    "year": 2078,
+    "position": 18
+   },
+   {
+    "year": 2079,
+    "position": 19
+   },
+   {
+    "year": 2080,
+    "position": 20
+   },
+   {
+    "year": 2081,
+    "position": 21
+   },
+   {
+    "year": 2082,
+    "position": 22
+   },
+   {
+    "year": 2083,
+    "position": 23
+   },
+   {
+    "year": 2084,
+    "position": 24
+   },
+   {
+    "year": 2085,
+    "position": 25
+   },
+   {
+    "year": 2086,
+    "position": 26
+   },
+   {
+    "year": 2087,
+    "position": 0
+   },
+   {
+    "year": 2088,
+    "position": 1
+   },
+   {
+    "year": 2089,
+    "position": 2
+   },
+   {
+    "year": 2090,
+    "position": 3
+   },
+   {
+    "year": 2091,
+    "position": 4
+   },
+   {
+    "year": 2092,
+    "position": 5
+   },
+   {
+    "year": 2093,
+    "position": 6
+   },
+   {
+    "year": 2094,
+    "position": 7
+   },
+   {
+    "year": 2095,
+    "position": 8
+   },
+   {
+    "year": 2096,
+    "position": 9
+   },
+   {
+    "year": 2097,
+    "position": 10
+   },
+   {
+    "year": 2098,
+    "position": 11
+   },
+   {
+    "year": 2099,
+    "position": 12
+   },
+   {
+    "year": 2100,
+    "position": 13
+   },
+   {
+    "year": 2101,
+    "position": 14
+   },
+   {
+    "year": 2102,
+    "position": 15
+   },
+   {
+    "year": 2103,
+    "position": 16
+   },
+   {
+    "year": 2104,
+    "position": 17
+   },
+   {
+    "year": 2105,
+    "position": 18
+   },
+   {
+    "year": 2106,
+    "position": 19
+   },
+   {
+    "year": 2107,
+    "position": 20
+   },
+   {
+    "year": 2108,
+    "position": 21
+   },
+   {
+    "year": 2109,
+    "position": 22
+   },
+   {
+    "year": 2110,
+    "position": 23
+   },
+   {
+    "year": 2111,
+    "position": 24
+   },
+   {
+    "year": 2112,
+    "position": 25
+   },
+   {
+    "year": 2113,
+    "position": 26
+   },
+   {
+    "year": 2114,
+    "position": 0
+   },
+   {
+    "year": 2115,
+    "position": 1
+   },
+   {
+    "year": 2116,
+    "position": 2
+   },
+   {
+    "year": 2117,
+    "position": 3
+   },
+   {
+    "year": 2118,
+    "position": 4
+   },
+   {
+    "year": 2119,
+    "position": 5
+   },
+   {
+    "year": 2120,
+    "position": 6
+   },
+   {
+    "year": 2121,
+    "position": 7
+   },
+   {
+    "year": 2122,
+    "position": 8
+   },
+   {
+    "year": 2123,
+    "position": 9
+   },
+   {
+    "year": 2124,
+    "position": 10
+   }
+  ],
+  "enNanChouYongMap": [
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无"
+  ]
+ },
+ "2026-11-23": {
+  "baziInfo": {
+   "bazi": "丙午 己亥 辛丑 乙未",
+   "lunarDate": "二〇二六年十月十五",
+   "solarDate": "2026-11-23",
+   "lunarToNum": "2026-10-15"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位"
+  ],
+  "xingxiuIndex": 4,
+  "mingxiuRes": [
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危"
+  ],
+  "qizhengRes": [
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 4
+   },
+   {
+    "year": 2027,
+    "position": 5
+   },
+   {
+    "year": 2028,
+    "position": 6
+   },
+   {
+    "year": 2029,
+    "position": 7
+   },
+   {
+    "year": 2030,
+    "position": 8
+   },
+   {
+    "year": 2031,
+    "position": 9
+   },
+   {
+    "year": 2032,
+    "position": 10
+   },
+   {
+    "year": 2033,
+    "position": 11
+   },
+   {
+    "year": 2034,
+    "position": 12
+   },
+   {
+    "year": 2035,
+    "position": 13
+   },
+   {
+    "year": 2036,
+    "position": 14
+   },
+   {
+    "year": 2037,
+    "position": 15
+   },
+   {
+    "year": 2038,
+    "position": 16
+   },
+   {
+    "year": 2039,
+    "position": 17
+   },
+   {
+    "year": 2040,
+    "position": 18
+   },
+   {
+    "year": 2041,
+    "position": 19
+   },
+   {
+    "year": 2042,
+    "position": 20
+   },
+   {
+    "year": 2043,
+    "position": 21
+   },
+   {
+    "year": 2044,
+    "position": 22
+   },
+   {
+    "year": 2045,
+    "position": 23
+   },
+   {
+    "year": 2046,
+    "position": 24
+   },
+   {
+    "year": 2047,
+    "position": 25
+   },
+   {
+    "year": 2048,
+    "position": 26
+   },
+   {
+    "year": 2049,
+    "position": 0
+   },
+   {
+    "year": 2050,
+    "position": 1
+   },
+   {
+    "year": 2051,
+    "position": 2
+   },
+   {
+    "year": 2052,
+    "position": 3
+   },
+   {
+    "year": 2053,
+    "position": 4
+   },
+   {
+    "year": 2054,
+    "position": 5
+   },
+   {
+    "year": 2055,
+    "position": 6
+   },
+   {
+    "year": 2056,
+    "position": 7
+   },
+   {
+    "year": 2057,
+    "position": 8
+   },
+   {
+    "year": 2058,
+    "position": 9
+   },
+   {
+    "year": 2059,
+    "position": 10
+   },
+   {
+    "year": 2060,
+    "position": 11
+   },
+   {
+    "year": 2061,
+    "position": 12
+   },
+   {
+    "year": 2062,
+    "position": 13
+   },
+   {
+    "year": 2063,
+    "position": 14
+   },
+   {
+    "year": 2064,
+    "position": 15
+   },
+   {
+    "year": 2065,
+    "position": 16
+   },
+   {
+    "year": 2066,
+    "position": 17
+   },
+   {
+    "year": 2067,
+    "position": 18
+   },
+   {
+    "year": 2068,
+    "position": 19
+   },
+   {
+    "year": 2069,
+    "position": 20
+   },
+   {
+    "year": 2070,
+    "position": 21
+   },
+   {
+    "year": 2071,
+    "position": 22
+   },
+   {
+    "year": 2072,
+    "position": 23
+   },
+   {
+    "year": 2073,
+    "position": 24
+   },
+   {
+    "year": 2074,
+    "position": 25
+   },
+   {
+    "year": 2075,
+    "position": 26
+   },
+   {
+    "year": 2076,
+    "position": 0
+   },
+   {
+    "year": 2077,
+    "position": 1
+   },
+   {
+    "year": 2078,
+    "position": 2
+   },
+   {
+    "year": 2079,
+    "position": 3
+   },
+   {
+    "year": 2080,
+    "position": 4
+   },
+   {
+    "year": 2081,
+    "position": 5
+   },
+   {
+    "year": 2082,
+    "position": 6
+   },
+   {
+    "year": 2083,
+    "position": 7
+   },
+   {
+    "year": 2084,
+    "position": 8
+   },
+   {
+    "year": 2085,
+    "position": 9
+   },
+   {
+    "year": 2086,
+    "position": 10
+   },
+   {
+    "year": 2087,
+    "position": 11
+   },
+   {
+    "year": 2088,
+    "position": 12
+   },
+   {
+    "year": 2089,
+    "position": 13
+   },
+   {
+    "year": 2090,
+    "position": 14
+   },
+   {
+    "year": 2091,
+    "position": 15
+   },
+   {
+    "year": 2092,
+    "position": 16
+   },
+   {
+    "year": 2093,
+    "position": 17
+   },
+   {
+    "year": 2094,
+    "position": 18
+   },
+   {
+    "year": 2095,
+    "position": 19
+   },
+   {
+    "year": 2096,
+    "position": 20
+   },
+   {
+    "year": 2097,
+    "position": 21
+   },
+   {
+    "year": 2098,
+    "position": 22
+   },
+   {
+    "year": 2099,
+    "position": 23
+   },
+   {
+    "year": 2100,
+    "position": 24
+   },
+   {
+    "year": 2101,
+    "position": 25
+   },
+   {
+    "year": 2102,
+    "position": 26
+   },
+   {
+    "year": 2103,
+    "position": 0
+   },
+   {
+    "year": 2104,
+    "position": 1
+   },
+   {
+    "year": 2105,
+    "position": 2
+   },
+   {
+    "year": 2106,
+    "position": 3
+   },
+   {
+    "year": 2107,
+    "position": 4
+   },
+   {
+    "year": 2108,
+    "position": 5
+   },
+   {
+    "year": 2109,
+    "position": 6
+   },
+   {
+    "year": 2110,
+    "position": 7
+   },
+   {
+    "year": 2111,
+    "position": 8
+   },
+   {
+    "year": 2112,
+    "position": 9
+   },
+   {
+    "year": 2113,
+    "position": 10
+   },
+   {
+    "year": 2114,
+    "position": 11
+   },
+   {
+    "year": 2115,
+    "position": 12
+   },
+   {
+    "year": 2116,
+    "position": 13
+   },
+   {
+    "year": 2117,
+    "position": 14
+   },
+   {
+    "year": 2118,
+    "position": 15
+   },
+   {
+    "year": 2119,
+    "position": 16
+   },
+   {
+    "year": 2120,
+    "position": 17
+   },
+   {
+    "year": 2121,
+    "position": 18
+   },
+   {
+    "year": 2122,
+    "position": 19
+   },
+   {
+    "year": 2123,
+    "position": 20
+   },
+   {
+    "year": 2124,
+    "position": 21
+   },
+   {
+    "year": 2125,
+    "position": 22
+   }
+  ],
+  "enNanChouYongMap": [
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无"
+  ]
+ },
+ "2026-09-20": {
+  "baziInfo": {
+   "bazi": "丙午 丁酉 丁酉 丁未",
+   "lunarDate": "二〇二六年八月初十",
+   "solarDate": "2026-09-20",
+   "lunarToNum": "2026-8-10"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位"
+  ],
+  "xingxiuIndex": 22,
+  "mingxiuRes": [
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危"
+  ],
+  "qizhengRes": [
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2026,
+    "position": 22
+   },
+   {
+    "year": 2027,
+    "position": 23
+   },
+   {
+    "year": 2028,
+    "position": 24
+   },
+   {
+    "year": 2029,
+    "position": 25
+   },
+   {
+    "year": 2030,
+    "position": 26
+   },
+   {
+    "year": 2031,
+    "position": 0
+   },
+   {
+    "year": 2032,
+    "position": 1
+   },
+   {
+    "year": 2033,
+    "position": 2
+   },
+   {
+    "year": 2034,
+    "position": 3
+   },
+   {
+    "year": 2035,
+    "position": 4
+   },
+   {
+    "year": 2036,
+    "position": 5
+   },
+   {
+    "year": 2037,
+    "position": 6
+   },
+   {
+    "year": 2038,
+    "position": 7
+   },
+   {
+    "year": 2039,
+    "position": 8
+   },
+   {
+    "year": 2040,
+    "position": 9
+   },
+   {
+    "year": 2041,
+    "position": 10
+   },
+   {
+    "year": 2042,
+    "position": 11
+   },
+   {
+    "year": 2043,
+    "position": 12
+   },
+   {
+    "year": 2044,
+    "position": 13
+   },
+   {
+    "year": 2045,
+    "position": 14
+   },
+   {
+    "year": 2046,
+    "position": 15
+   },
+   {
+    "year": 2047,
+    "position": 16
+   },
+   {
+    "year": 2048,
+    "position": 17
+   },
+   {
+    "year": 2049,
+    "position": 18
+   },
+   {
+    "year": 2050,
+    "position": 19
+   },
+   {
+    "year": 2051,
+    "position": 20
+   },
+   {
+    "year": 2052,
+    "position": 21
+   },
+   {
+    "year": 2053,
+    "position": 22
+   },
+   {
+    "year": 2054,
+    "position": 23
+   },
+   {
+    "year": 2055,
+    "position": 24
+   },
+   {
+    "year": 2056,
+    "position": 25
+   },
+   {
+    "year": 2057,
+    "position": 26
+   },
+   {
+    "year": 2058,
+    "position": 0
+   },
+   {
+    "year": 2059,
+    "position": 1
+   },
+   {
+    "year": 2060,
+    "position": 2
+   },
+   {
+    "year": 2061,
+    "position": 3
+   },
+   {
+    "year": 2062,
+    "position": 4
+   },
+   {
+    "year": 2063,
+    "position": 5
+   },
+   {
+    "year": 2064,
+    "position": 6
+   },
+   {
+    "year": 2065,
+    "position": 7
+   },
+   {
+    "year": 2066,
+    "position": 8
+   },
+   {
+    "year": 2067,
+    "position": 9
+   },
+   {
+    "year": 2068,
+    "position": 10
+   },
+   {
+    "year": 2069,
+    "position": 11
+   },
+   {
+    "year": 2070,
+    "position": 12
+   },
+   {
+    "year": 2071,
+    "position": 13
+   },
+   {
+    "year": 2072,
+    "position": 14
+   },
+   {
+    "year": 2073,
+    "position": 15
+   },
+   {
+    "year": 2074,
+    "position": 16
+   },
+   {
+    "year": 2075,
+    "position": 17
+   },
+   {
+    "year": 2076,
+    "position": 18
+   },
+   {
+    "year": 2077,
+    "position": 19
+   },
+   {
+    "year": 2078,
+    "position": 20
+   },
+   {
+    "year": 2079,
+    "position": 21
+   },
+   {
+    "year": 2080,
+    "position": 22
+   },
+   {
+    "year": 2081,
+    "position": 23
+   },
+   {
+    "year": 2082,
+    "position": 24
+   },
+   {
+    "year": 2083,
+    "position": 25
+   },
+   {
+    "year": 2084,
+    "position": 26
+   },
+   {
+    "year": 2085,
+    "position": 0
+   },
+   {
+    "year": 2086,
+    "position": 1
+   },
+   {
+    "year": 2087,
+    "position": 2
+   },
+   {
+    "year": 2088,
+    "position": 3
+   },
+   {
+    "year": 2089,
+    "position": 4
+   },
+   {
+    "year": 2090,
+    "position": 5
+   },
+   {
+    "year": 2091,
+    "position": 6
+   },
+   {
+    "year": 2092,
+    "position": 7
+   },
+   {
+    "year": 2093,
+    "position": 8
+   },
+   {
+    "year": 2094,
+    "position": 9
+   },
+   {
+    "year": 2095,
+    "position": 10
+   },
+   {
+    "year": 2096,
+    "position": 11
+   },
+   {
+    "year": 2097,
+    "position": 12
+   },
+   {
+    "year": 2098,
+    "position": 13
+   },
+   {
+    "year": 2099,
+    "position": 14
+   },
+   {
+    "year": 2100,
+    "position": 15
+   },
+   {
+    "year": 2101,
+    "position": 16
+   },
+   {
+    "year": 2102,
+    "position": 17
+   },
+   {
+    "year": 2103,
+    "position": 18
+   },
+   {
+    "year": 2104,
+    "position": 19
+   },
+   {
+    "year": 2105,
+    "position": 20
+   },
+   {
+    "year": 2106,
+    "position": 21
+   },
+   {
+    "year": 2107,
+    "position": 22
+   },
+   {
+    "year": 2108,
+    "position": 23
+   },
+   {
+    "year": 2109,
+    "position": 24
+   },
+   {
+    "year": 2110,
+    "position": 25
+   },
+   {
+    "year": 2111,
+    "position": 26
+   },
+   {
+    "year": 2112,
+    "position": 0
+   },
+   {
+    "year": 2113,
+    "position": 1
+   },
+   {
+    "year": 2114,
+    "position": 2
+   },
+   {
+    "year": 2115,
+    "position": 3
+   },
+   {
+    "year": 2116,
+    "position": 4
+   },
+   {
+    "year": 2117,
+    "position": 5
+   },
+   {
+    "year": 2118,
+    "position": 6
+   },
+   {
+    "year": 2119,
+    "position": 7
+   },
+   {
+    "year": 2120,
+    "position": 8
+   },
+   {
+    "year": 2121,
+    "position": 9
+   },
+   {
+    "year": 2122,
+    "position": 10
+   },
+   {
+    "year": 2123,
+    "position": 11
+   },
+   {
+    "year": 2124,
+    "position": 12
+   },
+   {
+    "year": 2125,
+    "position": 13
+   }
+  ],
+  "enNanChouYongMap": [
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "仇星",
+   "恩星",
+   "恩星",
+   "用星",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "仇星",
+   "恩星",
+   "恩星",
+   "用星",
+   "用星",
+   "仇星",
+   "恩星",
+   "难星",
+   "用星",
+   "仇星",
+   "恩星",
+   "恩星",
+   "用星"
+  ]
+ },
+ "2025-10-25": {
+  "baziInfo": {
+   "bazi": "乙巳 丙戌 丁卯 丁未",
+   "lunarDate": "二〇二五年九月初五",
+   "solarDate": "2025-10-25",
+   "lunarToNum": "2025-9-5"
+  },
+  "jian": "巳",
+  "shiermenRes": [
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门"
+  ],
+  "shiergongRes": [
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位"
+  ],
+  "xingxiuIndex": 19,
+  "mingxiuRes": [
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友"
+  ],
+  "qizhengRes": [
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2025,
+    "position": 19
+   },
+   {
+    "year": 2026,
+    "position": 20
+   },
+   {
+    "year": 2027,
+    "position": 21
+   },
+   {
+    "year": 2028,
+    "position": 22
+   },
+   {
+    "year": 2029,
+    "position": 23
+   },
+   {
+    "year": 2030,
+    "position": 24
+   },
+   {
+    "year": 2031,
+    "position": 25
+   },
+   {
+    "year": 2032,
+    "position": 26
+   },
+   {
+    "year": 2033,
+    "position": 0
+   },
+   {
+    "year": 2034,
+    "position": 1
+   },
+   {
+    "year": 2035,
+    "position": 2
+   },
+   {
+    "year": 2036,
+    "position": 3
+   },
+   {
+    "year": 2037,
+    "position": 4
+   },
+   {
+    "year": 2038,
+    "position": 5
+   },
+   {
+    "year": 2039,
+    "position": 6
+   },
+   {
+    "year": 2040,
+    "position": 7
+   },
+   {
+    "year": 2041,
+    "position": 8
+   },
+   {
+    "year": 2042,
+    "position": 9
+   },
+   {
+    "year": 2043,
+    "position": 10
+   },
+   {
+    "year": 2044,
+    "position": 11
+   },
+   {
+    "year": 2045,
+    "position": 12
+   },
+   {
+    "year": 2046,
+    "position": 13
+   },
+   {
+    "year": 2047,
+    "position": 14
+   },
+   {
+    "year": 2048,
+    "position": 15
+   },
+   {
+    "year": 2049,
+    "position": 16
+   },
+   {
+    "year": 2050,
+    "position": 17
+   },
+   {
+    "year": 2051,
+    "position": 18
+   },
+   {
+    "year": 2052,
+    "position": 19
+   },
+   {
+    "year": 2053,
+    "position": 20
+   },
+   {
+    "year": 2054,
+    "position": 21
+   },
+   {
+    "year": 2055,
+    "position": 22
+   },
+   {
+    "year": 2056,
+    "position": 23
+   },
+   {
+    "year": 2057,
+    "position": 24
+   },
+   {
+    "year": 2058,
+    "position": 25
+   },
+   {
+    "year": 2059,
+    "position": 26
+   },
+   {
+    "year": 2060,
+    "position": 0
+   },
+   {
+    "year": 2061,
+    "position": 1
+   },
+   {
+    "year": 2062,
+    "position": 2
+   },
+   {
+    "year": 2063,
+    "position": 3
+   },
+   {
+    "year": 2064,
+    "position": 4
+   },
+   {
+    "year": 2065,
+    "position": 5
+   },
+   {
+    "year": 2066,
+    "position": 6
+   },
+   {
+    "year": 2067,
+    "position": 7
+   },
+   {
+    "year": 2068,
+    "position": 8
+   },
+   {
+    "year": 2069,
+    "position": 9
+   },
+   {
+    "year": 2070,
+    "position": 10
+   },
+   {
+    "year": 2071,
+    "position": 11
+   },
+   {
+    "year": 2072,
+    "position": 12
+   },
+   {
+    "year": 2073,
+    "position": 13
+   },
+   {
+    "year": 2074,
+    "position": 14
+   },
+   {
+    "year": 2075,
+    "position": 15
+   },
+   {
+    "year": 2076,
+    "position": 16
+   },
+   {
+    "year": 2077,
+    "position": 17
+   },
+   {
+    "year": 2078,
+    "position": 18
+   },
+   {
+    "year": 2079,
+    "position": 19
+   },
+   {
+    "year": 2080,
+    "position": 20
+   },
+   {
+    "year": 2081,
+    "position": 21
+   },
+   {
+    "year": 2082,
+    "position": 22
+   },
+   {
+    "year": 2083,
+    "position": 23
+   },
+   {
+    "year": 2084,
+    "position": 24
+   },
+   {
+    "year": 2085,
+    "position": 25
+   },
+   {
+    "year": 2086,
+    "position": 26
+   },
+   {
+    "year": 2087,
+    "position": 0
+   },
+   {
+    "year": 2088,
+    "position": 1
+   },
+   {
+    "year": 2089,
+    "position": 2
+   },
+   {
+    "year": 2090,
+    "position": 3
+   },
+   {
+    "year": 2091,
+    "position": 4
+   },
+   {
+    "year": 2092,
+    "position": 5
+   },
+   {
+    "year": 2093,
+    "position": 6
+   },
+   {
+    "year": 2094,
+    "position": 7
+   },
+   {
+    "year": 2095,
+    "position": 8
+   },
+   {
+    "year": 2096,
+    "position": 9
+   },
+   {
+    "year": 2097,
+    "position": 10
+   },
+   {
+    "year": 2098,
+    "position": 11
+   },
+   {
+    "year": 2099,
+    "position": 12
+   },
+   {
+    "year": 2100,
+    "position": 13
+   },
+   {
+    "year": 2101,
+    "position": 14
+   },
+   {
+    "year": 2102,
+    "position": 15
+   },
+   {
+    "year": 2103,
+    "position": 16
+   },
+   {
+    "year": 2104,
+    "position": 17
+   },
+   {
+    "year": 2105,
+    "position": 18
+   },
+   {
+    "year": 2106,
+    "position": 19
+   },
+   {
+    "year": 2107,
+    "position": 20
+   },
+   {
+    "year": 2108,
+    "position": 21
+   },
+   {
+    "year": 2109,
+    "position": 22
+   },
+   {
+    "year": 2110,
+    "position": 23
+   },
+   {
+    "year": 2111,
+    "position": 24
+   },
+   {
+    "year": 2112,
+    "position": 25
+   },
+   {
+    "year": 2113,
+    "position": 26
+   },
+   {
+    "year": 2114,
+    "position": 0
+   },
+   {
+    "year": 2115,
+    "position": 1
+   },
+   {
+    "year": 2116,
+    "position": 2
+   },
+   {
+    "year": 2117,
+    "position": 3
+   },
+   {
+    "year": 2118,
+    "position": 4
+   },
+   {
+    "year": 2119,
+    "position": 5
+   },
+   {
+    "year": 2120,
+    "position": 6
+   },
+   {
+    "year": 2121,
+    "position": 7
+   },
+   {
+    "year": 2122,
+    "position": 8
+   },
+   {
+    "year": 2123,
+    "position": 9
+   },
+   {
+    "year": 2124,
+    "position": 10
+   }
+  ],
+  "enNanChouYongMap": [
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无"
+  ]
+ },
+ "2023-02-25": {
+  "baziInfo": {
+   "bazi": "癸卯 甲寅 甲寅 辛未",
+   "lunarDate": "二〇二三年二月初六",
+   "solarDate": "2023-02-25",
+   "lunarToNum": "2023-2-6"
+  },
+  "jian": "卯",
+  "shiermenRes": [
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门",
+   "开门",
+   "闭门"
+  ],
+  "shiergongRes": [
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位"
+  ],
+  "xingxiuIndex": 4,
+  "mingxiuRes": [
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危"
+  ],
+  "qizhengRes": [
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日"
+  ],
+  "liuNianYears": [
+   {
+    "year": 2023,
+    "position": 4
+   },
+   {
+    "year": 2024,
+    "position": 5
+   },
+   {
+    "year": 2025,
+    "position": 6
+   },
+   {
+    "year": 2026,
+    "position": 7
+   },
+   {
+    "year": 2027,
+    "position": 8
+   },
+   {
+    "year": 2028,
+    "position": 9
+   },
+   {
+    "year": 2029,
+    "position": 10
+   },
+   {
+    "year": 2030,
+    "position": 11
+   },
+   {
+    "year": 2031,
+    "position": 12
+   },
+   {
+    "year": 2032,
+    "position": 13
+   },
+   {
+    "year": 2033,
+    "position": 14
+   },
+   {
+    "year": 2034,
+    "position": 15
+   },
+   {
+    "year": 2035,
+    "position": 16
+   },
+   {
+    "year": 2036,
+    "position": 17
+   },
+   {
+    "year": 2037,
+    "position": 18
+   },
+   {
+    "year": 2038,
+    "position": 19
+   },
+   {
+    "year": 2039,
+    "position": 20
+   },
+   {
+    "year": 2040,
+    "position": 21
+   },
+   {
+    "year": 2041,
+    "position": 22
+   },
+   {
+    "year": 2042,
+    "position": 23
+   },
+   {
+    "year": 2043,
+    "position": 24
+   },
+   {
+    "year": 2044,
+    "position": 25
+   },
+   {
+    "year": 2045,
+    "position": 26
+   },
+   {
+    "year": 2046,
+    "position": 0
+   },
+   {
+    "year": 2047,
+    "position": 1
+   },
+   {
+    "year": 2048,
+    "position": 2
+   },
+   {
+    "year": 2049,
+    "position": 3
+   },
+   {
+    "year": 2050,
+    "position": 4
+   },
+   {
+    "year": 2051,
+    "position": 5
+   },
+   {
+    "year": 2052,
+    "position": 6
+   },
+   {
+    "year": 2053,
+    "position": 7
+   },
+   {
+    "year": 2054,
+    "position": 8
+   },
+   {
+    "year": 2055,
+    "position": 9
+   },
+   {
+    "year": 2056,
+    "position": 10
+   },
+   {
+    "year": 2057,
+    "position": 11
+   },
+   {
+    "year": 2058,
+    "position": 12
+   },
+   {
+    "year": 2059,
+    "position": 13
+   },
+   {
+    "year": 2060,
+    "position": 14
+   },
+   {
+    "year": 2061,
+    "position": 15
+   },
+   {
+    "year": 2062,
+    "position": 16
+   },
+   {
+    "year": 2063,
+    "position": 17
+   },
+   {
+    "year": 2064,
+    "position": 18
+   },
+   {
+    "year": 2065,
+    "position": 19
+   },
+   {
+    "year": 2066,
+    "position": 20
+   },
+   {
+    "year": 2067,
+    "position": 21
+   },
+   {
+    "year": 2068,
+    "position": 22
+   },
+   {
+    "year": 2069,
+    "position": 23
+   },
+   {
+    "year": 2070,
+    "position": 24
+   },
+   {
+    "year": 2071,
+    "position": 25
+   },
+   {
+    "year": 2072,
+    "position": 26
+   },
+   {
+    "year": 2073,
+    "position": 0
+   },
+   {
+    "year": 2074,
+    "position": 1
+   },
+   {
+    "year": 2075,
+    "position": 2
+   },
+   {
+    "year": 2076,
+    "position": 3
+   },
+   {
+    "year": 2077,
+    "position": 4
+   },
+   {
+    "year": 2078,
+    "position": 5
+   },
+   {
+    "year": 2079,
+    "position": 6
+   },
+   {
+    "year": 2080,
+    "position": 7
+   },
+   {
+    "year": 2081,
+    "position": 8
+   },
+   {
+    "year": 2082,
+    "position": 9
+   },
+   {
+    "year": 2083,
+    "position": 10
+   },
+   {
+    "year": 2084,
+    "position": 11
+   },
+   {
+    "year": 2085,
+    "position": 12
+   },
+   {
+    "year": 2086,
+    "position": 13
+   },
+   {
+    "year": 2087,
+    "position": 14
+   },
+   {
+    "year": 2088,
+    "position": 15
+   },
+   {
+    "year": 2089,
+    "position": 16
+   },
+   {
+    "year": 2090,
+    "position": 17
+   },
+   {
+    "year": 2091,
+    "position": 18
+   },
+   {
+    "year": 2092,
+    "position": 19
+   },
+   {
+    "year": 2093,
+    "position": 20
+   },
+   {
+    "year": 2094,
+    "position": 21
+   },
+   {
+    "year": 2095,
+    "position": 22
+   },
+   {
+    "year": 2096,
+    "position": 23
+   },
+   {
+    "year": 2097,
+    "position": 24
+   },
+   {
+    "year": 2098,
+    "position": 25
+   },
+   {
+    "year": 2099,
+    "position": 26
+   },
+   {
+    "year": 2100,
+    "position": 0
+   },
+   {
+    "year": 2101,
+    "position": 1
+   },
+   {
+    "year": 2102,
+    "position": 2
+   },
+   {
+    "year": 2103,
+    "position": 3
+   },
+   {
+    "year": 2104,
+    "position": 4
+   },
+   {
+    "year": 2105,
+    "position": 5
+   },
+   {
+    "year": 2106,
+    "position": 6
+   },
+   {
+    "year": 2107,
+    "position": 7
+   },
+   {
+    "year": 2108,
+    "position": 8
+   },
+   {
+    "year": 2109,
+    "position": 9
+   },
+   {
+    "year": 2110,
+    "position": 10
+   },
+   {
+    "year": 2111,
+    "position": 11
+   },
+   {
+    "year": 2112,
+    "position": 12
+   },
+   {
+    "year": 2113,
+    "position": 13
+   },
+   {
+    "year": 2114,
+    "position": 14
+   },
+   {
+    "year": 2115,
+    "position": 15
+   },
+   {
+    "year": 2116,
+    "position": 16
+   },
+   {
+    "year": 2117,
+    "position": 17
+   },
+   {
+    "year": 2118,
+    "position": 18
+   },
+   {
+    "year": 2119,
+    "position": 19
+   },
+   {
+    "year": 2120,
+    "position": 20
+   },
+   {
+    "year": 2121,
+    "position": 21
+   },
+   {
+    "year": 2122,
+    "position": 22
+   }
+  ],
+  "enNanChouYongMap": [
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无"
+  ]
+ },
+ "2027-01-02 08:30": {
+  "baziInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位"
+  ],
+  "xingxiuIndex": 17,
+  "mingxiuRes": [
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业"
+  ],
+  "qizhengRes": [
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗"
+  ],
+  "liuNianYears": [
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   }
+  ],
+  "enNanChouYongMap": [
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星"
+  ]
+ },
+ "2026-06-15 20:00": {
+  "baziInfo": {
+   "bazi": "丙午 甲午 庚申 丙戌",
+   "lunarDate": "二〇二六年五月初一",
+   "solarDate": "2026-06-15",
+   "lunarToNum": "2026-5-1"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位"
+  ],
+  "xingxiuIndex": 5,
+  "mingxiuRes": [
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安"
+  ],
+  "qizhengRes": [
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金"
+  ],
+  "liuNianYears": [
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   }
+  ],
+  "enNanChouYongMap": [
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星"
+  ]
+ },
+ "2025-12-25 03:10": {
+  "baziInfo": {
+   "bazi": "乙巳 戊子 戊辰 甲寅",
+   "lunarDate": "二〇二五年冬月初六",
+   "solarDate": "2025-12-25",
+   "lunarToNum": "2025-11-6"
+  },
+  "jian": "巳",
+  "shiermenRes": [
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门",
+   "收门"
+  ],
+  "shiergongRes": [
+   "男女位",
+   "僮仆位",
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位"
+  ],
+  "xingxiuIndex": 25,
+  "mingxiuRes": [
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲",
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣"
+  ],
+  "qizhengRes": [
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土"
+  ],
+  "liuNianYears": [
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   }
+  ],
+  "enNanChouYongMap": [
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星",
+   "无",
+   "恩星",
+   "仇星",
+   "仇星",
+   "难星",
+   "无",
+   "用星",
+   "仇星",
+   "难星"
+  ]
+ },
+ "2026-10-13 10:00": {
+  "baziInfo": {
+   "bazi": "丙午 戊戌 庚申 辛巳",
+   "lunarDate": "二〇二六年九月初四",
+   "solarDate": "2026-10-13",
+   "lunarToNum": "2026-9-4"
+  },
+  "jian": "午",
+  "shiermenRes": [
+   "收门",
+   "开门",
+   "闭门",
+   "建门",
+   "除门",
+   "满门",
+   "平门",
+   "定门",
+   "执门",
+   "破门",
+   "危门",
+   "成门"
+  ],
+  "shiergongRes": [
+   "夫妻位",
+   "病厄位",
+   "迁移位",
+   "官禄位",
+   "福相位",
+   "祸害位",
+   "命运位",
+   "财帛位",
+   "兄弟位",
+   "田宅位",
+   "男女位",
+   "僮仆位"
+  ],
+  "xingxiuIndex": 18,
+  "mingxiuRes": [
+   "业",
+   "远荣",
+   "远衰",
+   "远安",
+   "远危",
+   "远成",
+   "远坏",
+   "远友",
+   "远亲",
+   "胎",
+   "中荣",
+   "中衰",
+   "中安",
+   "中危",
+   "近成",
+   "近坏",
+   "近友",
+   "近亲",
+   "命",
+   "近荣",
+   "近衰",
+   "近安",
+   "近危",
+   "中成",
+   "中坏",
+   "中友",
+   "中亲"
+  ],
+  "qizhengRes": [
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木",
+   "罗",
+   "土",
+   "水",
+   "金",
+   "日",
+   "火",
+   "计",
+   "月",
+   "木"
+  ],
+  "liuNianYears": [
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   },
+   {
+    "year": null,
+    "position": 10
+   },
+   {
+    "year": null,
+    "position": 11
+   },
+   {
+    "year": null,
+    "position": 12
+   },
+   {
+    "year": null,
+    "position": 13
+   },
+   {
+    "year": null,
+    "position": 14
+   },
+   {
+    "year": null,
+    "position": 15
+   },
+   {
+    "year": null,
+    "position": 16
+   },
+   {
+    "year": null,
+    "position": 17
+   },
+   {
+    "year": null,
+    "position": 18
+   },
+   {
+    "year": null,
+    "position": 19
+   },
+   {
+    "year": null,
+    "position": 20
+   },
+   {
+    "year": null,
+    "position": 21
+   },
+   {
+    "year": null,
+    "position": 22
+   },
+   {
+    "year": null,
+    "position": 23
+   },
+   {
+    "year": null,
+    "position": 24
+   },
+   {
+    "year": null,
+    "position": 25
+   },
+   {
+    "year": null,
+    "position": 26
+   },
+   {
+    "year": null,
+    "position": 0
+   },
+   {
+    "year": null,
+    "position": 1
+   },
+   {
+    "year": null,
+    "position": 2
+   },
+   {
+    "year": null,
+    "position": 3
+   },
+   {
+    "year": null,
+    "position": 4
+   },
+   {
+    "year": null,
+    "position": 5
+   },
+   {
+    "year": null,
+    "position": 6
+   },
+   {
+    "year": null,
+    "position": 7
+   },
+   {
+    "year": null,
+    "position": 8
+   },
+   {
+    "year": null,
+    "position": 9
+   }
+  ],
+  "enNanChouYongMap": [
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星",
+   "无",
+   "用星",
+   "难星",
+   "仇星",
+   "无",
+   "无",
+   "用星",
+   "难星",
+   "恩星"
+  ]
+ }
+}
