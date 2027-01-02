@@ -282,5 +282,17 @@
  "未完成": [
   "yueClick（选月 → yue2MingXiuPostion）：需 12 次请求（按 12 个月点一遍）",
   "命宿基准：服务端农历表的月名/大小月与其星宿推进绑定，若要做 1900-2100 全量离线，需按农历月逐月采月初宿索引（约 2400 次请求，不建议），或改用「服务端农历表」快照（每年 12 个月初宿 + 月大小标记）"
- ]
+ ],
+ "yueClick_已解决": {
+  "接口": "GET /suyaodao/yueClick?yearIndex=&monthIndex=&clickYearIndex=&clickMonthIndex=&xingxiuIndex=",
+  "公式": "yue2MingXiuPostion = (xingxiuIndex + (clickYearIndex - yearIndex)*12 + (clickMonthIndex - monthIndex)) mod 27",
+  "说明": "服务端响应自带 calculationProcess（年差月数 + 月差 = 总月数，(索引+总月数)%27），与农历表完全无关，纯线性月数偏移",
+  "验证": "6/6：同月、同年后月、跨年(+16)、往回跨年(-10)、换基准日跨年、同年12月，全部吻合",
+  "结论": "✅ 完全离线，无需抓取"
+ },
+ "月表快照_进行中": {
+  "方案": "对标准历每个农历月初一请求 1 次 /suyaodao/index，共 1621 个采样点（1950-01 ~ 2080-12）",
+  "用途": "从连续两个月初一的索引差推出服务端月长（29/30），并记录服务端农历视图（lunarDate 可发现 ±1 漂移）",
+  "离线公式": "idx(某日) = 该月月初一索引 + min(日-1, 29)"
+ }
 }

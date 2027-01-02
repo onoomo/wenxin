@@ -13,7 +13,11 @@
   - `liuNianYears`：`position = (xingxiuIndex + (year - 起算年)) mod 27`（100 年，可直接生成）
   - `mingxiuRes` / `qizhengRes`：常量环按命宿索引旋转（索引处出现「命」）；`shiermenRes` / `shiergongRes` 为固定常量
   - `jian` 随月建切换（2027-01 为午，2027-02 起为未）
-- **未完成**：① `yueClick`（选月→`yue2MingXiuPostion`，需 12 次请求）；② 服务端农历大小月与标准历在个别月份相反（2026 七月、2026 冬月），长跨度无法用通用公式对齐，全量离线需按农历月采「月初宿索引」快照（约 2400 次请求，不建议）
+- ✅ **`yueClick` 已解决（0 请求成本）**：响应自带 `calculationProcess`，公式为
+  `yue2MingXiuPostion = (xingxiuIndex + (clickYear−基准年)×12 + (clickMonth−基准月)) mod 27`，
+  纯月数偏移、与农历表无关；6 组验证（同月/跨年/往回跨年/换基准日）全部吻合
+- 🔄 **月表快照采样中**：对标准历每个农历月初一采样 1 次（1950-01~2080-12 共 1621 点），
+  由相邻月初一索引差推出服务端月长（29/30），配合 `idx = 月初一索引 + min(日−1, 29)` 即可全量离线
 
 ## 页面路由与模块
 
