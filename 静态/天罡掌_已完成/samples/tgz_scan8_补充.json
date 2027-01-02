@@ -1,0 +1,724 @@
+[
+ {
+  "date": "2026-02-10",
+  "time": "08:00",
+  "lunar": "乙巳年 腊月廿三 · 辰时",
+  "month": 12,
+  "leap": false,
+  "monthStartDz": "寅",
+  "hourDz": "辰",
+  "dayDz": "子",
+  "dayGanZhi": "乙卯",
+  "timeGanZhi": "庚辰",
+  "gangDz": "卯",
+  "hourGongDz": "辰",
+  "dengMingDz": "戌",
+  "shenHouDz": "亥",
+  "daJiDz": "子",
+  "typeKey": "ji",
+  "typeLabel": "天罡加季",
+  "guaJiang": "大吉",
+  "dayXunKong": "子丑",
+  "timeXunKong": "申酉",
+  "kongHits": [
+   {
+    "kind": "day",
+    "text": "发用将临宫（子）值日上空亡"
+   }
+  ],
+  "jiangOrder": [
+   {
+    "name": "天罡",
+    "dz": "卯",
+    "benGong": "辰",
+    "order": 1
+   },
+   {
+    "name": "太乙",
+    "dz": "辰",
+    "benGong": "巳",
+    "order": 2
+   },
+   {
+    "name": "胜光",
+    "dz": "巳",
+    "benGong": "午",
+    "order": 3
+   },
+   {
+    "name": "小吉",
+    "dz": "午",
+    "benGong": "未",
+    "order": 4
+   },
+   {
+    "name": "传送",
+    "dz": "未",
+    "benGong": "申",
+    "order": 5
+   },
+   {
+    "name": "从魁",
+    "dz": "申",
+    "benGong": "酉",
+    "order": 6
+   },
+   {
+    "name": "河魁",
+    "dz": "酉",
+    "benGong": "戌",
+    "order": 7
+   },
+   {
+    "name": "登明",
+    "dz": "戌",
+    "benGong": "亥",
+    "order": 8
+   },
+   {
+    "name": "神后",
+    "dz": "亥",
+    "benGong": "子",
+    "order": 9
+   },
+   {
+    "name": "大吉",
+    "dz": "子",
+    "benGong": "丑",
+    "order": 10
+   }
+  ]
+ },
+ {
+  "date": "2026-04-10",
+  "time": "08:00",
+  "lunar": "丙午年 二月廿三 · 辰时",
+  "month": 2,
+  "leap": false,
+  "monthStartDz": "子",
+  "hourDz": "辰",
+  "dayDz": "戌",
+  "dayGanZhi": "甲寅",
+  "timeGanZhi": "戊辰",
+  "gangDz": "丑",
+  "hourGongDz": "寅",
+  "dengMingDz": "申",
+  "shenHouDz": "酉",
+  "daJiDz": "戌",
+  "typeKey": "zhong",
+  "typeLabel": "天罡加仲",
+  "guaJiang": "神后",
+  "dayXunKong": "子丑",
+  "timeXunKong": "戌亥",
+  "kongHits": [
+   {
+    "kind": "day",
+    "text": "天罡宫（丑）值日上空亡"
+   }
+  ],
+  "jiangOrder": [
+   {
+    "name": "天罡",
+    "dz": "丑",
+    "benGong": "辰",
+    "order": 1
+   },
+   {
+    "name": "太乙",
+    "dz": "寅",
+    "benGong": "巳",
+    "order": 2
+   },
+   {
+    "name": "胜光",
+    "dz": "卯",
+    "benGong": "午",
+    "order": 3
+   },
+   {
+    "name": "小吉",
+    "dz": "辰",
+    "benGong": "未",
+    "order": 4
+   },
+   {
+    "name": "传送",
+    "dz": "巳",
+    "benGong": "申",
+    "order": 5
+   },
+   {
+    "name": "从魁",
+    "dz": "午",
+    "benGong": "酉",
+    "order": 6
+   },
+   {
+    "name": "河魁",
+    "dz": "未",
+    "benGong": "戌",
+    "order": 7
+   },
+   {
+    "name": "登明",
+    "dz": "申",
+    "benGong": "亥",
+    "order": 8
+   },
+   {
+    "name": "神后",
+    "dz": "酉",
+    "benGong": "子",
+    "order": 9
+   },
+   {
+    "name": "大吉",
+    "dz": "戌",
+    "benGong": "丑",
+    "order": 10
+   }
+  ]
+ },
+ {
+  "date": "2026-05-10",
+  "time": "08:00",
+  "lunar": "丙午年 三月廿四 · 辰时",
+  "month": 3,
+  "leap": false,
+  "monthStartDz": "亥",
+  "hourDz": "辰",
+  "dayDz": "戌",
+  "dayGanZhi": "甲申",
+  "timeGanZhi": "戊辰",
+  "gangDz": "丑",
+  "hourGongDz": "寅",
+  "dengMingDz": "申",
+  "shenHouDz": "酉",
+  "daJiDz": "戌",
+  "typeKey": "zhong",
+  "typeLabel": "天罡加仲",
+  "guaJiang": "神后",
+  "dayXunKong": "午未",
+  "timeXunKong": "戌亥",
+  "kongHits": [],
+  "jiangOrder": [
+   {
+    "name": "天罡",
+    "dz": "丑",
+    "benGong": "辰",
+    "order": 1
+   },
+   {
+    "name": "太乙",
+    "dz": "寅",
+    "benGong": "巳",
+    "order": 2
+   },
+   {
+    "name": "胜光",
+    "dz": "卯",
+    "benGong": "午",
+    "order": 3
+   },
+   {
+    "name": "小吉",
+    "dz": "辰",
+    "benGong": "未",
+    "order": 4
+   },
+   {
+    "name": "传送",
+    "dz": "巳",
+    "benGong": "申",
+    "order": 5
+   },
+   {
+    "name": "从魁",
+    "dz": "午",
+    "benGong": "酉",
+    "order": 6
+   },
+   {
+    "name": "河魁",
+    "dz": "未",
+    "benGong": "戌",
+    "order": 7
+   },
+   {
+    "name": "登明",
+    "dz": "申",
+    "benGong": "亥",
+    "order": 8
+   },
+   {
+    "name": "神后",
+    "dz": "酉",
+    "benGong": "子",
+    "order": 9
+   },
+   {
+    "name": "大吉",
+    "dz": "戌",
+    "benGong": "丑",
+    "order": 10
+   }
+  ]
+ },
+ {
+  "date": "2026-08-10",
+  "time": "08:00",
+  "lunar": "丙午年 六月廿八 · 辰时",
+  "month": 6,
+  "leap": false,
+  "monthStartDz": "戌",
+  "hourDz": "辰",
+  "dayDz": "丑",
+  "dayGanZhi": "丙辰",
+  "timeGanZhi": "壬辰",
+  "gangDz": "辰",
+  "hourGongDz": "巳",
+  "dengMingDz": "亥",
+  "shenHouDz": "子",
+  "daJiDz": "丑",
+  "typeKey": "zhong",
+  "typeLabel": "天罡加仲",
+  "guaJiang": "神后",
+  "dayXunKong": "子丑",
+  "timeXunKong": "午未",
+  "kongHits": [
+   {
+    "kind": "day",
+    "text": "发用将临宫（子）值日上空亡"
+   }
+  ],
+  "jiangOrder": [
+   {
+    "name": "天罡",
+    "dz": "辰",
+    "benGong": "辰",
+    "order": 1
+   },
+   {
+    "name": "太乙",
+    "dz": "巳",
+    "benGong": "巳",
+    "order": 2
+   },
+   {
+    "name": "胜光",
+    "dz": "午",
+    "benGong": "午",
+    "order": 3
+   },
+   {
+    "name": "小吉",
+    "dz": "未",
+    "benGong": "未",
+    "order": 4
+   },
+   {
+    "name": "传送",
+    "dz": "申",
+    "benGong": "申",
+    "order": 5
+   },
+   {
+    "name": "从魁",
+    "dz": "酉",
+    "benGong": "酉",
+    "order": 6
+   },
+   {
+    "name": "河魁",
+    "dz": "戌",
+    "benGong": "戌",
+    "order": 7
+   },
+   {
+    "name": "登明",
+    "dz": "亥",
+    "benGong": "亥",
+    "order": 8
+   },
+   {
+    "name": "神后",
+    "dz": "子",
+    "benGong": "子",
+    "order": 9
+   },
+   {
+    "name": "大吉",
+    "dz": "丑",
+    "benGong": "丑",
+    "order": 10
+   }
+  ]
+ },
+ {
+  "date": "2026-09-10",
+  "time": "08:00",
+  "lunar": "丙午年 七月廿九 · 辰时",
+  "month": 7,
+  "leap": false,
+  "monthStartDz": "亥",
+  "hourDz": "辰",
+  "dayDz": "卯",
+  "dayGanZhi": "丁亥",
+  "timeGanZhi": "甲辰",
+  "gangDz": "午",
+  "hourGongDz": "未",
+  "dengMingDz": "丑",
+  "shenHouDz": "寅",
+  "daJiDz": "卯",
+  "typeKey": "ji",
+  "typeLabel": "天罡加季",
+  "guaJiang": "大吉",
+  "dayXunKong": "午未",
+  "timeXunKong": "寅卯",
+  "kongHits": [
+   {
+    "kind": "day",
+    "text": "天罡宫（午）值日上空亡"
+   },
+   {
+    "kind": "day",
+    "text": "占时宫（未）值日上空亡"
+   },
+   {
+    "kind": "time",
+    "text": "发用将临宫（卯）值时上空亡"
+   }
+  ],
+  "jiangOrder": [
+   {
+    "name": "天罡",
+    "dz": "午",
+    "benGong": "辰",
+    "order": 1
+   },
+   {
+    "name": "太乙",
+    "dz": "未",
+    "benGong": "巳",
+    "order": 2
+   },
+   {
+    "name": "胜光",
+    "dz": "申",
+    "benGong": "午",
+    "order": 3
+   },
+   {
+    "name": "小吉",
+    "dz": "酉",
+    "benGong": "未",
+    "order": 4
+   },
+   {
+    "name": "传送",
+    "dz": "戌",
+    "benGong": "申",
+    "order": 5
+   },
+   {
+    "name": "从魁",
+    "dz": "亥",
+    "benGong": "酉",
+    "order": 6
+   },
+   {
+    "name": "河魁",
+    "dz": "子",
+    "benGong": "戌",
+    "order": 7
+   },
+   {
+    "name": "登明",
+    "dz": "丑",
+    "benGong": "亥",
+    "order": 8
+   },
+   {
+    "name": "神后",
+    "dz": "寅",
+    "benGong": "子",
+    "order": 9
+   },
+   {
+    "name": "大吉",
+    "dz": "卯",
+    "benGong": "丑",
+    "order": 10
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "time": "08:00",
+  "lunar": "丙午年 冬月十七 · 辰时",
+  "month": 11,
+  "leap": false,
+  "monthStartDz": "卯",
+  "hourDz": "辰",
+  "dayDz": "未",
+  "dayGanZhi": "癸酉",
+  "timeGanZhi": "丙辰",
+  "gangDz": "戌",
+  "hourGongDz": "亥",
+  "dengMingDz": "巳",
+  "shenHouDz": "午",
+  "daJiDz": "未",
+  "typeKey": "zhong",
+  "typeLabel": "天罡加仲",
+  "guaJiang": "神后",
+  "dayXunKong": "戌亥",
+  "timeXunKong": "子丑",
+  "kongHits": [
+   {
+    "kind": "day",
+    "text": "天罡宫（戌）值日上空亡"
+   },
+   {
+    "kind": "day",
+    "text": "占时宫（亥）值日上空亡"
+   }
+  ],
+  "jiangOrder": [
+   {
+    "name": "天罡",
+    "dz": "戌",
+    "benGong": "辰",
+    "order": 1
+   },
+   {
+    "name": "太乙",
+    "dz": "亥",
+    "benGong": "巳",
+    "order": 2
+   },
+   {
+    "name": "胜光",
+    "dz": "子",
+    "benGong": "午",
+    "order": 3
+   },
+   {
+    "name": "小吉",
+    "dz": "丑",
+    "benGong": "未",
+    "order": 4
+   },
+   {
+    "name": "传送",
+    "dz": "寅",
+    "benGong": "申",
+    "order": 5
+   },
+   {
+    "name": "从魁",
+    "dz": "卯",
+    "benGong": "酉",
+    "order": 6
+   },
+   {
+    "name": "河魁",
+    "dz": "辰",
+    "benGong": "戌",
+    "order": 7
+   },
+   {
+    "name": "登明",
+    "dz": "巳",
+    "benGong": "亥",
+    "order": 8
+   },
+   {
+    "name": "神后",
+    "dz": "午",
+    "benGong": "子",
+    "order": 9
+   },
+   {
+    "name": "大吉",
+    "dz": "未",
+    "benGong": "丑",
+    "order": 10
+   }
+  ]
+ },
+ {
+  "date": "2027-01-30",
+  "time": "08:00",
+  "lunar": "丙午年 腊月廿三 · 辰时",
+  "month": 12,
+  "leap": false,
+  "monthStartDz": "寅",
+  "hourDz": "辰",
+  "dayDz": "子",
+  "dayGanZhi": "己酉",
+  "timeGanZhi": "戊辰",
+  "gangDz": "卯",
+  "hourGongDz": "辰",
+  "dengMingDz": "戌",
+  "shenHouDz": "亥",
+  "daJiDz": "子",
+  "typeKey": "ji",
+  "typeLabel": "天罡加季",
+  "guaJiang": "大吉",
+  "dayXunKong": "寅卯",
+  "timeXunKong": "戌亥",
+  "kongHits": [
+   {
+    "kind": "day",
+    "text": "天罡宫（卯）值日上空亡"
+   }
+  ],
+  "jiangOrder": [
+   {
+    "name": "天罡",
+    "dz": "卯",
+    "benGong": "辰",
+    "order": 1
+   },
+   {
+    "name": "太乙",
+    "dz": "辰",
+    "benGong": "巳",
+    "order": 2
+   },
+   {
+    "name": "胜光",
+    "dz": "巳",
+    "benGong": "午",
+    "order": 3
+   },
+   {
+    "name": "小吉",
+    "dz": "午",
+    "benGong": "未",
+    "order": 4
+   },
+   {
+    "name": "传送",
+    "dz": "未",
+    "benGong": "申",
+    "order": 5
+   },
+   {
+    "name": "从魁",
+    "dz": "申",
+    "benGong": "酉",
+    "order": 6
+   },
+   {
+    "name": "河魁",
+    "dz": "酉",
+    "benGong": "戌",
+    "order": 7
+   },
+   {
+    "name": "登明",
+    "dz": "戌",
+    "benGong": "亥",
+    "order": 8
+   },
+   {
+    "name": "神后",
+    "dz": "亥",
+    "benGong": "子",
+    "order": 9
+   },
+   {
+    "name": "大吉",
+    "dz": "子",
+    "benGong": "丑",
+    "order": 10
+   }
+  ]
+ },
+ {
+  "date": "2027-02-15",
+  "time": "14:00",
+  "lunar": "丁未年 正月初十 · 未时",
+  "month": 1,
+  "leap": false,
+  "monthStartDz": "丑",
+  "hourDz": "未",
+  "dayDz": "戌",
+  "dayGanZhi": "乙丑",
+  "timeGanZhi": "癸未",
+  "gangDz": "辰",
+  "hourGongDz": "巳",
+  "dengMingDz": "亥",
+  "shenHouDz": "子",
+  "daJiDz": "丑",
+  "typeKey": "zhong",
+  "typeLabel": "天罡加仲",
+  "guaJiang": "神后",
+  "dayXunKong": "戌亥",
+  "timeXunKong": "申酉",
+  "kongHits": [],
+  "jiangOrder": [
+   {
+    "name": "天罡",
+    "dz": "辰",
+    "benGong": "辰",
+    "order": 1
+   },
+   {
+    "name": "太乙",
+    "dz": "巳",
+    "benGong": "巳",
+    "order": 2
+   },
+   {
+    "name": "胜光",
+    "dz": "午",
+    "benGong": "午",
+    "order": 3
+   },
+   {
+    "name": "小吉",
+    "dz": "未",
+    "benGong": "未",
+    "order": 4
+   },
+   {
+    "name": "传送",
+    "dz": "申",
+    "benGong": "申",
+    "order": 5
+   },
+   {
+    "name": "从魁",
+    "dz": "酉",
+    "benGong": "酉",
+    "order": 6
+   },
+   {
+    "name": "河魁",
+    "dz": "戌",
+    "benGong": "戌",
+    "order": 7
+   },
+   {
+    "name": "登明",
+    "dz": "亥",
+    "benGong": "亥",
+    "order": 8
+   },
+   {
+    "name": "神后",
+    "dz": "子",
+    "benGong": "子",
+    "order": 9
+   },
+   {
+    "name": "大吉",
+    "dz": "丑",
+    "benGong": "丑",
+    "order": 10
+   }
+  ]
+ }
+]

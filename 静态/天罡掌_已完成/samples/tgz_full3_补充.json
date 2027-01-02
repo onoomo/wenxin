@@ -1,0 +1,1096 @@
+[
+ {
+  "date": "2025-07-25",
+  "time": "10:00",
+  "pan": {
+   "solarText": "2025-07-25 10:00",
+   "solarDate": "2025-07-25",
+   "timeStr": "10:00",
+   "lunarText": "乙巳年 闰闰六月初一 · 巳时",
+   "lunarMonth": 6,
+   "isLeapMonth": true,
+   "lunarMonthName": "闰闰六月",
+   "lunarDay": 1,
+   "lunarDayCn": "初一",
+   "hourDz": "巳",
+   "yearGanZhi": "乙巳",
+   "dayGanZhi": "乙未",
+   "timeGanZhi": "辛巳",
+   "monthStartDz": "戌",
+   "monthStartDzIdx": 10,
+   "dayDz": "戌",
+   "dayDzIdx": 10,
+   "hourGongDz": "卯",
+   "hourGongDzIdx": 3,
+   "gangDz": "寅",
+   "gangDzIdx": 2,
+   "dengMingDz": "酉",
+   "dengMingDzIdx": 9,
+   "dengMingZhen": true,
+   "shenHouDz": "戌",
+   "shenHouDzIdx": 10,
+   "shenHouZhen": false,
+   "daJiDz": "亥",
+   "daJiDzIdx": 11,
+   "daJiZhen": false,
+   "typeKey": "meng",
+   "typeLabel": "天罡加孟",
+   "shortLabel": "加孟",
+   "gua": {
+    "key": "meng",
+    "label": "孟",
+    "title": "天罡加孟",
+    "guaName": "登明孟卦",
+    "jiang": "登明",
+    "jiangOrder": 8,
+    "wx": "木",
+    "sanhe": "亥卯未",
+    "yingQiNum": "一五七",
+    "yingQiText": "求财一、五、七日应",
+    "shengXiao": "寅申巳亥",
+    "jueTitle": "登明第八将总诀",
+    "juePoem": [
+     "遇八占官词进身，文书谋望主光荣",
+     "行人未至应无恙，病者虚惊次太平",
+     "家宅安宁财利少，经营未定后还成",
+     "南方失物宜寻觅，若问婚姻说不成"
+    ]
+   },
+   "jiangOrder": [
+    {
+     "name": "天罡",
+     "dz": "寅",
+     "benGong": "辰",
+     "order": 1
+    },
+    {
+     "name": "太乙",
+     "dz": "卯",
+     "benGong": "巳",
+     "order": 2
+    },
+    {
+     "name": "胜光",
+     "dz": "辰",
+     "benGong": "午",
+     "order": 3
+    },
+    {
+     "name": "小吉",
+     "dz": "巳",
+     "benGong": "未",
+     "order": 4
+    },
+    {
+     "name": "传送",
+     "dz": "午",
+     "benGong": "申",
+     "order": 5
+    },
+    {
+     "name": "从魁",
+     "dz": "未",
+     "benGong": "酉",
+     "order": 6
+    },
+    {
+     "name": "河魁",
+     "dz": "申",
+     "benGong": "戌",
+     "order": 7
+    },
+    {
+     "name": "登明",
+     "dz": "酉",
+     "benGong": "亥",
+     "order": 8
+    },
+    {
+     "name": "神后",
+     "dz": "戌",
+     "benGong": "子",
+     "order": 9
+    },
+    {
+     "name": "大吉",
+     "dz": "亥",
+     "benGong": "丑",
+     "order": 10
+    }
+   ],
+   "dayXunKong": "辰巳",
+   "timeXunKong": "申酉",
+   "kongHits": [
+    {
+     "kind": "time",
+     "text": "发用将临宫（酉）值时上空亡"
+    }
+   ],
+   "palaceCells": [
+    {
+     "dzIdx": 0,
+     "dz": "子",
+     "wx": "水",
+     "wxColor": "#2E6FA8",
+     "jiang": "",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 3
+    },
+    {
+     "dzIdx": 1,
+     "dz": "丑",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 2
+    },
+    {
+     "dzIdx": 2,
+     "dz": "寅",
+     "wx": "木",
+     "wxColor": "#2B8A57",
+     "jiang": "天罡",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": true,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "罡",
+       "label": "起罡"
+      }
+     ],
+     "row": 4,
+     "col": 1
+    },
+    {
+     "dzIdx": 3,
+     "dz": "卯",
+     "wx": "木",
+     "wxColor": "#2B8A57",
+     "jiang": "太乙",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": true,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "时",
+       "label": "时宫"
+      }
+     ],
+     "row": 3,
+     "col": 1
+    },
+    {
+     "dzIdx": 4,
+     "dz": "辰",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "胜光",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 2,
+     "col": 1
+    },
+    {
+     "dzIdx": 5,
+     "dz": "巳",
+     "wx": "火",
+     "wxColor": "#C9382B",
+     "jiang": "小吉",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 1
+    },
+    {
+     "dzIdx": 6,
+     "dz": "午",
+     "wx": "火",
+     "wxColor": "#C9382B",
+     "jiang": "传送",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 2
+    },
+    {
+     "dzIdx": 7,
+     "dz": "未",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "从魁",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 3
+    },
+    {
+     "dzIdx": 8,
+     "dz": "申",
+     "wx": "金",
+     "wxColor": "#B8860B",
+     "jiang": "河魁",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 4
+    },
+    {
+     "dzIdx": 9,
+     "dz": "酉",
+     "wx": "金",
+     "wxColor": "#B8860B",
+     "jiang": "登明",
+     "isSiZhong": true,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": true,
+     "marks": [],
+     "row": 2,
+     "col": 4
+    },
+    {
+     "dzIdx": 10,
+     "dz": "戌",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "神后",
+     "isSiZhong": false,
+     "isKeyJiang": true,
+     "isMonthStart": true,
+     "isDayGong": true,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "月",
+       "label": "初一"
+      },
+      {
+       "k": "日",
+       "label": "日宫"
+      }
+     ],
+     "row": 3,
+     "col": 4
+    },
+    {
+     "dzIdx": 11,
+     "dz": "亥",
+     "wx": "水",
+     "wxColor": "#2E6FA8",
+     "jiang": "大吉",
+     "isSiZhong": false,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 4
+    }
+   ],
+   "jiangNumMap": {
+    "天罡": "01",
+    "太乙": "02",
+    "胜光": "03",
+    "小吉": "04",
+    "传送": "05",
+    "从魁": "06",
+    "河魁": "07",
+    "登明": "08",
+    "神后": "09",
+    "大吉": "10"
+   }
+  }
+ },
+ {
+  "date": "2026-03-15",
+  "time": "14:30",
+  "pan": {
+   "solarText": "2026-03-15 14:30",
+   "solarDate": "2026-03-15",
+   "timeStr": "14:30",
+   "lunarText": "丙午年 正月廿七 · 未时",
+   "lunarMonth": 1,
+   "isLeapMonth": false,
+   "lunarMonthName": "正月",
+   "lunarDay": 27,
+   "lunarDayCn": "廿七",
+   "hourDz": "未",
+   "yearGanZhi": "丙午",
+   "dayGanZhi": "戊子",
+   "timeGanZhi": "己未",
+   "monthStartDz": "丑",
+   "monthStartDzIdx": 1,
+   "dayDz": "卯",
+   "dayDzIdx": 3,
+   "hourGongDz": "戌",
+   "hourGongDzIdx": 10,
+   "gangDz": "酉",
+   "gangDzIdx": 9,
+   "dengMingDz": "辰",
+   "dengMingDzIdx": 4,
+   "dengMingZhen": false,
+   "shenHouDz": "巳",
+   "shenHouDzIdx": 5,
+   "shenHouZhen": false,
+   "daJiDz": "午",
+   "daJiDzIdx": 6,
+   "daJiZhen": true,
+   "typeKey": "ji",
+   "typeLabel": "天罡加季",
+   "shortLabel": "加季",
+   "gua": {
+    "key": "ji",
+    "label": "季",
+    "title": "天罡加季",
+    "guaName": "大吉季卦",
+    "jiang": "大吉",
+    "jiangOrder": 10,
+    "wx": "金",
+    "sanhe": "巳酉丑",
+    "yingQiNum": "三六九",
+    "yingQiText": "求财三、六、九日应",
+    "shengXiao": "辰戌丑未",
+    "jueTitle": "大吉第十将总诀",
+    "juePoem": [
+     "遇十占官事不凶，文书吉利晚中营",
+     "遗财失物求西北，商贾行人定起程",
+     "家宅不安兼口舌，病人不吉见忧惊",
+     "求财买卖全无利，只存婚姻百世春"
+    ]
+   },
+   "jiangOrder": [
+    {
+     "name": "天罡",
+     "dz": "酉",
+     "benGong": "辰",
+     "order": 1
+    },
+    {
+     "name": "太乙",
+     "dz": "戌",
+     "benGong": "巳",
+     "order": 2
+    },
+    {
+     "name": "胜光",
+     "dz": "亥",
+     "benGong": "午",
+     "order": 3
+    },
+    {
+     "name": "小吉",
+     "dz": "子",
+     "benGong": "未",
+     "order": 4
+    },
+    {
+     "name": "传送",
+     "dz": "丑",
+     "benGong": "申",
+     "order": 5
+    },
+    {
+     "name": "从魁",
+     "dz": "寅",
+     "benGong": "酉",
+     "order": 6
+    },
+    {
+     "name": "河魁",
+     "dz": "卯",
+     "benGong": "戌",
+     "order": 7
+    },
+    {
+     "name": "登明",
+     "dz": "辰",
+     "benGong": "亥",
+     "order": 8
+    },
+    {
+     "name": "神后",
+     "dz": "巳",
+     "benGong": "子",
+     "order": 9
+    },
+    {
+     "name": "大吉",
+     "dz": "午",
+     "benGong": "丑",
+     "order": 10
+    }
+   ],
+   "dayXunKong": "午未",
+   "timeXunKong": "子丑",
+   "kongHits": [
+    {
+     "kind": "day",
+     "text": "发用将临宫（午）值日上空亡"
+    }
+   ],
+   "palaceCells": [
+    {
+     "dzIdx": 0,
+     "dz": "子",
+     "wx": "水",
+     "wxColor": "#2E6FA8",
+     "jiang": "小吉",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 3
+    },
+    {
+     "dzIdx": 1,
+     "dz": "丑",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "传送",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": true,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "月",
+       "label": "初一"
+      }
+     ],
+     "row": 4,
+     "col": 2
+    },
+    {
+     "dzIdx": 2,
+     "dz": "寅",
+     "wx": "木",
+     "wxColor": "#2B8A57",
+     "jiang": "从魁",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 1
+    },
+    {
+     "dzIdx": 3,
+     "dz": "卯",
+     "wx": "木",
+     "wxColor": "#2B8A57",
+     "jiang": "河魁",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": true,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "日",
+       "label": "日宫"
+      }
+     ],
+     "row": 3,
+     "col": 1
+    },
+    {
+     "dzIdx": 4,
+     "dz": "辰",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "登明",
+     "isSiZhong": false,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 2,
+     "col": 1
+    },
+    {
+     "dzIdx": 5,
+     "dz": "巳",
+     "wx": "火",
+     "wxColor": "#C9382B",
+     "jiang": "神后",
+     "isSiZhong": false,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 1
+    },
+    {
+     "dzIdx": 6,
+     "dz": "午",
+     "wx": "火",
+     "wxColor": "#C9382B",
+     "jiang": "大吉",
+     "isSiZhong": true,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": true,
+     "marks": [],
+     "row": 1,
+     "col": 2
+    },
+    {
+     "dzIdx": 7,
+     "dz": "未",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 3
+    },
+    {
+     "dzIdx": 8,
+     "dz": "申",
+     "wx": "金",
+     "wxColor": "#B8860B",
+     "jiang": "",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 4
+    },
+    {
+     "dzIdx": 9,
+     "dz": "酉",
+     "wx": "金",
+     "wxColor": "#B8860B",
+     "jiang": "天罡",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": true,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "罡",
+       "label": "起罡"
+      }
+     ],
+     "row": 2,
+     "col": 4
+    },
+    {
+     "dzIdx": 10,
+     "dz": "戌",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "太乙",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": true,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "时",
+       "label": "时宫"
+      }
+     ],
+     "row": 3,
+     "col": 4
+    },
+    {
+     "dzIdx": 11,
+     "dz": "亥",
+     "wx": "水",
+     "wxColor": "#2E6FA8",
+     "jiang": "胜光",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 4
+    }
+   ],
+   "jiangNumMap": {
+    "天罡": "01",
+    "太乙": "02",
+    "胜光": "03",
+    "小吉": "04",
+    "传送": "05",
+    "从魁": "06",
+    "河魁": "07",
+    "登明": "08",
+    "神后": "09",
+    "大吉": "10"
+   }
+  }
+ },
+ {
+  "date": "2026-11-20",
+  "time": "04:30",
+  "pan": {
+   "solarText": "2026-11-20 04:30",
+   "solarDate": "2026-11-20",
+   "timeStr": "04:30",
+   "lunarText": "丙午年 十月十二 · 寅时",
+   "lunarMonth": 10,
+   "isLeapMonth": false,
+   "lunarMonthName": "十月",
+   "lunarDay": 12,
+   "lunarDayCn": "十二",
+   "hourDz": "寅",
+   "yearGanZhi": "丙午",
+   "dayGanZhi": "戊戌",
+   "timeGanZhi": "甲寅",
+   "monthStartDz": "寅",
+   "monthStartDzIdx": 2,
+   "dayDz": "丑",
+   "dayDzIdx": 1,
+   "hourGongDz": "卯",
+   "hourGongDzIdx": 3,
+   "gangDz": "寅",
+   "gangDzIdx": 2,
+   "dengMingDz": "酉",
+   "dengMingDzIdx": 9,
+   "dengMingZhen": true,
+   "shenHouDz": "戌",
+   "shenHouDzIdx": 10,
+   "shenHouZhen": false,
+   "daJiDz": "亥",
+   "daJiDzIdx": 11,
+   "daJiZhen": false,
+   "typeKey": "meng",
+   "typeLabel": "天罡加孟",
+   "shortLabel": "加孟",
+   "gua": {
+    "key": "meng",
+    "label": "孟",
+    "title": "天罡加孟",
+    "guaName": "登明孟卦",
+    "jiang": "登明",
+    "jiangOrder": 8,
+    "wx": "木",
+    "sanhe": "亥卯未",
+    "yingQiNum": "一五七",
+    "yingQiText": "求财一、五、七日应",
+    "shengXiao": "寅申巳亥",
+    "jueTitle": "登明第八将总诀",
+    "juePoem": [
+     "遇八占官词进身，文书谋望主光荣",
+     "行人未至应无恙，病者虚惊次太平",
+     "家宅安宁财利少，经营未定后还成",
+     "南方失物宜寻觅，若问婚姻说不成"
+    ]
+   },
+   "jiangOrder": [
+    {
+     "name": "天罡",
+     "dz": "寅",
+     "benGong": "辰",
+     "order": 1
+    },
+    {
+     "name": "太乙",
+     "dz": "卯",
+     "benGong": "巳",
+     "order": 2
+    },
+    {
+     "name": "胜光",
+     "dz": "辰",
+     "benGong": "午",
+     "order": 3
+    },
+    {
+     "name": "小吉",
+     "dz": "巳",
+     "benGong": "未",
+     "order": 4
+    },
+    {
+     "name": "传送",
+     "dz": "午",
+     "benGong": "申",
+     "order": 5
+    },
+    {
+     "name": "从魁",
+     "dz": "未",
+     "benGong": "酉",
+     "order": 6
+    },
+    {
+     "name": "河魁",
+     "dz": "申",
+     "benGong": "戌",
+     "order": 7
+    },
+    {
+     "name": "登明",
+     "dz": "酉",
+     "benGong": "亥",
+     "order": 8
+    },
+    {
+     "name": "神后",
+     "dz": "戌",
+     "benGong": "子",
+     "order": 9
+    },
+    {
+     "name": "大吉",
+     "dz": "亥",
+     "benGong": "丑",
+     "order": 10
+    }
+   ],
+   "dayXunKong": "辰巳",
+   "timeXunKong": "子丑",
+   "kongHits": [],
+   "palaceCells": [
+    {
+     "dzIdx": 0,
+     "dz": "子",
+     "wx": "水",
+     "wxColor": "#2E6FA8",
+     "jiang": "",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 3
+    },
+    {
+     "dzIdx": 1,
+     "dz": "丑",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": true,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "日",
+       "label": "日宫"
+      }
+     ],
+     "row": 4,
+     "col": 2
+    },
+    {
+     "dzIdx": 2,
+     "dz": "寅",
+     "wx": "木",
+     "wxColor": "#2B8A57",
+     "jiang": "天罡",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": true,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": true,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "月",
+       "label": "初一"
+      },
+      {
+       "k": "罡",
+       "label": "起罡"
+      }
+     ],
+     "row": 4,
+     "col": 1
+    },
+    {
+     "dzIdx": 3,
+     "dz": "卯",
+     "wx": "木",
+     "wxColor": "#2B8A57",
+     "jiang": "太乙",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": true,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "时",
+       "label": "时宫"
+      }
+     ],
+     "row": 3,
+     "col": 1
+    },
+    {
+     "dzIdx": 4,
+     "dz": "辰",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "胜光",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 2,
+     "col": 1
+    },
+    {
+     "dzIdx": 5,
+     "dz": "巳",
+     "wx": "火",
+     "wxColor": "#C9382B",
+     "jiang": "小吉",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 1
+    },
+    {
+     "dzIdx": 6,
+     "dz": "午",
+     "wx": "火",
+     "wxColor": "#C9382B",
+     "jiang": "传送",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 2
+    },
+    {
+     "dzIdx": 7,
+     "dz": "未",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "从魁",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 3
+    },
+    {
+     "dzIdx": 8,
+     "dz": "申",
+     "wx": "金",
+     "wxColor": "#B8860B",
+     "jiang": "河魁",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 4
+    },
+    {
+     "dzIdx": 9,
+     "dz": "酉",
+     "wx": "金",
+     "wxColor": "#B8860B",
+     "jiang": "登明",
+     "isSiZhong": true,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": true,
+     "marks": [],
+     "row": 2,
+     "col": 4
+    },
+    {
+     "dzIdx": 10,
+     "dz": "戌",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "神后",
+     "isSiZhong": false,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 3,
+     "col": 4
+    },
+    {
+     "dzIdx": 11,
+     "dz": "亥",
+     "wx": "水",
+     "wxColor": "#2E6FA8",
+     "jiang": "大吉",
+     "isSiZhong": false,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 4
+    }
+   ],
+   "jiangNumMap": {
+    "天罡": "01",
+    "太乙": "02",
+    "胜光": "03",
+    "小吉": "04",
+    "传送": "05",
+    "从魁": "06",
+    "河魁": "07",
+    "登明": "08",
+    "神后": "09",
+    "大吉": "10"
+   }
+  }
+ }
+]
