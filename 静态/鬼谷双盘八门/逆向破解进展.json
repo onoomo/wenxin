@@ -1,0 +1,23 @@
+{
+  "说明": "鬼谷双盘八门 排盘算法逆向进展（2027-01-02，本轮 4 次请求，累计 6 样本）。",
+  "接口": "GET /guigushuangpanbamen/index?date=&time=&type=&sex=",
+  "返回结构": "bazi/yinyang(阳遁阴遁)/gender/zhishi(值使宫)/kongwang(空亡)/yima(驿马)/xunshou(旬首)/grid(洛书九宫3×3: shen八神+houDoor地盘门+xianDoor天盘门+changsheng长生)/calculations(算法中间量)/directions(顺逆)",
+  "已破解(6/6样本验证)": {
+    "shenSum": "Σ四柱天干序数（甲1…癸10）。丙午庚子辛巳壬辰=3+7+8+9=27 ✓ 等全部 6 样本吻合",
+    "total": "total = zhishiSum + shenSum",
+    "zhishi(值使宫)": "zhishiSum mod 9 → 洛书宫号（1坎2坤3震4巽5中6乾7兑8艮9离）；中五宫按性别寄宫：男寄坤、女寄艮（同八字男女对照验证：男→坤宫、女→艮宫，zhishiMod9 同为 5）",
+    "mod9/mod8/shenMod8": "分别为 total mod 9、total mod 8、shenSum mod 8",
+    "xunshou/kongwang": "按时柱定旬首与旬空（壬辰→甲申旬空午未；壬午→甲戌旬空申酉；甲辰→甲辰旬空寅卯）",
+    "yima(驿马)": "按时支三合局取驿马（辰→申子辰马在寅；午→寅午戌马在申）",
+    "yinyang": "按节气（夏至后阴遁、冬至后阳遁；冬月廿五→阴遁、五月初一→阳遁）",
+    "grid布局": "洛书九宫（4,9,2 / 3,5,7 / 8,1,6），五宫空置（shen/doors/changsheng 为空串）",
+    "directions": "doorDirection/shenDirection 有顺逆两种（S1 逆时针/逆排，2027-01-03 与 2027-02-02 为顺时针/顺排），顺逆判据待定位（疑似与阴阳遁或性别+节气相关）"
+  },
+  "未破解": {
+    "zhishiSum": "值使基数（23/24/24/31/22 五个观测值），已排除天干序数和、地支序数和、河洛干支数和、农历月日和，公式待定位",
+    "八门排布": "houDoor/xianDoor 在洛书环上的轮转起点与门序、八神排布起点、changsheng 十二长生 per 宫的取法",
+    "值符/八神环": "shen 八神（值符腾蛇太阴六合白虎玄武九地九天）的排布规则"
+  },
+  "性质": "calculations 字段直接暴露中间量，破解难度低于神易数；剩余工作集中在 zhishiSum 公式与门/神排布轮转",
+  "本轮流量": "4 次请求"
+}

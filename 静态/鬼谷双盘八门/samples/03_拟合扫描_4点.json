@@ -1,0 +1,102 @@
+[
+ {
+  "date": "2027-01-02",
+  "time": "09:00",
+  "sex": "男",
+  "bazi": "丙午庚子辛巳癸巳",
+  "yinyang": "阴遁",
+  "zhishi": "后天乾宫",
+  "xunshou": "甲申",
+  "yima": "亥",
+  "kongwang": "午未空",
+  "calc": {
+   "zhishiSum": 24,
+   "zhishiMod9": 6,
+   "total": 52,
+   "mod9": 7,
+   "mod8": 4,
+   "shenSum": 28,
+   "shenMod8": 4
+  },
+  "dirs": {
+   "doorDirection": "逆时针",
+   "shenDirection": "逆排"
+  },
+  "lunar": "二〇二六年冬月廿五"
+ },
+ {
+  "date": "2027-01-03",
+  "time": "08:30",
+  "sex": "男",
+  "bazi": "丙午庚子壬午甲辰",
+  "yinyang": "阴遁",
+  "zhishi": "后天乾宫",
+  "xunshou": "甲辰",
+  "yima": "寅",
+  "kongwang": "寅卯空",
+  "calc": {
+   "zhishiSum": 24,
+   "zhishiMod9": 6,
+   "total": 44,
+   "mod9": 8,
+   "mod8": 4,
+   "shenSum": 20,
+   "shenMod8": 4
+  },
+  "dirs": {
+   "doorDirection": "顺时针",
+   "shenDirection": "顺排"
+  },
+  "lunar": "二〇二六年冬月廿六"
+ },
+ {
+  "date": "2027-02-02",
+  "time": "08:30",
+  "sex": "男",
+  "bazi": "丙午辛丑壬子甲辰",
+  "yinyang": "阴遁",
+  "zhishi": "后天巽宫",
+  "xunshou": "甲辰",
+  "yima": "寅",
+  "kongwang": "寅卯空",
+  "calc": {
+   "zhishiSum": 31,
+   "zhishiMod9": 4,
+   "total": 52,
+   "mod9": 7,
+   "mod8": 4,
+   "shenSum": 21,
+   "shenMod8": 5
+  },
+  "dirs": {
+   "doorDirection": "顺时针",
+   "shenDirection": "顺排"
+  },
+  "lunar": "二〇二六年腊月廿六"
+ },
+ {
+  "date": "2027-01-02",
+  "time": "08:30",
+  "sex": "女",
+  "bazi": "丙午庚子辛巳壬辰",
+  "yinyang": "阴遁",
+  "zhishi": "后天艮宫",
+  "xunshou": "甲申",
+  "yima": "寅",
+  "kongwang": "午未空",
+  "calc": {
+   "zhishiSum": 23,
+   "zhishiMod9": 5,
+   "total": 50,
+   "mod9": 5,
+   "mod8": 2,
+   "shenSum": 27,
+   "shenMod8": 3
+  },
+  "dirs": {
+   "doorDirection": "逆时针",
+   "shenDirection": "逆排"
+  },
+  "lunar": "二〇二六年冬月廿五"
+ }
+]
