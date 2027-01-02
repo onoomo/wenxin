@@ -1,5 +1,15 @@
 # 第二档卡片归档（原版反编译 · 2027-01-02）
 
+> ## 📌 完整度标记（2027-01-02 收口）
+>
+> | 状态 | 卡片 | 说明 |
+> |---|---|---|
+> | ✅ **完整**（数据齐备且全样本验证） | **五兆卜法、小金口、时空神断、冲天妙数、八神法、指禽** | 静态表/公式已全量提取并交叉验证（详见 `10_静态表_*.json` 与各卡 `samples/README_抓取说明.md`） |
+> | ✅ **完整**（问心处已有离线引擎） | **戚都翁、金口诀** | 引擎逐字段验证过，本目录样本仅作盘面对照 |
+> | 🔶 **部分** | 天罡掌 | 86 门诗诀/十二将/目录月韵 100% 入表；仅「时罡加将」盘算法待按原版 `pan` 字段重写 |
+> | 🔶 **部分** | 清华简筮法、乾坤四象占、宿曜道 | 界面资料完整；断语/星宿历表未抓齐或算法待重写 |
+> | ❌ **仅界面** | 神易数、一掌经、鬼谷神算掌、范围数、气孕数、鬼谷双盘八门 | 输出随日期连续变化，抓表不可行，需重写引擎 |
+
 来源：易学工具 2.0.1 APK（DCloud/uni-app `__UNI__F316A0E`），作者授权反编译（原包 `AUTHORIZ.txt`）。
 
 本目录收录**服务端查表出结果、但输出空间有限**的 18 张卡片：页面壳、逻辑、视图 render、scoped 样式、专属样式规则、原版图片资源，全部已解码 `\uXXXX`。
@@ -8,21 +18,21 @@
 
 | 卡片 | 排盘接口 | 关键参数 | 维度规模 | 离线结论 |
 |---|---|---|---|---|
-| [五兆卜法](README_五兆卜法.md) | `/5zhao/index` | date,time,type,zhao,huo,mu,tu,jin,shui,shiGan6Shen | 五兆×12 时辰×干支 | ✅ **最适合首抓**（无日期依赖） |
-| [八神法](README_八神法.md) | `/bashen/index` | date,time,type,jieQi,gan,zhi | 干支 60×节气 24 | ✅ 可枚举 |
-| [乾坤四象占](README_乾坤四象占.md) | `/qiankunsixiangzhan/index` | date,time,type,sex | 卦对 64×增一卦 | ✅ 卦象规则可重写 |
-| [清华简筮法](README_清华简筮法.md) | `/qinghuajian/index2`（回退 `/index`） | date,time,type,liFaType(+a/b/c/d) | 卦象组合 | ⚠️ 象辞已部分内嵌 |
-| [鬼谷神算掌](README_鬼谷神算掌.md) | `/yinyangxiaoxi/index` | date,time,sex,type | 日期×性别×盘式 | ⚠️ 需先探结构 |
-| [气孕数](README_气孕数.md) | `/qiyunshu/index` | date,time,sex,type | 大运/流年随日期变 | ⚠️ 抓固定命宫部分 |
-| [冲天妙数](README_冲天妙数.md) | `/chongtianmiaoshu/index` + `/shenyishu/index` | date,time,sex,type | 报数×性别 | ⚠️ 同神易数体系 |
-| [范围数](README_范围数.md) | `/fanweishu/index` | date,time,type(,dayun) | 报数×范围 | ⚠️ 有限，可抓 |
-| [神易数](README_神易数.md) | `/shenyishu/index` | date,time,type,year | 报数×类型 | ⚠️ 与一掌经共用 |
-| [一掌经](README_一掌经.md) | `/shenyishu/index` | date,time,type,year | 同神易数 | ⚠️ 共用服务 |
-| [小金口](README_小金口.md) | `/xiaojinkou/index` | date,time,type,num | 报数×四柱 | ❌ 需重写引擎 |
-| [时空神断](README_时空神断.md) | `/xiaomeihua/index` | date,time,type,num | 报数×日期 | ❌ 梅花算法可重写 |
-| [指禽](README_指禽.md) | `/zhiqin/index` | year,month,day,hour,minutes,type | 时刻型 | ❌ 象辞换公开语料 |
-| [宿曜道](README_宿曜道.md) | `/suyaodao/index` + `/suyaodao/yueClick` | date,time / 月份 | 宿度历表 | ❌ 需另抓月宿表 |
-| [鬼谷双盘八门](README_鬼谷双盘八门.md) | `/guigushuangpanbamen/index` | date,time,type,sex | 整盘随时辰变 | ❌ 重写引擎 |
+| [五兆卜法](README_五兆卜法.md) | `/5zhao/index` | date,time,type,zhao,huo,mu,tu,jin,shui,shiGan6Shen | 五兆×12 时辰×干支 | ✅ **完整**：六亲矩阵 5×5 + 象转表已全量提取（与标准公式 25/25 一致） |
+| [八神法](README_八神法.md) | `/bashen/index` | date,time,type,jieQi,gan,zhi | 干支 60×节气 24 | ✅ **完整**：主/客宫 60 时柱表 + 旺衰 25 格 + 葬 120 格 + 关系吉凶 25 格（612 样本 3672 字段全中） |
+| [乾坤四象占](README_乾坤四象占.md) | `/qiankunsixiangzhan/index` | date,time,type,sex | 卦对 64×增一卦 | 🔶 部分：起卦公式可重写，天神旬空表待抓 |
+| [清华简筮法](README_清华简筮法.md) | `/qinghuajian/index`（`index2` 已 404） | date,time,type,liFaType(+a/b/c/d) | 卦象组合 | 🔶 部分：象辞部分内嵌，算法待重写 |
+| [鬼谷神算掌](README_鬼谷神算掌.md) | `/yinyangxiaoxi/index` | date,time,sex,type | 日期×性别×盘式 | ❌ 仅界面：12 宫盘随日期连续变化，需重写引擎 |
+| [气孕数](README_气孕数.md) | `/qiyunshu/index` | date,time,sex,type | 大运/流年随日期变 | ❌ 仅界面：需重写引擎 |
+| [冲天妙数](README_冲天妙数.md) | `/chongtianmiaoshu/index` | date,time,sex,type | 报数×性别 | ✅ **完整**：干支分值 60/60 + 总分断语 67/67（真实历法可达全集，81/81 复算一致） |
+| [范围数](README_范围数.md) | `/fanweishu/index` | date,time,type(,dayun) | 报数×范围 | ❌ 仅界面：需重写引擎 |
+| [神易数](README_神易数.md) | `/shenyishu/index` | date,time,type,year | 报数×类型 | ❌ 仅界面：需重写引擎 |
+| [一掌经](README_一掌经.md) | `/shenyishu/index` | date,time,type,year | 同神易数 | ❌ 仅界面：需重写引擎 |
+| [小金口](README_小金口.md) | `/xiaojinkou/index` | date,time,type,num | 报数×四柱 | ✅ **完整**：num→报数表 9/9 已抓（同数换日期一致） |
+| [时空神断](README_时空神断.md) | `/xiaomeihua/index` | date,time,type,num | 报数×日期 | ✅ **完整**：num→八卦表 9/9 已抓（同数换日期一致） |
+| [指禽](README_指禽.md) | `/zhiqin/index` | year,month,day,hour,minutes,type | 时刻型 | ✅ **完整**：日禽=(公历日序+18) mod 28 公式 + 禄表（450 字段全中） |
+| [宿曜道](README_宿曜道.md) | `/suyaodao/index` + `/suyaodao/yueClick` | date,time / 月份 | 宿度历表 | 🔶 部分：12 门固定已得，星宿历表需另抓 |
+| [鬼谷双盘八门](README_鬼谷双盘八门.md) | `/guigushuangpanbamen/index` | date,time,type,sex | 整盘随时辰变 | ❌ 仅界面：需重写引擎 |
 | [天罡掌](README_天罡掌.md) | `/tiangangzhang/index` | date,time | 盘+诗赋目录 | ❌ 诗赋可整包抓 |
 | [戚都翁](README_戚都翁.md) | `/qiduweng/index` + `/applet/bazi` + `/ai` | date,time,type,currentTi,currentYong | — | ✅ **问心处已有离线引擎**，本目录用于界面对照 |
 | [金口诀](README_金口诀.md) | `/jinkoujue/index` | date,time,type,sex,yueJiangNum,diFenNum | — | ✅ **问心处已有离线引擎**，本目录用于界面对照 |
