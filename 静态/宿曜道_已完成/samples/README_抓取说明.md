@@ -13,7 +13,7 @@ shiermenRes 12 门固定；mingxiuRes/qizhengRes/liuNianYears 随日期变
 
 ## 离线结论
 
-⚠️ 星宿历表需另抓（配合 yueClick）
+✅ **完整**：月宿索引表 12 月 + 闰月规则已破解（1619 月初一 + 38 月内全中），见 `../10_静态表_月宿索引表.json`
 
 ## 备注
 
