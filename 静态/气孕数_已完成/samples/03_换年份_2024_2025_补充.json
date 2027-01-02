@@ -1,0 +1,74 @@
+[
+ {
+  "date": "2025-06-15",
+  "bazi": "乙巳壬午乙卯壬午",
+  "yuan": 2929,
+  "ying": 6747,
+  "palaceValues": [
+   1,
+   9,
+   7,
+   6,
+   1,
+   9,
+   6,
+   3
+  ],
+  "baseFourPositions": [
+   2,
+   4,
+   0,
+   9
+  ],
+  "minggong": {
+   "name": "己",
+   "index": 1,
+   "value": 9
+  },
+  "dayun0": {
+   "palace": "己",
+   "value": 9,
+   "wuxing": "金",
+   "start": 1,
+   "end": 2
+  },
+  "dayunLen": 13,
+  "lunar": "二〇二五年五月二十"
+ },
+ {
+  "date": "2024-06-15",
+  "bazi": "甲辰庚午庚戌壬午",
+  "yuan": 1779,
+  "ying": 5717,
+  "palaceValues": [
+   1,
+   0,
+   1,
+   7,
+   0,
+   5,
+   4,
+   3
+  ],
+  "baseFourPositions": [
+   1,
+   8,
+   5,
+   7
+  ],
+  "minggong": {
+   "name": "乳",
+   "index": 4,
+   "value": 0
+  },
+  "dayun0": {
+   "palace": "乳",
+   "value": 0,
+   "wuxing": "土",
+   "start": 1,
+   "end": 5
+  },
+  "dayunLen": 13,
+  "lunar": "二〇二四年五月初十"
+ }
+]
