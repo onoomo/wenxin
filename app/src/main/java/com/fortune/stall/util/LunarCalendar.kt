@@ -176,6 +176,26 @@ object LunarCalendar {
         return head + "十" + (if (one > 0) CN_DIGIT[one] else "")
     }
 
+    /** 农历年月日 → 公历日期（1900-2100），无此日期返回 null */
+    fun lunarToSolar(lunarYear: Int, lunarMonth: Int, lunarDay: Int, isLeap: Boolean = false): LocalDate? {
+        if (lunarYear !in 1900..2100 || lunarMonth !in 1..12) return null
+        val leap = leapMonth(lunarYear)
+        if (isLeap && leap != lunarMonth) return null
+        val maxDay = if (isLeap) leapDays(lunarYear) else monthDays(lunarYear, lunarMonth)
+        if (lunarDay !in 1..maxDay) return null
+        var offset = 0
+        for (y in 1900 until lunarYear) offset += yearDays(y)
+        var m = 1
+        while (m < lunarMonth) {
+            offset += monthDays(lunarYear, m)
+            if (leap > 0 && m == leap) offset += leapDays(lunarYear)
+            m++
+        }
+        if (isLeap) offset += monthDays(lunarYear, lunarMonth)
+        offset += lunarDay - 1
+        return LocalDate.of(1900, 1, 31).plusDays(offset.toLong())
+    }
+
     /** 小时 → 时辰地支 */
     fun hourToZhi(hour: Int): String = DIZHI[((hour + 1) / 2) % 12]
 

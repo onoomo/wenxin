@@ -217,7 +217,6 @@ private fun SettingCard(
     }
 }
 
-/** 设置页右上角快捷胶囊：金色图标 + 文字，active 高亮描边 */
 /** 卡片尾部右箭头 */
 @Composable
 private fun CardArrow() {
@@ -226,3 +225,20 @@ private fun CardArrow() {
 
 /** 卡片尾部小开关 */
 @Composable
+private fun SmallSwitch(checked: Boolean, onChecked: (Boolean) -> Unit) {
+    Box(
+        Modifier.size(52.dp, 32.dp)
+            .scale(0.82f)
+            .clip(RoundedCornerShape(16.dp))
+            .background(if (checked) AppColors.Lantern else AppColors.Shop2)
+            .clickable { onChecked(!checked) }
+    ) {
+        Box(
+            Modifier.size(24.dp)
+                .align(if (checked) Alignment.CenterEnd else Alignment.CenterStart)
+                .padding(4.dp)
+                .clip(androidx.compose.foundation.shape.CircleShape)
+                .background(if (checked) AppColors.Ink else AppColors.Muted)
+        )
+    }
+}

@@ -34,6 +34,8 @@ import com.fortune.stall.ui.screen.QiduwengCastScreen
 import com.fortune.stall.ui.screen.QianxuScreen
 import com.fortune.stall.ui.screen.SiPanXiaoLiuRenScreen
 import com.fortune.stall.ui.screen.WuXingZhanScreen
+import com.fortune.stall.ui.screen.XiaoQiMenScreen
+import com.fortune.stall.ui.screen.GuiZangYiScreen
 import com.fortune.stall.ui.screen.SettingsScreen
 import com.fortune.stall.ui.components.Backdrop
 import com.fortune.stall.ui.theme.FortuneTheme
@@ -72,7 +74,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, JIANG_ADV, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, QIDUWENG, JINKOUJUE, QIANXU, ARCHIVE, LEDGER, FAVORITES, SETTINGS, AI_CHAT }
+private enum class Route { HOME, LINEAGE, CAST, CAST_RESULT, JIANG, JIANG_ADV, DAOJIA_LIUREN, SIPAN_LIUREN, WUXINGZHAN, QIDUWENG, JINKOUJUE, QIANXU, XIAOQIMEN, GUIZANGYI, ARCHIVE, LEDGER, FAVORITES, SETTINGS, AI_CHAT }
 
 @Composable
 private fun AppNavigation(
@@ -112,6 +114,8 @@ private fun AppNavigation(
             "qiduweng" -> go(Route.QIDUWENG)
             "jinkoujue" -> go(Route.JINKOUJUE)
             "qianxu" -> go(Route.QIANXU)
+            "xiaoqimen" -> go(Route.XIAOQIMEN)
+            "guizangyi" -> go(Route.GUIZANGYI)
             else -> Unit
         }
     }
@@ -125,6 +129,8 @@ private fun AppNavigation(
     val sheetRoutes = setOf(
         Route.QIDUWENG,
         Route.JINKOUJUE,
+        Route.XIAOQIMEN,
+        Route.GUIZANGYI,
     )
     Box(Modifier.fillMaxSize()) {
     if (route in sheetRoutes) {
@@ -169,6 +175,8 @@ private fun AppNavigation(
         Route.QIDUWENG -> QiduwengCastScreen(db = db, onBack = { back() })
         Route.JINKOUJUE -> JinkoujueCastScreen(db = db, onBack = { back() })
         Route.QIANXU -> QianxuScreen(db = db, onBack = { back() })
+        Route.XIAOQIMEN -> XiaoQiMenScreen(db = db, onBack = { back() })
+        Route.GUIZANGYI -> GuiZangYiScreen(db = db, onBack = { back() })
         Route.CAST -> CastScreen(
             methodKey = castMethod, lineageName = lineageName, db = db, onBack = { back() },
             onResult = { out -> castResult = out; go(Route.CAST_RESULT) }
