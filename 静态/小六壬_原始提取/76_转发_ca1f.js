@@ -1,0 +1,1 @@
+ca1f:function(t,s,e){"use strict";var a=e("47a9");Object.defineProperty(s,"__esModule",{value:!0}),s.default=void 0;var i=a(e("ad5e")),n={top:"top",bottom:"bottom",center:"center",message:"top",dialog:"center",share:"bottom"},r={data:function(){return{config:n}},mixins:[i.default]};s.default=r}

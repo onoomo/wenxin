@@ -1,0 +1,1 @@
+"223e":function(t,s,e){var a=e("e531"),i=a&&a.versionName?String(a.versionName):"1.0.0";t.exports={getAppVersion:function(){try{if("undefined"!==typeof plus&&plus.runtime&&plus.runtime.version)return String(plus.runtime.version)}catch(t){}return i}}}
