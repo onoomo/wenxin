@@ -30,7 +30,7 @@
 | [鬼谷神算掌](README_鬼谷神算掌.md) | `/yinyangxiaoxi/index` | date,time,sex,type | 日期×性别×盘式 | ❌ 仅界面：12 宫盘随日期连续变化，需重写引擎 |
 | [气孕数](README_气孕数.md) | `/qiyunshu/index` | date,time,sex,type | 大运/流年随日期变 | ✅ 完整：《涤器遗诀》引擎全字段破解（288 项全中） |
 | [冲天妙数](README_冲天妙数.md) | `/chongtianmiaoshu/index` | date,time,sex,type | 报数×性别 | ✅ **完整**：干支分值 60/60 + 总分断语 67/67（真实历法可达全集，81/81 复算一致） |
-| [范围数](README_范围数.md) | `/fanweishu/index` | date,time,type(,dayun) | 报数×范围 | ❌ 仅界面：需重写引擎 |
+| [范围数](README_范围数.md) | `/fanweishu/index` | date,time,type(,dayun) | 报数×范围 | 🔶 核心公式破解：先天/后天/元数/大运数 14样本全中，中末限待续（`逆向破解进展.json`） |
 | [神易数](README_神易数.md) | `/shenyishu/index` | date,time,type,year | 报数×类型 | ❌ 仅界面：需重写引擎 |
 | [一掌经](README_一掌经.md) | `/shenyishu/index` | date,time,type,year | 同神易数 | ❌ 仅界面：需重写引擎 |
 | [小金口](README_小金口.md) | `/xiaojinkou/index` | date,time,type,num | 报数×四柱 | ✅ **完整**：num→报数表 9/9 已抓（同数换日期一致） |
