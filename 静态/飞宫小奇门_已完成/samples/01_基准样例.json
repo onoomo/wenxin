@@ -1,0 +1,77 @@
+{
+ "2027-01-02 08": {
+  "input": {
+   "date": "2027-01-02",
+   "time": "08",
+   "type": "0",
+   "Pyear": 2027
+  },
+  "state": {
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "wuxing": "火火 金水 金火 水土",
+   "shengxiao": "马",
+   "shishen": "正官 劫财 日主 伤官",
+   "week": "六",
+   "yearNum": "丁未",
+   "year": "丙午",
+   "month": "庚子",
+   "day": "辛巳",
+   "hour": "壬辰",
+   "xunkongDayText": "申酉空",
+   "xunkongYearText": "寅卯空",
+   "pic": "/static/pages/xq/5.png"
+  }
+ },
+ "2026-06-15 12": {
+  "input": {
+   "date": "2026-06-15",
+   "time": "12",
+   "type": "0",
+   "Pyear": 2026
+  },
+  "state": {
+   "lunarDate": "二〇二六年五月初一",
+   "solarDate": "2026-06-15",
+   "bazi": "丙午 甲午 庚申 壬午",
+   "wuxing": "火火 木火 金金 水火",
+   "shengxiao": "马",
+   "shishen": "七杀 偏财 日主 食神",
+   "week": "一",
+   "yearNum": "丙午",
+   "year": "丙午",
+   "month": "甲午",
+   "day": "庚申",
+   "hour": "壬午",
+   "xunkongDayText": "子丑空",
+   "xunkongYearText": "寅卯空",
+   "pic": "/static/pages/xq/7.png"
+  }
+ },
+ "2027-03-05 19": {
+  "input": {
+   "date": "2027-03-05",
+   "time": "19",
+   "type": "0",
+   "Pyear": 2027
+  },
+  "state": {
+   "lunarDate": "二〇二七年正月廿八",
+   "solarDate": "2027-03-05",
+   "bazi": "丁未 壬寅 癸未 壬戌",
+   "wuxing": "火土 水木 水土 水土",
+   "shengxiao": "羊",
+   "shishen": "偏财 劫财 日主 劫财",
+   "week": "五",
+   "yearNum": "丁未",
+   "year": "丁未",
+   "month": "壬寅",
+   "day": "癸未",
+   "hour": "壬戌",
+   "xunkongDayText": "申酉空",
+   "xunkongYearText": "寅卯空",
+   "pic": "/static/pages/xq/11.png"
+  }
+ }
+}
