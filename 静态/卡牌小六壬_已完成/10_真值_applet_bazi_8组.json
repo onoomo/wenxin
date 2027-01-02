@@ -1,0 +1,338 @@
+{
+ "2027-01-02 08:30": {
+  "bazi": "丙午 庚子 辛巳 壬辰",
+  "lunarDate": "二〇二六年冬月廿五",
+  "solarDate": "2027-01-02",
+  "lunarToNum": "2026-11-25",
+  "xunkong": "申酉",
+  "yearXunKong": "寅卯",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  }
+ },
+ "2026-06-15 12:00": {
+  "bazi": "丙午 甲午 庚申 壬午",
+  "lunarDate": "二〇二六年五月初一",
+  "solarDate": "2026-06-15",
+  "lunarToNum": "2026-5-1",
+  "xunkong": "子丑",
+  "yearXunKong": "寅卯",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "沙中金",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "申",
+    "zhiColor": "yellow",
+    "naYin": "石榴木",
+    "xunkong": "子丑"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "杨柳木",
+    "xunkong": "申酉"
+   }
+  }
+ },
+ "2025-08-20 18:05": {
+  "bazi": "乙巳 甲申 辛酉 丁酉",
+  "lunarDate": "二〇二五年闰六月廿七",
+  "solarDate": "2025-08-20",
+  "lunarToNum": "2025--6-27",
+  "xunkong": "子丑",
+  "yearXunKong": "寅卯",
+  "baZiInfo": {
+   "year": {
+    "gan": "乙",
+    "ganColor": "green",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "覆灯火",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "申",
+    "zhiColor": "yellow",
+    "naYin": "泉中水",
+    "xunkong": "午未"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "酉",
+    "zhiColor": "yellow",
+    "naYin": "石榴木",
+    "xunkong": "子丑"
+   },
+   "time": {
+    "gan": "丁",
+    "ganColor": "red",
+    "zhi": "酉",
+    "zhiColor": "yellow",
+    "naYin": "山下火",
+    "xunkong": "辰巳"
+   }
+  }
+ },
+ "2026-11-23 23:10": {
+  "bazi": "丙午 己亥 壬寅 庚子",
+  "lunarDate": "二〇二六年十月十五",
+  "solarDate": "2026-11-23",
+  "lunarToNum": "2026-10-15",
+  "xunkong": "辰巳",
+  "yearXunKong": "寅卯",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "己",
+    "ganColor": "brown",
+    "zhi": "亥",
+    "zhiColor": "blue",
+    "naYin": "平地木",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "寅",
+    "zhiColor": "green",
+    "naYin": "金箔金",
+    "xunkong": "辰巳"
+   },
+   "time": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   }
+  }
+ },
+ "2026-12-31 23:59": {
+  "bazi": "丙午 庚子 庚辰 丙子",
+  "lunarDate": "二〇二六年冬月廿三",
+  "solarDate": "2026-12-31",
+  "lunarToNum": "2026-11-23",
+  "xunkong": "申酉",
+  "yearXunKong": "寅卯",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "涧下水",
+    "xunkong": "申酉"
+   }
+  }
+ },
+ "2027-02-19 09:00": {
+  "bazi": "丁未 壬寅 己巳 己巳",
+  "lunarDate": "二〇二七年正月十四",
+  "solarDate": "2027-02-19",
+  "lunarToNum": "2027-1-14",
+  "xunkong": "戌亥",
+  "yearXunKong": "寅卯",
+  "baZiInfo": {
+   "year": {
+    "gan": "丁",
+    "ganColor": "red",
+    "zhi": "未",
+    "zhiColor": "brown",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "寅",
+    "zhiColor": "green",
+    "naYin": "金箔金",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "己",
+    "ganColor": "brown",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "大林木",
+    "xunkong": "戌亥"
+   },
+   "time": {
+    "gan": "己",
+    "ganColor": "brown",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "大林木",
+    "xunkong": "戌亥"
+   }
+  }
+ },
+ "2026-09-20 03:40": {
+  "bazi": "丙午 丁酉 丁酉 壬寅",
+  "lunarDate": "二〇二六年八月初十",
+  "solarDate": "2026-09-20",
+  "lunarToNum": "2026-8-10",
+  "xunkong": "辰巳",
+  "yearXunKong": "寅卯",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "丁",
+    "ganColor": "red",
+    "zhi": "酉",
+    "zhiColor": "yellow",
+    "naYin": "山下火",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "丁",
+    "ganColor": "red",
+    "zhi": "酉",
+    "zhiColor": "yellow",
+    "naYin": "山下火",
+    "xunkong": "辰巳"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "寅",
+    "zhiColor": "green",
+    "naYin": "金箔金",
+    "xunkong": "辰巳"
+   }
+  }
+ },
+ "2024-06-06 11:55": {
+  "bazi": "甲辰 庚午 辛丑 甲午",
+  "lunarDate": "二〇二四年五月初一",
+  "solarDate": "2024-06-06",
+  "lunarToNum": "2024-5-1",
+  "xunkong": "辰巳",
+  "yearXunKong": "寅卯",
+  "baZiInfo": {
+   "year": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "覆灯火",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "路旁土",
+    "xunkong": "戌亥"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "丑",
+    "zhiColor": "brown",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "time": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "沙中金",
+    "xunkong": "辰巳"
+   }
+  }
+ }
+}
