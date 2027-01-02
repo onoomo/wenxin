@@ -1,0 +1,152 @@
+{
+ "2026-07-18 14:25": {
+  "baZi": "丙午 乙未 癸巳 己未",
+  "baZiArray": [
+   "丙午",
+   "乙未",
+   "癸巳",
+   "己未"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "乙未",
+    "score": 190
+   },
+   {
+    "ganZhi": "癸巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "己未",
+    "score": 280
+   }
+  ],
+  "totalScore": 920,
+  "closestScore": 920,
+  "explanation": "自有名声不虚传，幼年莫不似英贤。富贵穷通安于命，须学古人足心田。"
+ },
+ "2025-03-09 06:40": {
+  "baZi": "乙巳 己卯 丁丑 癸卯",
+  "baZiArray": [
+   "乙巳",
+   "己卯",
+   "丁丑",
+   "癸卯"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "乙巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "己卯",
+    "score": 150
+   },
+   {
+    "ganZhi": "丁丑",
+    "score": 150
+   },
+   {
+    "ganZhi": "癸卯",
+    "score": 180
+   }
+  ],
+  "totalScore": 650,
+  "closestScore": 650,
+  "explanation": "数中财禄有阴晴，难聚人间钞万同。努力持家不见盛，旁观讲论事无成。"
+ },
+ "2026-12-31 23:30": {
+  "baZi": "丙午 庚子 庚辰 丙子",
+  "baZiArray": [
+   "丙午",
+   "庚子",
+   "庚辰",
+   "丙子"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "庚子",
+    "score": 140
+   },
+   {
+    "ganZhi": "庚辰",
+    "score": 290
+   },
+   {
+    "ganZhi": "丙子",
+    "score": 220
+   }
+  ],
+  "totalScore": 930,
+  "closestScore": 930,
+  "explanation": "微官不就有安排， 爵禄荣显何挂怀。若至官显发达处，自有封号恩阙来。"
+ },
+ "2026-02-14 09:40": {
+  "baZi": "丙午 庚寅 己未 己巳",
+  "baZiArray": [
+   "丙午",
+   "庚寅",
+   "己未",
+   "己巳"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "庚寅",
+    "score": 140
+   },
+   {
+    "ganZhi": "己未",
+    "score": 280
+   },
+   {
+    "ganZhi": "己巳",
+    "score": 290
+   }
+  ],
+  "totalScore": 990,
+  "closestScore": 990,
+  "explanation": "数满精神显上方，大明称赞一朝纲。峥嵘富贵安邦子，便是大仙到画堂。"
+ },
+ "2025-06-10 04:20": {
+  "baZi": "乙巳 壬午 庚戌 戊寅",
+  "baZiArray": [
+   "乙巳",
+   "壬午",
+   "庚戌",
+   "戊寅"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "乙巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "壬午",
+    "score": 260
+   },
+   {
+    "ganZhi": "庚戌",
+    "score": 110
+   },
+   {
+    "ganZhi": "戊寅",
+    "score": 210
+   }
+  ],
+  "totalScore": 750,
+  "closestScore": 750,
+  "explanation": "人眷平安牛马全， 荣华运户不须言。清雅无虞康泰乐，自有经营自有钱。"
+ }
+}

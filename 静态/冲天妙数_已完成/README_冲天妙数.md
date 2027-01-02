@@ -39,3 +39,13 @@ GET /index/index?panType=...&token=
 ## 移植提示
 
 同神易数体系，注意与 `/shenyishu/index` 复用字段结构。
+
+
+## 离线引擎（2027-01-02 收口）
+
+`冲天妙数引擎_参考实现.py`：全离线复刻 /chongtianmiaoshu/index，输出与 data[0] 同构
+（baZi/baZiArray/scoreDetails/totalScore/closestScore/explanation）。
+
+- 验证：3 存量样例 + 5 组盲测（含 23 时跨日、卯时、子夜）全字段 0 差异；
+- 规则：四柱查 60 甲子分值表求和 → totalScore 查 67 档断语表，表外取最近档；
+  sex/type 不影响输出；历法块复用（23 时换日、立春精确年柱）。
