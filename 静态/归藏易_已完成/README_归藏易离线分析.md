@@ -65,3 +65,19 @@ GET https://etoolsapi.adniss.cn/guizangyi/index
 - 登录态（`/applet/softLogin` 取 token）下带全参请求返回 171 个真实字段、无 `X` 占位。
 - 同一 `num9=538672008` 下与 `samples/01_交叉验证_538672008_20260102.json` 逐字段比对：**卦/宫位类字段 0 差异**；仅 `baZiInfo.time.*`（时柱干支/纳音/旬空）不同——服务器时柱按请求时刻所在时辰重算，样本为另一时辰抓取。
 - `gzy_table90.json` 九宫表按 `num=宫序×10+num9位` 复算与实时 4 组 `num9` 全部一致。
+
+
+## 离线引擎（2027-01-02 收口）
+
+`归藏易引擎_参考实现.py`：全离线复刻 /guizangyi/index，输出与 data 同构
+（one..nine 查 90 宫表 + baZiInfo + branchYearWindow）。
+
+- 验证：4 组存量交叉验证样本（除时柱重建噪声外 0 差异）+ 12 组全字段盲测
+  （num9 离散、pageDown 0/±1、闰月、空亡宫、0 开头 num9）0 差异；
+- 本轮新拟合规则：
+  - branchYearWindow：window12[i] = {zhi: 太岁支+i, num: 起课公历年 + pageDown×12 + i}；
+    太岁支 = 起课农历年支；**basePair 恒为 {太岁支, 起课年}，不随 pageDown 平移**
+    （pageDown=0/1/−1 真值核实）；page=pageDown；
+  - lunarToNum 服务端格式怪癖：**闰月在月份前多一个 '-'**
+    （2025 闰六月廿一 → `2025--6-21`），非闰月为 `YYYY-M-D`；
+  - num=50（中宫空亡）表项无 symbol 键，palace=' '、zhi=[]。
