@@ -1,0 +1,614 @@
+{
+ "2027-01-02 08:30": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丙",
+     "zhi": "午",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "庚",
+     "zhi": "子",
+     "naYin": "壁上土"
+    },
+    "day": {
+     "gan": "辛",
+     "zhi": "巳",
+     "naYin": "白蜡金",
+     "xunkong": "申酉空"
+    },
+    "time": {
+     "gan": "壬",
+     "zhi": "辰",
+     "naYin": "长流水"
+    }
+   },
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "震",
+    "bashen": "玄",
+    "wuxing": "木",
+    "wangshuai": "相",
+    "wuxingColor": "green"
+   },
+   "ke": {
+    "gan28guaText": "兑",
+    "bashen": "蛇",
+    "wuxing": "金",
+    "wangshuai": "休",
+    "wuxingColor": "yellow"
+   },
+   "relationship": "客克主",
+   "jiXiong": "大凶",
+   "zhangsheng": "墓"
+  }
+ },
+ "2026-06-15 12:00": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丙",
+     "zhi": "午",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "甲",
+     "zhi": "午",
+     "naYin": "沙中金"
+    },
+    "day": {
+     "gan": "庚",
+     "zhi": "申",
+     "naYin": "石榴木",
+     "xunkong": "子丑空"
+    },
+    "time": {
+     "gan": "壬",
+     "zhi": "午",
+     "naYin": "杨柳木"
+    }
+   },
+   "lunarDate": "二〇二六年五月初一",
+   "solarDate": "2026-06-15",
+   "lunarToNum": "2026-5-1",
+   "dayXun": "甲寅",
+   "jieQi": "芒种"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "震",
+    "bashen": "玄",
+    "wuxing": "木",
+    "wangshuai": "休",
+    "wuxingColor": "green"
+   },
+   "ke": {
+    "gan28guaText": "坎",
+    "bashen": "贵",
+    "wuxing": "水",
+    "wangshuai": "囚",
+    "wuxingColor": "blue"
+   },
+   "relationship": "客生主",
+   "jiXiong": "大吉",
+   "zhangsheng": "沐浴"
+  }
+ },
+ "2027-01-05 22:10": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丙",
+     "zhi": "午",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "辛",
+     "zhi": "丑",
+     "naYin": "壁上土"
+    },
+    "day": {
+     "gan": "甲",
+     "zhi": "申",
+     "naYin": "泉中水",
+     "xunkong": "午未空"
+    },
+    "time": {
+     "gan": "乙",
+     "zhi": "亥",
+     "naYin": "山头火"
+    }
+   },
+   "lunarDate": "二〇二六年冬月廿八",
+   "solarDate": "2027-01-05",
+   "lunarToNum": "2026-11-28",
+   "dayXun": "甲申",
+   "jieQi": "小寒"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "巽",
+    "bashen": "龙",
+    "wuxing": "木",
+    "wangshuai": "囚",
+    "wuxingColor": "green"
+   },
+   "ke": {
+    "gan28guaText": "坤",
+    "bashen": "雀",
+    "wuxing": "土",
+    "wangshuai": "旺",
+    "wuxingColor": "brown"
+   },
+   "relationship": "主克客",
+   "jiXiong": "小吉",
+   "zhangsheng": "长生"
+  }
+ },
+ "2027-01-20 18:30": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丙",
+     "zhi": "午",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "辛",
+     "zhi": "丑",
+     "naYin": "壁上土"
+    },
+    "day": {
+     "gan": "己",
+     "zhi": "亥",
+     "naYin": "平地木",
+     "xunkong": "辰巳空"
+    },
+    "time": {
+     "gan": "癸",
+     "zhi": "酉",
+     "naYin": "剑锋金"
+    }
+   },
+   "lunarDate": "二〇二六年腊月十三",
+   "solarDate": "2027-01-20",
+   "lunarToNum": "2026-12-13",
+   "dayXun": "甲午",
+   "jieQi": "大寒"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "巽",
+    "bashen": "龙",
+    "wuxing": "木",
+    "wangshuai": "囚",
+    "wuxingColor": "green"
+   },
+   "ke": {
+    "gan28guaText": "巽",
+    "bashen": "龙",
+    "wuxing": "木",
+    "wangshuai": "囚",
+    "wuxingColor": "green"
+   },
+   "relationship": "比和",
+   "jiXiong": "次吉",
+   "zhangsheng": "长生"
+  }
+ },
+ "2027-02-04 14:00": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丁",
+     "zhi": "未",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "壬",
+     "zhi": "寅",
+     "naYin": "金箔金"
+    },
+    "day": {
+     "gan": "甲",
+     "zhi": "寅",
+     "naYin": "大溪水",
+     "xunkong": "子丑空"
+    },
+    "time": {
+     "gan": "辛",
+     "zhi": "未",
+     "naYin": "路旁土"
+    }
+   },
+   "lunarDate": "二〇二六年腊月廿八",
+   "solarDate": "2027-02-04",
+   "lunarToNum": "2026-12-28",
+   "dayXun": "甲寅",
+   "jieQi": "立春"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "艮",
+    "bashen": "虎",
+    "wuxing": "土",
+    "wangshuai": "死",
+    "wuxingColor": "brown"
+   },
+   "ke": {
+    "gan28guaText": "艮",
+    "bashen": "虎",
+    "wuxing": "土",
+    "wangshuai": "死",
+    "wuxingColor": "brown"
+   },
+   "relationship": "比和",
+   "jiXiong": "次吉",
+   "zhangsheng": "墓"
+  }
+ },
+ "2027-02-19 09:00": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丁",
+     "zhi": "未",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "壬",
+     "zhi": "寅",
+     "naYin": "金箔金"
+    },
+    "day": {
+     "gan": "己",
+     "zhi": "巳",
+     "naYin": "大林木",
+     "xunkong": "戌亥空"
+    },
+    "time": {
+     "gan": "己",
+     "zhi": "巳",
+     "naYin": "大林木"
+    }
+   },
+   "lunarDate": "二〇二七年正月十四",
+   "solarDate": "2027-02-19",
+   "lunarToNum": "2027-1-14",
+   "dayXun": "甲子",
+   "jieQi": "雨水"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "乾",
+    "bashen": "勾",
+    "wuxing": "金",
+    "wangshuai": "囚",
+    "wuxingColor": "yellow"
+   },
+   "ke": {
+    "gan28guaText": "乾",
+    "bashen": "勾",
+    "wuxing": "金",
+    "wangshuai": "囚",
+    "wuxingColor": "yellow"
+   },
+   "relationship": "比和",
+   "jiXiong": "次吉",
+   "zhangsheng": "帝旺"
+  }
+ },
+ "2025-08-20 18:05": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "乙",
+     "zhi": "巳",
+     "naYin": "覆灯火"
+    },
+    "month": {
+     "gan": "甲",
+     "zhi": "申",
+     "naYin": "泉中水"
+    },
+    "day": {
+     "gan": "辛",
+     "zhi": "酉",
+     "naYin": "石榴木",
+     "xunkong": "子丑空"
+    },
+    "time": {
+     "gan": "丁",
+     "zhi": "酉",
+     "naYin": "山下火"
+    }
+   },
+   "lunarDate": "二〇二五年闰六月廿七",
+   "solarDate": "2025-08-20",
+   "lunarToNum": "2025--6-27",
+   "dayXun": "甲寅",
+   "jieQi": "立秋"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "坤",
+    "bashen": "雀",
+    "wuxing": "土",
+    "wangshuai": "休",
+    "wuxingColor": "brown"
+   },
+   "ke": {
+    "gan28guaText": "巽",
+    "bashen": "龙",
+    "wuxing": "木",
+    "wangshuai": "死",
+    "wuxingColor": "green"
+   },
+   "relationship": "客克主",
+   "jiXiong": "大凶",
+   "zhangsheng": "临官"
+  }
+ },
+ "2026-12-31 23:10": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丙",
+     "zhi": "午",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "庚",
+     "zhi": "子",
+     "naYin": "壁上土"
+    },
+    "day": {
+     "gan": "庚",
+     "zhi": "辰",
+     "naYin": "白蜡金",
+     "xunkong": "申酉空"
+    },
+    "time": {
+     "gan": "丙",
+     "zhi": "子",
+     "naYin": "涧下水"
+    }
+   },
+   "lunarDate": "二〇二六年冬月廿三",
+   "solarDate": "2026-12-31",
+   "lunarToNum": "2026-11-23",
+   "dayXun": "甲戌",
+   "jieQi": "冬至"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "离",
+    "bashen": "合",
+    "wuxing": "火",
+    "wangshuai": "死",
+    "wuxingColor": "red"
+   },
+   "ke": {
+    "gan28guaText": "震",
+    "bashen": "玄",
+    "wuxing": "木",
+    "wangshuai": "相",
+    "wuxingColor": "green"
+   },
+   "relationship": "客生主",
+   "jiXiong": "大吉",
+   "zhangsheng": "死"
+  }
+ },
+ "2026-07-18 14:25": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丙",
+     "zhi": "午",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "乙",
+     "zhi": "未",
+     "naYin": "沙中金"
+    },
+    "day": {
+     "gan": "癸",
+     "zhi": "巳",
+     "naYin": "长流水",
+     "xunkong": "午未空"
+    },
+    "time": {
+     "gan": "己",
+     "zhi": "未",
+     "naYin": "天上火"
+    }
+   },
+   "lunarDate": "二〇二六年六月初五",
+   "solarDate": "2026-07-18",
+   "lunarToNum": "2026-6-5",
+   "dayXun": "甲申",
+   "jieQi": "小暑"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "乾",
+    "bashen": "勾",
+    "wuxing": "金",
+    "wangshuai": "相",
+    "wuxingColor": "yellow"
+   },
+   "ke": {
+    "gan28guaText": "艮",
+    "bashen": "虎",
+    "wuxing": "土",
+    "wangshuai": "旺",
+    "wuxingColor": "brown"
+   },
+   "relationship": "客生主",
+   "jiXiong": "大吉",
+   "zhangsheng": "墓"
+  }
+ },
+ "2024-06-06 11:55": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "甲",
+     "zhi": "辰",
+     "naYin": "覆灯火"
+    },
+    "month": {
+     "gan": "庚",
+     "zhi": "午",
+     "naYin": "路旁土"
+    },
+    "day": {
+     "gan": "辛",
+     "zhi": "丑",
+     "naYin": "壁上土",
+     "xunkong": "辰巳空"
+    },
+    "time": {
+     "gan": "甲",
+     "zhi": "午",
+     "naYin": "沙中金"
+    }
+   },
+   "lunarDate": "二〇二四年五月初一",
+   "solarDate": "2024-06-06",
+   "lunarToNum": "2024-5-1",
+   "dayXun": "甲午",
+   "jieQi": "芒种"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "震",
+    "bashen": "玄",
+    "wuxing": "木",
+    "wangshuai": "休",
+    "wuxingColor": "green"
+   },
+   "ke": {
+    "gan28guaText": "坎",
+    "bashen": "贵",
+    "wuxing": "水",
+    "wangshuai": "囚",
+    "wuxingColor": "blue"
+   },
+   "relationship": "客生主",
+   "jiXiong": "大吉",
+   "zhangsheng": "病"
+  }
+ },
+ "2025-03-09 06:40": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "乙",
+     "zhi": "巳",
+     "naYin": "覆灯火"
+    },
+    "month": {
+     "gan": "己",
+     "zhi": "卯",
+     "naYin": "城头土"
+    },
+    "day": {
+     "gan": "丁",
+     "zhi": "丑",
+     "naYin": "涧下水",
+     "xunkong": "申酉空"
+    },
+    "time": {
+     "gan": "癸",
+     "zhi": "卯",
+     "naYin": "金箔金"
+    }
+   },
+   "lunarDate": "二〇二五年二月初十",
+   "solarDate": "2025-03-09",
+   "lunarToNum": "2025-2-10",
+   "dayXun": "甲戌",
+   "jieQi": "惊蛰"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "巽",
+    "bashen": "龙",
+    "wuxing": "木",
+    "wangshuai": "旺",
+    "wuxingColor": "green"
+   },
+   "ke": {
+    "gan28guaText": "坤",
+    "bashen": "雀",
+    "wuxing": "土",
+    "wangshuai": "死",
+    "wuxingColor": "brown"
+   },
+   "relationship": "主克客",
+   "jiXiong": "小吉",
+   "zhangsheng": "病"
+  }
+ },
+ "2026-09-20 03:40": {
+  "baZiInfo": {
+   "bazi": {
+    "year": {
+     "gan": "丙",
+     "zhi": "午",
+     "naYin": "天河水"
+    },
+    "month": {
+     "gan": "丁",
+     "zhi": "酉",
+     "naYin": "山下火"
+    },
+    "day": {
+     "gan": "丁",
+     "zhi": "酉",
+     "naYin": "山下火",
+     "xunkong": "辰巳空"
+    },
+    "time": {
+     "gan": "壬",
+     "zhi": "寅",
+     "naYin": "金箔金"
+    }
+   },
+   "lunarDate": "二〇二六年八月初十",
+   "solarDate": "2026-09-20",
+   "lunarToNum": "2026-8-10",
+   "dayXun": "甲午",
+   "jieQi": "白露"
+  },
+  "info": {
+   "zhu": {
+    "gan28guaText": "震",
+    "bashen": "玄",
+    "wuxing": "木",
+    "wangshuai": "死",
+    "wuxingColor": "green"
+   },
+   "ke": {
+    "gan28guaText": "离",
+    "bashen": "合",
+    "wuxing": "火",
+    "wangshuai": "囚",
+    "wuxingColor": "red"
+   },
+   "relationship": "主生客",
+   "jiXiong": "小凶",
+   "zhangsheng": "死"
+  }
+ }
+}
