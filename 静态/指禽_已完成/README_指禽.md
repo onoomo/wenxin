@@ -39,3 +39,16 @@ GET /index/index?panType=...&token=
 ## 移植提示
 
 指禽 64 象的象辞字典可公开语料替代服务端。
+
+
+## 离线引擎（2027-01-02 收口）
+
+`指禽引擎_参考实现.py`：全离线复刻 /zhiqin/index，输出与 data[0] 同构
+（baZiInfo 含 week；zhiqinInfo 全字段）。
+
+- 验证：30 样本（含 02 换日期）+ 16 组盲测（含 6 组 23:xx 深夜、2 组农历输入）全字段 0 差异；
+- 已拟合规则：riQin=二十八宿[(公历 toordinal+18) mod 28]（箕=0，翼→翌）；
+  **23:00 起 riQin 整体 +21（mod 28），时宿表锚点同步偏移**（4 组 23:xx 真值核实）；
+  hourXingXiuMap[i]=[(时支+i)支, (riQin+i)宿]；riGanXingXiu=禄支项（戊/己同禄未）；
+  riZhiXingXiu=日支项；week=isoweekday（周日=7）；solarDate 恒补零。
+- 顺带修复其余引擎（五兆/时空神断/小金口）农历输入 solarDate 补零问题，回归均 0 差异。

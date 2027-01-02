@@ -371,7 +371,7 @@ def paipan(date_str, time_str, date_type=0, num='1'):
     bazi_info = {
         'bazi': bazi_str,
         'lunarDate': _cn_year(ly) + '年' + ('闰' if is_leap else '') + LUNAR_MONTH[lm] + _cn_day(ld),
-        'solarDate': date_str if date_type == 0 else f'{y}-{m}-{d}',
+        'solarDate': f'{y:04d}-{m:02d}-{d:02d}',
         'lunarToNum': f'{ly}-{lm}-{ld}',
         'dayXun': _day_xun(p4[2][0], p4[2][1]),
         'jieQi': jieqi,
