@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""鬼谷双盘八门 排盘引擎参考实现（2027-01-02 完整破解，1407 盘 / 12663 项全中）
+"""鬼谷双盘八门 排盘引擎参考实现（2027-01-02 完整破解；1407 盘 + 500 实时男女盘全中）
 
-输入: 四柱干支 bazi (如 "甲辰丙子庚午壬午")、可选公历日期
+输入: 四柱干支 bazi (如 "甲辰丙子庚午壬午")、sex(1=男/2=女，影响地盘门起点)
 输出: 天盘门(xianDoor) / 地盘门(houDoor) 布局 + 门向 + 值使宫等
 数据源: GET /guigushuangpanbamen/index?date=&time=&type=0&sex=
 """
@@ -35,8 +35,8 @@ def _branch_month(z):
     return (ZHI.index(z) - 2) % 12 + 1
 
 
-def paipan(bazi):
-    """bazi: 四柱干支串(8字)。返回完整八门布局。"""
+def paipan(bazi, sex=1):
+    """bazi: 四柱干支串(8字)；sex: 1=男 2=女。返回完整八门布局。"""
     p = [bazi.replace(' ', '')[i * 2:i * 2 + 2] for i in range(4)]
     year, month, day, hour = p
 
@@ -66,6 +66,9 @@ def paipan(bazi):
     base = (BASE_YANG if yy == 1 else BASE_YIN)[r9]
     corr = CORR[r9] if s == -1 else 0
     a = (base + (k if yy == 1 else -k) - 2 * xun + corr) % 8
+    # 男命在局数 r9 == 5 时地盘门起点特殊修正（阳遁 +3 / 阴遁 +5），女命无此修正
+    if sex == 1 and r9 == 5:
+        a = (a + (3 if yy == 1 else 5)) % 8
 
     # ── 布门 ──────────────────────────────────────────────
     xsign = -1 if yy == 1 else 1

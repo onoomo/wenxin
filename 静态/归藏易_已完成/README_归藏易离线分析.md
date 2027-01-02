@@ -58,3 +58,10 @@ GET https://etoolsapi.adniss.cn/guizangyi/index
 - `服务端样本_538672008.json`（未授权时的占位响应样本）
 - `gzy_table90.json`（90 宫全量离线数据表，10 次小流量请求采集 + 4 组样本交叉验证 100% 一致）
 - `samples/`（采集的 14 组原始响应，供复核）
+
+## 6. 登录鉴权复测（2027-01-02）
+
+- **接口必须带 `date/time/type`**：只传 `num9`（或只补 `pageDown`）会返回 `500 Internal Server Error`，表现为「服务端故障」；补全 `date=YYYY-MM-DD`、`time=HH:mm`、`type=0` 后稳定 200。这解释了早前直接探测被判为 500 的原因，算法本身未变。
+- 登录态（`/applet/softLogin` 取 token）下带全参请求返回 171 个真实字段、无 `X` 占位。
+- 同一 `num9=538672008` 下与 `samples/01_交叉验证_538672008_20260102.json` 逐字段比对：**卦/宫位类字段 0 差异**；仅 `baZiInfo.time.*`（时柱干支/纳音/旬空）不同——服务器时柱按请求时刻所在时辰重算，样本为另一时辰抓取。
+- `gzy_table90.json` 九宫表按 `num=宫序×10+num9位` 复算与实时 4 组 `num9` 全部一致。
