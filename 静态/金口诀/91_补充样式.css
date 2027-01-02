@@ -1,0 +1,60 @@
+.jk-auth-btn{display:flex;align-items:center;justify-content:center;height:84rpx;border-radius:999rpx;background:#262932;color:#fff;font-size:27rpx}
+.jk-auth-icon{font-size:30rpx;margin-right:10rpx}
+.jk-auth-wrap{margin:4rpx 0 24rpx}
+.jk-card{background:#fff;border:1rpx solid #eae8e1;border-radius:22rpx;margin-bottom:22rpx;overflow:hidden}
+.jk-info-label{width:96rpx;flex-shrink:0;font-size:25rpx;color:#8c877d;line-height:1.55}
+.jk-info-row{display:flex;align-items:flex-start;margin-bottom:14rpx}
+.jk-info-row:last-of-type{margin-bottom:0}
+.jk-info-val{flex:1;font-size:28rpx;color:#262932;line-height:1.55}
+.jk-p-gan{width:23rpx;flex-shrink:0;font-size:22rpx;text-align:center}
+.jk-p-line{display:flex;align-items:center;min-height:30rpx;line-height:1.2}
+.jk-p-name{flex:1;min-width:0;font-size:19rpx;color:#3e3c37;padding-left:4rpx;white-space:nowrap}
+.jk-p-ws{width:30rpx;flex-shrink:0;font-size:20rpx;color:#6e695f;text-align:right}
+.jk-p-zhi{width:25rpx;flex-shrink:0;font-size:23rpx;text-align:center}
+.jk-yj-item{display:flex;align-items:center;margin-right:48rpx}
+.jk-yj-item:last-child{margin-right:0}
+.jk-yj-val{font-size:30rpx}
+.jk-page{min-height:100vh;background:#f6f5f2;font-family:KingHwaOldSong,"Noto Serif SC",-apple-system,BlinkMacSystemFont,PingFang SC,sans-serif;font-weight:400;color:#262932}
+.jk-body{padding:22rpx 24rpx 190rpx}
+.jk-info-card{padding:26rpx 28rpx}
+.jk-main-text{font-size:30rpx}
+.jk-lunar-time{color:#c0483b;margin-left:16rpx}
+.jk-info-divider{height:1rpx;background:#f0eee8;margin:20rpx 0 22rpx}
+.jk-sizhi-row{display:flex;align-items:center}
+.jk-bazi-groups{flex:1;display:flex;align-items:center;justify-content:space-between;padding-right:18rpx}
+.jk-bazi-pair{display:flex;align-items:center;font-size:34rpx;letter-spacing:2rpx}
+.jk-bazi-pair uni-text + uni-text{margin-left:4rpx}
+.jk-xk{font-size:23rpx;color:#b84a3e;flex-shrink:0}
+.jk-yj-row{display:flex;align-items:center;margin-top:20rpx;padding-top:20rpx;border-top:1rpx solid #f0eee8}
+.jk-label-wide{width:auto;margin-right:4rpx}
+.jk-course-card{padding:8rpx 28rpx}
+.jk-course-row{display:flex;align-items:center;padding:24rpx 0;border-bottom:1rpx solid #f0eee8}
+.jk-course-row:last-child{border-bottom:none}
+.jk-course-label{width:104rpx;flex-shrink:0;font-size:26rpx;color:#6e695f}
+.jk-c-gan{width:58rpx;flex-shrink:0;display:flex;justify-content:center}
+.jk-c-zhi{width:58rpx;flex-shrink:0;display:flex;justify-content:center}
+.jk-c-char{font-size:38rpx;line-height:1.2}
+.jk-c-zhi-char{font-size:42rpx;line-height:1.2}
+.jk-c-name{width:112rpx;flex-shrink:0;font-size:29rpx;color:#262932;padding-left:12rpx}
+.jk-c-yong{width:58rpx;flex-shrink:0;display:flex;justify-content:center}
+.jk-yong-badge{font-size:20rpx;color:#fff;background:#c0483b;border-radius:8rpx;padding:3rpx 9rpx;line-height:1.4}
+.jk-c-status{flex:1;display:flex;align-items:center;justify-content:flex-end}
+.jk-c-yy{width:28rpx;text-align:center;font-size:24rpx;color:#9a948a;margin-right:8rpx}
+.jk-c-wx{width:38rpx;text-align:center;font-size:26rpx;margin-right:8rpx}
+.jk-c-ws{width:36rpx;text-align:center;font-size:28rpx;color:#3e3c37}
+.jk-ring-card{padding:16rpx}
+.jk-ring-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rpx;background:#e8e4da;border:1rpx solid #e5e1d8;border-radius:14rpx;overflow:hidden}
+.jk-ring-cell{background:#fff;cursor:pointer}
+.jk-ring-head{padding:10rpx 0 8rpx;text-align:center;border-bottom:1rpx solid #f1efe9}
+.jk-ring-head{border-bottom-color:#ede5d8}
+.jk-ring-dz{font-size:28rpx;line-height:1.2}
+.jk-ring-body{padding:10rpx 10rpx 12rpx}
+.jk-ring-center{grid-row:2/4;grid-column:2/4;background:#faf8f3;display:flex;align-items:center;justify-content:center;padding:16rpx}
+.jk-center-pillars{width:100%;display:grid;grid-template-columns:1fr 1fr;row-gap:28rpx;-webkit-column-gap:12rpx;column-gap:12rpx}
+.jk-center-pillar{display:flex;flex-direction:column;align-items:center}
+.jk-center-tag{font-size:20rpx;color:#a39e93;margin-bottom:8rpx}
+.jk-center-gz{display:flex;align-items:center;font-size:36rpx;letter-spacing:2rpx}
+.jk-center-gz uni-text + uni-text{margin-left:4rpx}
+.jk-copyright{text-align:center;font-size:20rpx;color:#b4aea2;padding:10rpx 0 0}
+.jk-foot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(246,245,242,.96);border-top:1rpx solid #eae8e1;padding:16rpx 28rpx calc(16rpx + env(safe-area-inset-bottom))}
+.jk-foot-btn{height:84rpx;border-radius:999rpx;background:#262932;color:#fff;font-size:28rpx;display:flex;align-items:center;justify-content:center;letter-spacing:4rpx}

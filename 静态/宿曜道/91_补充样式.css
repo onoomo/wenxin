@@ -1,0 +1,70 @@
+.cell-layer{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+.radial-in{background-color:#dad5cb}
+.radial-line{position:absolute;bottom:50%;left:50%;width:1rpx;margin-left:-.5rpx;-webkit-transform-origin:bottom center;transform-origin:bottom center;z-index:1;pointer-events:none}
+.radial-out{background-color:#efebe2}
+.scale-tick{position:absolute;bottom:50%;left:50%;-webkit-transform-origin:bottom center;transform-origin:bottom center;z-index:1;pointer-events:none}
+.suyao-container{position:relative;width:700rpx;height:700rpx;border-radius:50%;background:#fff;border:1.6rpx solid #aea799;box-sizing:border-box;flex-shrink:0}
+.syd-auth-btn{display:flex;align-items:center;justify-content:center;height:80rpx;border-radius:4rpx;background:#262932;color:#fff;font-size:26rpx;letter-spacing:2rpx}
+.syd-auth-icon{font-size:28rpx;margin-right:10rpx}
+.syd-auth-wrap{margin:12rpx 0 24rpx}
+.syd-center-label{font-size:17rpx;color:#8a8478;letter-spacing:3rpx;margin-top:4rpx;padding-left:3rpx}
+.syd-center-name{font-size:44rpx;color:#b34034;line-height:1.15}
+.syd-center-seal{position:absolute;top:50%;left:50%;width:92rpx;height:92rpx;margin-left:-46rpx;margin-top:-46rpx;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:3}
+.syd-step-btn{width:44rpx;height:72rpx;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:42rpx;color:#6e695f}
+.cell-content{position:relative;width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.cell-content[data-v-7cb1472a]{display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.cell-content uni-text[data-v-7cb1472a]{padding:2rpx;cursor:pointer;font-size:50rpx;color:#ccc}
+.cell-content uni-text.selected[data-v-7cb1472a]{color:#2c385a;font-weight:700}
+.cell-content uni-text.selected.wood[data-v-7cb1472a]{color:#039584}
+.cell-content uni-text.selected.fire[data-v-7cb1472a]{color:#e92862}
+.cell-content uni-text.selected.earth[data-v-7cb1472a]{color:#e0d000}
+.cell-content uni-text.selected.metal[data-v-7cb1472a]{color:#ffa81e}
+.cell-content uni-text.selected.water[data-v-7cb1472a]{color:#2495ef}
+.cell-sel[data-v-fc9642a8]{background:#fdf2f0;box-shadow:inset 0 0 0 3rpx #c0392b}
+.cell-op[data-v-fc9642a8]{background:#fff8f6;box-shadow:inset 0 0 0 2rpx #e07a6f}
+.cell-sf[data-v-fc9642a8]{background:#eef6fd;box-shadow:inset 0 0 0 2rpx #2478b8}
+.cell-yang{background-color:#ffa07a}
+.cell-yin{background-color:#add8e6}
+.cell-selected{background-color:#87cefa}
+.syd-page{min-height:100vh;background:#f6f5f2;font-family:KingHwaOldSong,"Noto Serif SC",-apple-system,BlinkMacSystemFont,PingFang SC,serif;font-weight:400;color:#1e2024}
+.syd-body{padding:26rpx 24rpx 64rpx}
+.syd-body-entry{padding-top:160rpx}
+.syd-wen-line-top{height:2rpx;background:#bfb7a6}
+.syd-wen-line-bottom{height:1rpx;background:#d8d2c5;margin-bottom:20rpx}
+.syd-head{padding:24rpx 4rpx 22rpx}
+.syd-head-row1{display:flex;align-items:baseline;justify-content:space-between}
+.syd-lunar{font-size:33rpx;color:#1e2024;letter-spacing:3rpx}
+.syd-solar{font-size:23rpx;color:#8a8478;letter-spacing:1rpx}
+.syd-bazi-row{display:flex;align-items:center;justify-content:space-between;margin-top:22rpx;padding:0 8rpx}
+.syd-bz-pair{display:flex;align-items:center;font-size:34rpx;letter-spacing:2rpx}
+.syd-bz-pair uni-text + uni-text{margin-left:6rpx}
+.syd-date-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:24rpx}
+.syd-date-picker{flex:1}
+.syd-date-display{display:inline-flex;align-items:center;border-bottom:1rpx solid #c9c2b4;padding:8rpx 2rpx}
+.syd-date-text{font-size:28rpx;color:#1e2024;letter-spacing:1rpx}
+.syd-date-caret{margin-left:20rpx;font-size:26rpx;color:#8a8478}
+.syd-paipan-btn{border:1rpx solid #262932;color:#262932;font-size:25rpx;padding:11rpx 38rpx;border-radius:4rpx;line-height:1.3;letter-spacing:4rpx}
+.syd-wheel-wrap{position:relative;display:flex;justify-content:center;margin:34rpx 0 44rpx}
+.syd-gesture-hint{position:absolute;bottom:-30rpx;left:0;right:0;text-align:center;font-size:20rpx;color:#a09a8e;letter-spacing:3rpx;pointer-events:none;transition:opacity .6s ease;z-index:5}
+.syd-zoom-mask{position:fixed;top:0;left:0;right:0;bottom:0;z-index:999;background:rgba(246,245,242,.98);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.syd-zoom-stage{-webkit-transform-origin:center center;transform-origin:center center;will-change:transform}
+.syd-zoom-close{position:absolute;top:70rpx;right:36rpx;width:64rpx;height:64rpx;border-radius:50%;border:1rpx solid #cfc9bd;background:#fff;color:#5e5950;font-size:36rpx;line-height:1;display:flex;align-items:center;justify-content:center;z-index:1001}
+.syd-yun-sec{border-top:1rpx solid #d8d2c5;padding-top:24rpx}
+.syd-year-bar{display:flex;align-items:center}
+.syd-year-scroll{flex:1;min-width:0;white-space:nowrap}
+.syd-year-track{display:inline-flex;align-items:flex-start}
+.syd-year-item{width:108rpx;flex-shrink:0;display:flex;flex-direction:column;align-items:center;padding:6rpx 0 0}
+.syd-y-num{font-size:29rpx;color:#555149;line-height:1.2;letter-spacing:1rpx}
+.syd-y-age{font-size:19rpx;color:#9c968a;margin-top:4rpx;line-height:1.2}
+.syd-y-line{width:32rpx;height:3rpx;background:transparent;margin-top:10rpx;border-radius:2rpx}
+.syd-y-num{color:#d63026;font-weight:700}
+.syd-y-age{color:#b34034}
+.syd-y-line{background:#d63026}
+.syd-month-grid{display:grid;grid-template-columns:repeat(6,1fr);row-gap:14rpx;margin-top:24rpx;padding-top:24rpx;border-top:1rpx solid #e4dfd3}
+.syd-month-item{display:flex;flex-direction:column;align-items:center;font-size:24rpx;color:#5e5a52;padding:4rpx 0}
+.syd-m-line{width:20rpx;height:2rpx;background:transparent;margin-top:6rpx}
+.syd-m-line{background:#1b62d6}
+.syd-hl-legend{display:flex;justify-content:center;align-items:center;flex-wrap:nowrap;white-space:nowrap;gap:24rpx;margin:4rpx 0 14rpx;font-size:24rpx;letter-spacing:.5rpx}
+.syd-hl-y{color:#d63026;font-weight:600}
+.syd-hl-m{color:#1b62d6;font-weight:600}
+.syd-hl-e{color:#222}

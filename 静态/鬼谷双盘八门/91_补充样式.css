@@ -1,0 +1,15 @@
+.changsheng-corner[data-v-51a8cfec]{position:absolute;bottom:8rpx;right:8rpx;font-size:24rpx;color:#333;z-index:2}
+.doors-center[data-v-51a8cfec]{position:absolute;top:50%;left:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:8rpx;z-index:2}
+.hou-door[data-v-51a8cfec]{font-size:40rpx;font-weight:500;color:#000;text-align:center}
+.item-content[data-v-bd3b8a26]{position:absolute;inset:0;display:grid;grid-template-areas:"num zhi" "text-wangshuai text-wangshuai";grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto;width:100%;height:100%;align-items:center}
+.item-content[data-v-51a8cfec]{position:relative;width:100%;height:100%;display:flex;justify-content:center;align-items:center}
+.jiugong-grid[data-v-bd3b8a26]{display:grid;grid-template-columns:repeat(3,1fr);gap:2rpx;background-color:#e0e0e0;padding:2rpx;border-radius:8rpx}
+.jiugong-grid[data-v-51a8cfec]{display:grid;grid-template-columns:repeat(3,1fr);gap:2rpx;background-color:#e0e0e0;padding:2rpx;border-radius:8rpx}
+.palace-bg[data-v-51a8cfec]{position:absolute;top:50%;left:80%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);font-size:60rpx;font-weight:700;color:#000;opacity:.15;z-index:1}
+.shen-corner[data-v-51a8cfec]{position:absolute;top:8rpx;left:8rpx;font-size:24rpx;color:#333;z-index:2}
+.xian-door[data-v-51a8cfec]{font-size:40rpx;font-weight:500;color:#000;text-align:center}
+.item-title{font-size:65rpx;margin-bottom:10rpx}
+.jiugong-container{width:200px;height:200px;position:relative;margin:50px auto 40px auto}
+.jiugong-container{width:350px;height:350px;position:relative;margin:50px auto 40px auto}
+.shen-box[data-v-fc9642a8]{display:flex;flex-direction:column;align-items:center;justify-content:center;border:1rpx solid #c0392b;border-radius:3rpx;width:20rpx;margin-right:5rpx;margin-bottom:2rpx;padding:1rpx 0}
+.shen-box-t[data-v-fc9642a8]{font-size:11rpx;line-height:13rpx;color:#c0392b}
