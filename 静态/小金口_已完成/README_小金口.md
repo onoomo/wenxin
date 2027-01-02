@@ -39,3 +39,13 @@ GET /index/index?panType=...&token=
 ## 移植提示
 
 注意与问心处已有金口诀模块区分：原版小金口为服务端版。
+
+
+## 离线引擎（2027-01-02 收口）
+
+`小金口引擎_参考实现.py`：全离线复刻 /xiaojinkou/index，输出与 data[0] 同构
+（baZiInfo 含 jieQi；xiaojinkouInfo.one）。
+
+- 验证：9 数表 + 3 基准样例 + 12 组盲测（3 日期×4 数）全字段 0 差异；
+- 已拟合规则：num n(1-9) → 地支 子..申（n−1 号支）；阴阳=支序奇偶（奇数位阳）；
+  五行/颜色随支；baZiInfo 与时空神断同一历法块（四柱颜色/纳音/旬空/jieQi/lunarDate/dayXun）。
