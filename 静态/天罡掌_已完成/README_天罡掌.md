@@ -56,3 +56,21 @@ GET /index/index?panType=...&token=
 ## 移植提示
 
 诗赋目录是「一次抓全」的固定文本集合，性价比高。
+
+
+## 离线引擎（2027-01-02 收口）
+
+`天罡掌引擎_参考实现.py`：全离线复刻 /tiangangzhang/index，输出与 data[0] 同构
+（date/time/pan 全字段/askId/poemView/zongGuaCur/zongKey/poemGroups/monthRhyme/poemCatalog）。
+
+- 验证：6 组排盘样本（基准/换日期/3 型补抓/盲测集）+ 15 组全字段盲测
+  （含 23:xx 深夜、闰月、跨公历年）0 差异（诗门_tg*.json 为占问形态样本，
+  属诗诀目录核对，不参与排盘回归）；
+- 本轮新拟合规则：
+  - **Zhen（阵）规则**：dengMingZhen/shenHouZhen/daJiZhen = 该将是否为当前
+    typeKey 的发用将（meng→登明、ji→大吉、zhong→神后），与落宫位置无关；
+  - **23 时口径**：日柱/日空亡/农历日全部按公历自然日（不跨日），唯时柱干支
+    按跨日后日干五鼠遁（起点=(日干%5)×2，逐支顺推）；dayChange 恒 0；
+  - 年柱显示=农历年干支（非立春界，2026-02-14 真值核实）；
+  - 服务端口径怪癖：闰月名输出双「闰」前缀（闰闰六月）；
+  - gua（本局将卦）三型对象为服务器真值提取（meng/ji/zhong）。
