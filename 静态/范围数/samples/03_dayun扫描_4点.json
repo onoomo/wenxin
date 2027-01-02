@@ -1,0 +1,76 @@
+[
+ {
+  "bazi": "丙午 庚子 辛巳 戊戌",
+  "dayun": "丙午",
+  "innateNumber": 1127,
+  "acquiredNumber": 265,
+  "totalRangeNumber": 1392,
+  "meetingNumber": 1392,
+  "initialLimit": 1392,
+  "middleLimit": 1581,
+  "finalLimit": 1617,
+  "grandCycleNumber": 1469,
+  "lunarDate": "二〇二六年冬月廿五",
+  "query": {
+   "date": "2027-01-02",
+   "time": "20:30",
+   "type": "0"
+  }
+ },
+ {
+  "bazi": "丙午 辛丑 辛卯 壬辰",
+  "dayun": "丙午",
+  "innateNumber": 1245,
+  "acquiredNumber": 190,
+  "totalRangeNumber": 1435,
+  "meetingNumber": 1435,
+  "initialLimit": 1435,
+  "middleLimit": 1634,
+  "finalLimit": 1670,
+  "grandCycleNumber": 1512,
+  "lunarDate": "二〇二六年腊月初五",
+  "query": {
+   "date": "2027-01-12",
+   "time": "08:30",
+   "type": "0"
+  }
+ },
+ {
+  "bazi": "丙午 庚子 辛巳 壬辰",
+  "dayun": "甲子",
+  "innateNumber": 1227,
+  "acquiredNumber": 225,
+  "totalRangeNumber": 1452,
+  "meetingNumber": 1452,
+  "initialLimit": 1452,
+  "middleLimit": 1641,
+  "finalLimit": 1677,
+  "grandCycleNumber": 1483,
+  "lunarDate": "二〇二六年冬月廿五",
+  "query": {
+   "date": "2027-01-02",
+   "time": "08:30",
+   "type": "0",
+   "dayun": "甲子"
+  }
+ },
+ {
+  "bazi": "丙午 庚子 辛巳 壬辰",
+  "dayun": "庚午",
+  "innateNumber": 1227,
+  "acquiredNumber": 225,
+  "totalRangeNumber": 1452,
+  "meetingNumber": 1452,
+  "initialLimit": 1452,
+  "middleLimit": 1641,
+  "finalLimit": 1677,
+  "grandCycleNumber": 1549,
+  "lunarDate": "二〇二六年冬月廿五",
+  "query": {
+   "date": "2027-01-02",
+   "time": "08:30",
+   "type": "0",
+   "dayun": "庚午"
+  }
+ }
+]
