@@ -39,7 +39,7 @@
 | [时空神断](README_时空神断.md) | `/xiaomeihua/index` | date,time,type,num | 报数×日期 | ✅ **完整**：num→八卦表 9/9 已抓（同数换日期一致） |
 | [指禽](README_指禽.md) | `/zhiqin/index` | year,month,day,hour,minutes,type | 时刻型 | ✅ **完整**：日禽=(公历日序+18) mod 28 公式 + 禄表（450 字段全中） |
 | [宿曜道](README_宿曜道.md) | `/suyaodao/index` + `/suyaodao/yueClick` | date,time / 月份 | 宿度历表 | ✅ 完整：月宿索引表 12 月+闰月规则已破解（1619 月初一+38 月内全中），见 `10_静态表_月宿索引表.json` |
-| [鬼谷双盘八门](README_鬼谷双盘八门.md) | `/guigushuangpanbamen/index` | date,time,type,sex | 整盘随时辰变 | 🔶 天盘门公式 19/19 已破、dfac 60/60 全表完成；地盘门起点待局数维度（`逆向破解进展.json`） |
+| [鬼谷双盘八门](README_鬼谷双盘八门.md) | `/guigushuangpanbamen/index` | date,time,type,sex | 整盘随时辰变 | ✅ **完整**（引擎已破解）：天地盘门 + 阴阳遁 + 门向 + 局数全公式，1407 盘 26733 项回归全中（`逆向破解进展.json`） |
 | [天罡掌](README_天罡掌.md) | `/tiangangzhang/index` | date,time | 盘+诗赋目录 | ✅ 完整：盘算法公式链已破解（14/14 全中），86 门诗诀已入表 |
 | [戚都翁](README_戚都翁.md) | `/qiduweng/index` + `/applet/bazi` + `/ai` | date,time,type,currentTi,currentYong | — | ✅ **问心处已有离线引擎**，本目录用于界面对照 |
 | [金口诀](README_金口诀.md) | `/jinkoujue/index` | date,time,type,sex,yueJiangNum,diFenNum | — | ✅ **问心处已有离线引擎**，本目录用于界面对照 |
@@ -93,7 +93,7 @@
 | 鬼谷神算掌 | 2 | ❌ 需重写引擎 |
 | 范围数 | 29 | ✅ 引擎已破解（先天/后天/元/中/末/大运全公式，184 项全中） |
 | 气孕数 | 4 | ✅ 引擎已破解（元影数→八宫→本宫→命宫→大运→流筹→体变/长生，288 项全中） |
-| 鬼谷双盘八门 | 38 | 🔶 天盘门公式 19/19 全中；dfac 日柱系数 60/60 全表完成（表驱动）；地盘门起点/门向待局数维度 |
+| 鬼谷双盘八门 | 1407 | ✅ 引擎已破解（天地盘门/阴阳遁/门向/局数全公式；1407 盘 26733 项全中） |
 
 > 抓取合规：仅 60 次请求覆盖 18 卡；样本为纯响应 JSON，不含账号/token 明文；`baZiInfo` 类日期字段离线化用本地万年历替代。
 
