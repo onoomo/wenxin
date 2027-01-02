@@ -18,11 +18,11 @@
 
 | 卡片 | 路由 | 排盘位置 | 断语来源 | 离线结论 |
 |---|---|---|---|---|
-| [时刻天机](README_时刻天机.md) | `pages_tuiYan/shiKeTianJi/shiKeTianJi` | **全在 JS 内**（四柱+十神+纳音+掌生） | 无服务端断语 | ✅ 直接移植 |
-| [响马卦](README_响马卦.md) | `pages_tuiYan/xiangmagua/xmg` | **全在 JS 内**（18 格 9 图×2 随机翻牌） | 无 | ✅ 直接移植 |
-| [灵棋经](README_灵棋经.md) | `lingqijing/lqj + lqjRes` | 掷棋本地 | `GET /lingqijing?shang&zhong&xia`（**125 卦**，六段断语） | ⚠️ 抓 125 卦表后离线 |
-| [焦氏易林](README_焦氏易林.md) | `jiaoshiyilin/*` | 起卦本地（四爻少阴少阳老阴老阳） | `GET /jiaoshiyilin?yao&order`（**4096 诗占**） | ✅ 4096 静态表已建（开源语料，抽查一致） |
-| [卡牌小六壬](README_卡牌小六壬.md) | `paixixiaoliuren/pxxlr` | 牌面+六神本地 | `GET /applet/bazi` 仅八字（可本地万年历替代） | ✅ 基本直接移植 |
+| [时刻天机](时刻天机_已完成/README_时刻天机.md) | `pages_tuiYan/shiKeTianJi/shiKeTianJi` | **全在 JS 内**（四柱+十神+纳音+掌生） | 无服务端断语 | ✅ 直接移植 |
+| [响马卦](响马卦_已完成/README_响马卦.md) | `pages_tuiYan/xiangmagua/xmg` | **全在 JS 内**（18 格 9 图×2 随机翻牌） | 无 | ✅ 直接移植 |
+| [灵棋经](灵棋经_已完成/README_灵棋经.md) | `lingqijing/lqj + lqjRes` | 掷棋本地 | `GET /lingqijing?shang&zhong&xia`（**125 卦**，六段断语） | ⚠️ 抓 125 卦表后离线 |
+| [焦氏易林](焦氏易林_已完成/README_焦氏易林.md) | `jiaoshiyilin/*` | 起卦本地（四爻少阴少阳老阴老阳） | `GET /jiaoshiyilin?yao&order`（**4096 诗占**） | ✅ 4096 静态表已建（开源语料，抽查一致） |
+| [卡牌小六壬](卡牌小六壬_已完成/README_卡牌小六壬.md) | `paixixiaoliuren/pxxlr` | 牌面+六神本地 | `GET /applet/bazi` 仅八字（可本地万年历替代） | ✅ 基本直接移植 |
 
 > 相比早先「第一档 5 张都纯前端」的判断，本次逐文件核实后修正：**灵棋经与焦氏易林的断语仍来自服务端查表**（输出空间有限，可按归藏易模式小流量抓表）；时刻天机、响马卦、卡牌小六壬才是真正零断语接口。
 
