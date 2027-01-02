@@ -1,0 +1,4167 @@
+{
+ "2027-01-02 08:30 5327": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "巽",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "辰",
+       "巳"
+      ],
+      "position": "东南方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "5",
+      "symbol": "☴",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "父"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "妻"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "艮",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "丑",
+       "寅"
+      ],
+      "position": "东北方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "7",
+      "symbol": "☶",
+      "zhangSheng": "绝",
+      "wangShuai": "囚",
+      "liuQin": "孙"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "辰",
+        "酉"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "兑"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "巳",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": [
+      {
+       "cz": [
+        "巳",
+        "酉",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "兑"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "tiYong": {
+    "text": "体克用",
+    "ti": {
+     "bagua": "离",
+     "wuxing": "火"
+    },
+    "yong": {
+     "bagua": "兑",
+     "wuxing": "金"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 木)",
+     "directions": [
+      {
+       "bagua": "震",
+       "position": "东方"
+      },
+      {
+       "bagua": "巽",
+       "position": "东南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(火)克用(金)，吉。",
+    "wuxing": null,
+    "type": "体克用"
+   }
+  }
+ },
+ "2027-01-02 08:30 1234": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "1",
+      "symbol": "☰",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "官"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "妻"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "戌",
+        "卯"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "震"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": [
+      {
+       "cz": [
+        "酉",
+        "卯"
+       ],
+       "bagua": [
+        [
+         "兑"
+        ],
+        [
+         "震"
+        ]
+       ]
+      }
+     ]
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": []
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用克体",
+    "ti": {
+     "bagua": "兑",
+     "wuxing": "金"
+    },
+    "yong": {
+     "bagua": "离",
+     "wuxing": "火"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 土)",
+     "directions": [
+      {
+       "bagua": "艮",
+       "position": "东北方"
+      },
+      {
+       "bagua": "坤",
+       "position": "西南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 火)",
+     "directions": [
+      {
+       "bagua": "离",
+       "position": "南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(火)克体(金)，此为凶，取“土”通关。",
+    "wuxing": "土",
+    "type": "用克体"
+   }
+  }
+ },
+ "2027-01-02 08:30 9876": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "9",
+      "symbol": "☰",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "孙"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "坤",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "未",
+       "申"
+      ],
+      "position": "西南方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "8",
+      "symbol": "☷",
+      "zhangSheng": "绝",
+      "wangShuai": "囚",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "艮",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "丑",
+       "寅"
+      ],
+      "position": "东北方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "7",
+      "symbol": "☶",
+      "zhangSheng": "绝",
+      "wangShuai": "囚",
+      "liuQin": "兄"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "坎",
+      "wuxing": "水",
+      "color": "blue",
+      "cz": [
+       "子"
+      ],
+      "position": "北方",
+      "xingGe": "性格比较圆滑，比较好思索，比较聪明。",
+      "num": "6",
+      "symbol": "☵",
+      "zhangSheng": "绝",
+      "wangShuai": "旺",
+      "liuQin": "妻"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "亥",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "丑",
+        "子"
+       ],
+       "bagua": [
+        [
+         "艮"
+        ],
+        [
+         "坎"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": [
+      {
+       "cz": [
+        "未",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "坤"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "申",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "坤"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "戌",
+        "未"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "坤"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "戌",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "未",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "坤"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "申",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "坤"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "比和",
+    "ti": {
+     "bagua": "坤",
+     "wuxing": "土"
+    },
+    "yong": {
+     "bagua": "艮",
+     "wuxing": "土"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 火)",
+     "directions": [
+      {
+       "bagua": "离",
+       "position": "南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 木)",
+     "directions": [
+      {
+       "bagua": "震",
+       "position": "东方"
+      },
+      {
+       "bagua": "巽",
+       "position": "东南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(土)和用(土)比和，吉。",
+    "wuxing": null,
+    "type": "比和"
+   }
+  }
+ },
+ "2027-01-02 08:30 4444": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": []
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "比和",
+    "ti": {
+     "bagua": "震",
+     "wuxing": "木"
+    },
+    "yong": {
+     "bagua": "震",
+     "wuxing": "木"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 金)",
+     "directions": [
+      {
+       "bagua": "乾",
+       "position": "西北方"
+      },
+      {
+       "bagua": "兑",
+       "position": "西方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(木)和用(木)比和，吉。",
+    "wuxing": null,
+    "type": "比和"
+   }
+  }
+ },
+ "2027-01-02 08:30 6688": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "坎",
+      "wuxing": "水",
+      "color": "blue",
+      "cz": [
+       "子"
+      ],
+      "position": "北方",
+      "xingGe": "性格比较圆滑，比较好思索，比较聪明。",
+      "num": "6",
+      "symbol": "☵",
+      "zhangSheng": "绝",
+      "wangShuai": "旺",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "坎",
+      "wuxing": "水",
+      "color": "blue",
+      "cz": [
+       "子"
+      ],
+      "position": "北方",
+      "xingGe": "性格比较圆滑，比较好思索，比较聪明。",
+      "num": "6",
+      "symbol": "☵",
+      "zhangSheng": "绝",
+      "wangShuai": "旺",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "坤",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "未",
+       "申"
+      ],
+      "position": "西南方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "8",
+      "symbol": "☷",
+      "zhangSheng": "绝",
+      "wangShuai": "囚",
+      "liuQin": "官"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "坤",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "未",
+       "申"
+      ],
+      "position": "西南方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "8",
+      "symbol": "☷",
+      "zhangSheng": "绝",
+      "wangShuai": "囚",
+      "liuQin": "官"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": []
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用克体",
+    "ti": {
+     "bagua": "坎",
+     "wuxing": "水"
+    },
+    "yong": {
+     "bagua": "坤",
+     "wuxing": "土"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 金)",
+     "directions": [
+      {
+       "bagua": "乾",
+       "position": "西北方"
+      },
+      {
+       "bagua": "兑",
+       "position": "西方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 土)",
+     "directions": [
+      {
+       "bagua": "艮",
+       "position": "东北方"
+      },
+      {
+       "bagua": "坤",
+       "position": "西南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(土)克体(水)，此为凶，取“金”通关。",
+    "wuxing": "金",
+    "type": "用克体"
+   }
+  }
+ },
+ "2027-01-02 08:30 9135": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "9",
+      "symbol": "☰",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "1",
+      "symbol": "☰",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "官"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "巽",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "辰",
+       "巳"
+      ],
+      "position": "东南方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "5",
+      "symbol": "☴",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "妻"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": [
+      {
+       "cz": [
+        "戌",
+        "辰"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "巽"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "亥",
+        "巳"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "巽"
+        ]
+       ]
+      }
+     ]
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "亥",
+        "亥"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "乾"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用克体",
+    "ti": {
+     "bagua": "乾",
+     "wuxing": "金"
+    },
+    "yong": {
+     "bagua": "离",
+     "wuxing": "火"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 土)",
+     "directions": [
+      {
+       "bagua": "艮",
+       "position": "东北方"
+      },
+      {
+       "bagua": "坤",
+       "position": "西南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 火)",
+     "directions": [
+      {
+       "bagua": "离",
+       "position": "南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(火)克体(金)，此为凶，取“土”通关。",
+    "wuxing": "土",
+    "type": "用克体"
+   }
+  }
+ },
+ "2026-06-15 12:00 5327": {
+  "baZiInfo": {
+   "bazi": "丙午 甲午 庚申 壬午",
+   "lunarDate": "二〇二六年五月初一",
+   "solarDate": "2026-06-15",
+   "lunarToNum": "2026-5-1",
+   "dayXun": "甲寅",
+   "jieQi": "芒种",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "沙中金",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "申",
+    "zhiColor": "yellow",
+    "naYin": "石榴木",
+    "xunkong": "子丑"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "杨柳木",
+    "xunkong": "申酉"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "巽",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "辰",
+       "巳"
+      ],
+      "position": "东南方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "5",
+      "symbol": "☴",
+      "zhangSheng": "绝",
+      "wangShuai": "休",
+      "liuQin": "父"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "病",
+      "wangShuai": "旺",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "妻"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "艮",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "丑",
+       "寅"
+      ],
+      "position": "东北方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "7",
+      "symbol": "☶",
+      "zhangSheng": "长生",
+      "wangShuai": "相",
+      "liuQin": "孙"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "辰",
+        "酉"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "兑"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "巳",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": [
+      {
+       "cz": [
+        "巳",
+        "酉",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "兑"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "tiYong": {
+    "text": "体克用",
+    "ti": {
+     "bagua": "离",
+     "wuxing": "火"
+    },
+    "yong": {
+     "bagua": "兑",
+     "wuxing": "金"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 木)",
+     "directions": [
+      {
+       "bagua": "震",
+       "position": "东方"
+      },
+      {
+       "bagua": "巽",
+       "position": "东南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(火)克用(金)，吉。",
+    "wuxing": null,
+    "type": "体克用"
+   }
+  }
+ },
+ "2026-06-15 12:00 9135": {
+  "baZiInfo": {
+   "bazi": "丙午 甲午 庚申 壬午",
+   "lunarDate": "二〇二六年五月初一",
+   "solarDate": "2026-06-15",
+   "lunarToNum": "2026-5-1",
+   "dayXun": "甲寅",
+   "jieQi": "芒种",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "沙中金",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "申",
+    "zhiColor": "yellow",
+    "naYin": "石榴木",
+    "xunkong": "子丑"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "杨柳木",
+    "xunkong": "申酉"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "9",
+      "symbol": "☰",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "1",
+      "symbol": "☰",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "病",
+      "wangShuai": "旺",
+      "liuQin": "官"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "巽",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "辰",
+       "巳"
+      ],
+      "position": "东南方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "5",
+      "symbol": "☴",
+      "zhangSheng": "绝",
+      "wangShuai": "休",
+      "liuQin": "妻"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": [
+      {
+       "cz": [
+        "戌",
+        "辰"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "巽"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "亥",
+        "巳"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "巽"
+        ]
+       ]
+      }
+     ]
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "亥",
+        "亥"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "乾"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用克体",
+    "ti": {
+     "bagua": "乾",
+     "wuxing": "金"
+    },
+    "yong": {
+     "bagua": "离",
+     "wuxing": "火"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 土)",
+     "directions": [
+      {
+       "bagua": "艮",
+       "position": "东北方"
+      },
+      {
+       "bagua": "坤",
+       "position": "西南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 火)",
+     "directions": [
+      {
+       "bagua": "离",
+       "position": "南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(火)克体(金)，此为凶，取“土”通关。",
+    "wuxing": "土",
+    "type": "用克体"
+   }
+  }
+ },
+ "2026-03-05 07:05 6688": {
+  "baZiInfo": {
+   "bazi": "丙午 庚寅 戊寅 丙辰",
+   "lunarDate": "二〇二六年正月十七",
+   "solarDate": "2026-03-05",
+   "lunarToNum": "2026-1-17",
+   "dayXun": "甲戌",
+   "jieQi": "雨水",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "寅",
+    "zhiColor": "green",
+    "naYin": "松柏木",
+    "xunkong": "午未"
+   },
+   "day": {
+    "gan": "戊",
+    "ganColor": "brown",
+    "zhi": "寅",
+    "zhiColor": "green",
+    "naYin": "城头土",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "沙中土",
+    "xunkong": "子丑"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "坎",
+      "wuxing": "水",
+      "color": "blue",
+      "cz": [
+       "子"
+      ],
+      "position": "北方",
+      "xingGe": "性格比较圆滑，比较好思索，比较聪明。",
+      "num": "6",
+      "symbol": "☵",
+      "zhangSheng": "病",
+      "wangShuai": "休",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "坎",
+      "wuxing": "水",
+      "color": "blue",
+      "cz": [
+       "子"
+      ],
+      "position": "北方",
+      "xingGe": "性格比较圆滑，比较好思索，比较聪明。",
+      "num": "6",
+      "symbol": "☵",
+      "zhangSheng": "病",
+      "wangShuai": "休",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "坤",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "未",
+       "申"
+      ],
+      "position": "西南方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "8",
+      "symbol": "☷",
+      "zhangSheng": "病",
+      "wangShuai": "死",
+      "liuQin": "官"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "坤",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "未",
+       "申"
+      ],
+      "position": "西南方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "8",
+      "symbol": "☷",
+      "zhangSheng": "病",
+      "wangShuai": "死",
+      "liuQin": "官"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": []
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用克体",
+    "ti": {
+     "bagua": "坎",
+     "wuxing": "水"
+    },
+    "yong": {
+     "bagua": "坤",
+     "wuxing": "土"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 金)",
+     "directions": [
+      {
+       "bagua": "乾",
+       "position": "西北方"
+      },
+      {
+       "bagua": "兑",
+       "position": "西方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 土)",
+     "directions": [
+      {
+       "bagua": "艮",
+       "position": "东北方"
+      },
+      {
+       "bagua": "坤",
+       "position": "西南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(土)克体(水)，此为凶，取“金”通关。",
+    "wuxing": "金",
+    "type": "用克体"
+   }
+  }
+ },
+ "2026-10-20 15:30 1234": {
+  "baZiInfo": {
+   "bazi": "丙午 戊戌 丁卯 戊申",
+   "lunarDate": "二〇二六年九月十一",
+   "solarDate": "2026-10-20",
+   "lunarToNum": "2026-9-11",
+   "dayXun": "甲子",
+   "jieQi": "寒露",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "戊",
+    "ganColor": "brown",
+    "zhi": "戌",
+    "zhiColor": "brown",
+    "naYin": "平地木",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "丁",
+    "ganColor": "red",
+    "zhi": "卯",
+    "zhiColor": "green",
+    "naYin": "炉中火",
+    "xunkong": "戌亥"
+   },
+   "time": {
+    "gan": "戊",
+    "ganColor": "brown",
+    "zhi": "申",
+    "zhiColor": "yellow",
+    "naYin": "大驿土",
+    "xunkong": "寅卯"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "1",
+      "symbol": "☰",
+      "zhangSheng": "胎",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "胎",
+      "wangShuai": "相",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "沐浴",
+      "wangShuai": "休",
+      "liuQin": "官"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "帝旺",
+      "wangShuai": "囚",
+      "liuQin": "妻"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "戌",
+        "卯"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "震"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": [
+      {
+       "cz": [
+        "酉",
+        "卯"
+       ],
+       "bagua": [
+        [
+         "兑"
+        ],
+        [
+         "震"
+        ]
+       ]
+      }
+     ]
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": []
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用克体",
+    "ti": {
+     "bagua": "兑",
+     "wuxing": "金"
+    },
+    "yong": {
+     "bagua": "离",
+     "wuxing": "火"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 土)",
+     "directions": [
+      {
+       "bagua": "艮",
+       "position": "东北方"
+      },
+      {
+       "bagua": "坤",
+       "position": "西南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 火)",
+     "directions": [
+      {
+       "bagua": "离",
+       "position": "南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(火)克体(金)，此为凶，取“土”通关。",
+    "wuxing": "土",
+    "type": "用克体"
+   }
+  }
+ },
+ "2026-12-01 21:00 4444": {
+  "baZiInfo": {
+   "bazi": "丙午 己亥 己酉 乙亥",
+   "lunarDate": "二〇二六年十月廿三",
+   "solarDate": "2026-12-01",
+   "lunarToNum": "2026-10-23",
+   "dayXun": "甲辰",
+   "jieQi": "小雪",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "己",
+    "ganColor": "brown",
+    "zhi": "亥",
+    "zhiColor": "blue",
+    "naYin": "平地木",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "己",
+    "ganColor": "brown",
+    "zhi": "酉",
+    "zhiColor": "yellow",
+    "naYin": "大驿土",
+    "xunkong": "寅卯"
+   },
+   "time": {
+    "gan": "乙",
+    "ganColor": "green",
+    "zhi": "亥",
+    "zhiColor": "blue",
+    "naYin": "山头火",
+    "xunkong": "申酉"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "胎",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "胎",
+      "wangShuai": "相",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "胎",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "胎",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": []
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "比和",
+    "ti": {
+     "bagua": "震",
+     "wuxing": "木"
+    },
+    "yong": {
+     "bagua": "震",
+     "wuxing": "木"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 金)",
+     "directions": [
+      {
+       "bagua": "乾",
+       "position": "西北方"
+      },
+      {
+       "bagua": "兑",
+       "position": "西方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(木)和用(木)比和，吉。",
+    "wuxing": null,
+    "type": "比和"
+   }
+  }
+ },
+ "2026-08-08 10:00 9876": {
+  "baZiInfo": {
+   "bazi": "丙午 丙申 甲寅 己巳",
+   "lunarDate": "二〇二六年六月廿六",
+   "solarDate": "2026-08-08",
+   "lunarToNum": "2026-6-26",
+   "dayXun": "甲寅",
+   "jieQi": "立秋",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "申",
+    "zhiColor": "yellow",
+    "naYin": "山下火",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "寅",
+    "zhiColor": "green",
+    "naYin": "大溪水",
+    "xunkong": "子丑"
+   },
+   "time": {
+    "gan": "己",
+    "ganColor": "brown",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "大林木",
+    "xunkong": "戌亥"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "9",
+      "symbol": "☰",
+      "zhangSheng": "绝",
+      "wangShuai": "旺",
+      "liuQin": "孙"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "坤",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "未",
+       "申"
+      ],
+      "position": "西南方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "8",
+      "symbol": "☷",
+      "zhangSheng": "病",
+      "wangShuai": "休",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "艮",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "丑",
+       "寅"
+      ],
+      "position": "东北方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "7",
+      "symbol": "☶",
+      "zhangSheng": "病",
+      "wangShuai": "休",
+      "liuQin": "兄"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "坎",
+      "wuxing": "水",
+      "color": "blue",
+      "cz": [
+       "子"
+      ],
+      "position": "北方",
+      "xingGe": "性格比较圆滑，比较好思索，比较聪明。",
+      "num": "6",
+      "symbol": "☵",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "妻"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "亥",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "丑",
+        "子"
+       ],
+       "bagua": [
+        [
+         "艮"
+        ],
+        [
+         "坎"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": [
+      {
+       "cz": [
+        "未",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "坤"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "申",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "坤"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "戌",
+        "未"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "坤"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "戌",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "未",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "坤"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "申",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "坤"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "比和",
+    "ti": {
+     "bagua": "坤",
+     "wuxing": "土"
+    },
+    "yong": {
+     "bagua": "艮",
+     "wuxing": "土"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 火)",
+     "directions": [
+      {
+       "bagua": "离",
+       "position": "南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 木)",
+     "directions": [
+      {
+       "bagua": "震",
+       "position": "东方"
+      },
+      {
+       "bagua": "巽",
+       "position": "东南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(土)和用(土)比和，吉。",
+    "wuxing": null,
+    "type": "比和"
+   }
+  }
+ },
+ "2027-01-02 08:30 4593": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "巽",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "辰",
+       "巳"
+      ],
+      "position": "东南方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "5",
+      "symbol": "☴",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "9",
+      "symbol": "☰",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "官"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "孙"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "卯",
+        "戌"
+       ],
+       "bagua": [
+        [
+         "震"
+        ],
+        [
+         "乾"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": [
+      {
+       "cz": [
+        "辰",
+        "戌"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "乾"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "巳",
+        "亥"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "乾"
+        ]
+       ]
+      }
+     ]
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": []
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用克体",
+    "ti": {
+     "bagua": "巽",
+     "wuxing": "木"
+    },
+    "yong": {
+     "bagua": "乾",
+     "wuxing": "金"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 金)",
+     "directions": [
+      {
+       "bagua": "乾",
+       "position": "西北方"
+      },
+      {
+       "bagua": "兑",
+       "position": "西方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(金)克体(木)，此为凶，取“水”通关。",
+    "wuxing": "水",
+    "type": "用克体"
+   }
+  }
+ },
+ "2027-01-02 08:30 1346": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "乾",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "戌",
+       "亥"
+      ],
+      "position": "西北方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "1",
+      "symbol": "☰",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "妻"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "父"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "坎",
+      "wuxing": "水",
+      "color": "blue",
+      "cz": [
+       "子"
+      ],
+      "position": "北方",
+      "xingGe": "性格比较圆滑，比较好思索，比较聪明。",
+      "num": "6",
+      "symbol": "☵",
+      "zhangSheng": "绝",
+      "wangShuai": "旺",
+      "liuQin": "官"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "戌",
+        "卯"
+       ],
+       "bagua": [
+        [
+         "乾"
+        ],
+        [
+         "震"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": [
+      {
+       "cz": [
+        "午",
+        "子"
+       ],
+       "bagua": [
+        [
+         "离"
+        ],
+        [
+         "坎"
+        ]
+       ]
+      }
+     ]
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "卯",
+        "子"
+       ],
+       "bagua": [
+        [
+         "震"
+        ],
+        [
+         "坎"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用生体",
+    "ti": {
+     "bagua": "离",
+     "wuxing": "火"
+    },
+    "yong": {
+     "bagua": "震",
+     "wuxing": "木"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 木)",
+     "directions": [
+      {
+       "bagua": "震",
+       "position": "东方"
+      },
+      {
+       "bagua": "巽",
+       "position": "东南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(木)生体(火)，吉。",
+    "wuxing": null,
+    "type": "用生体"
+   }
+  }
+ },
+ "2027-01-02 08:30 4344": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "父"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "父"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "父"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": []
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "用生体",
+    "ti": {
+     "bagua": "离",
+     "wuxing": "火"
+    },
+    "yong": {
+     "bagua": "震",
+     "wuxing": "木"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 木)",
+     "directions": [
+      {
+       "bagua": "震",
+       "position": "东方"
+      },
+      {
+       "bagua": "巽",
+       "position": "东南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(木)生体(火)，吉。",
+    "wuxing": null,
+    "type": "用生体"
+   }
+  }
+ },
+ "2027-01-02 08:30 5433": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "巽",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "辰",
+       "巳"
+      ],
+      "position": "东南方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "5",
+      "symbol": "☴",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "孙"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "孙"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "午",
+        "午"
+       ],
+       "bagua": [
+        [
+         "离"
+        ],
+        [
+         "离"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "体生用",
+    "ti": {
+     "bagua": "震",
+     "wuxing": "木"
+    },
+    "yong": {
+     "bagua": "离",
+     "wuxing": "火"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 金)",
+     "directions": [
+      {
+       "bagua": "乾",
+       "position": "西北方"
+      },
+      {
+       "bagua": "兑",
+       "position": "西方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(木)生用(火)，为泄，取“水”来生体。",
+    "wuxing": "水",
+    "type": "体生用"
+   }
+  }
+ },
+ "2027-01-02 08:30 3333": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "兄"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "兄"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "午",
+        "午"
+       ],
+       "bagua": [
+        [
+         "离"
+        ],
+        [
+         "离"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "比和",
+    "ti": {
+     "bagua": "离",
+     "wuxing": "火"
+    },
+    "yong": {
+     "bagua": "离",
+     "wuxing": "火"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 木)",
+     "directions": [
+      {
+       "bagua": "震",
+       "position": "东方"
+      },
+      {
+       "bagua": "巽",
+       "position": "东南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(火)和用(火)比和，吉。",
+    "wuxing": null,
+    "type": "比和"
+   }
+  }
+ },
+ "2027-01-02 08:30 5527": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "巽",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "辰",
+       "巳"
+      ],
+      "position": "东南方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "5",
+      "symbol": "☴",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "巽",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "辰",
+       "巳"
+      ],
+      "position": "东南方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "5",
+      "symbol": "☴",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "官"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "艮",
+      "wuxing": "土",
+      "color": "brown",
+      "cz": [
+       "丑",
+       "寅"
+      ],
+      "position": "东北方",
+      "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+      "num": "7",
+      "symbol": "☶",
+      "zhangSheng": "绝",
+      "wangShuai": "囚",
+      "liuQin": "妻"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": [
+      {
+       "cz": [
+        "辰",
+        "酉"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "兑"
+        ]
+       ]
+      }
+     ]
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "巳",
+        "寅"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      },
+      {
+       "cz": [
+        "辰",
+        "辰"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "巽"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": [
+      {
+       "cz": [
+        "巳",
+        "酉",
+        "丑"
+       ],
+       "bagua": [
+        [
+         "巽"
+        ],
+        [
+         "兑"
+        ],
+        [
+         "艮"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "tiYong": {
+    "text": "用克体",
+    "ti": {
+     "bagua": "巽",
+     "wuxing": "木"
+    },
+    "yong": {
+     "bagua": "兑",
+     "wuxing": "金"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 金)",
+     "directions": [
+      {
+       "bagua": "乾",
+       "position": "西北方"
+      },
+      {
+       "bagua": "兑",
+       "position": "西方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "用(金)克体(木)，此为凶，取“水”通关。",
+    "wuxing": "水",
+    "type": "用克体"
+   }
+  }
+ },
+ "2027-01-02 08:30 2222": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "兄"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "兄"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "兑",
+      "wuxing": "金",
+      "color": "yellow",
+      "cz": [
+       "酉"
+      ],
+      "position": "西方",
+      "xingGe": "比较讲义气，好面子，比较骄傲。",
+      "num": "2",
+      "symbol": "☱",
+      "zhangSheng": "长生",
+      "wangShuai": "休",
+      "liuQin": "兄"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "酉",
+        "酉"
+       ],
+       "bagua": [
+        [
+         "兑"
+        ],
+        [
+         "兑"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "比和",
+    "ti": {
+     "bagua": "兑",
+     "wuxing": "金"
+    },
+    "yong": {
+     "bagua": "兑",
+     "wuxing": "金"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 土)",
+     "directions": [
+      {
+       "bagua": "艮",
+       "position": "东北方"
+      },
+      {
+       "bagua": "坤",
+       "position": "西南方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 火)",
+     "directions": [
+      {
+       "bagua": "离",
+       "position": "南方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(金)和用(金)比和，吉。",
+    "wuxing": null,
+    "type": "比和"
+   }
+  }
+ },
+ "2027-01-02 08:30 3434": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌",
+   "jieQi": "冬至",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "info": {
+   "baguaRes": {
+    "one": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "孙"
+     }
+    },
+    "two": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "自身"
+     }
+    },
+    "three": {
+     "bagua": {
+      "text": "离",
+      "wuxing": "火",
+      "color": "red",
+      "cz": [
+       "午"
+      ],
+      "position": "南方",
+      "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+      "num": "3",
+      "symbol": "☲",
+      "zhangSheng": "临官",
+      "wangShuai": "死",
+      "liuQin": "孙"
+     }
+    },
+    "four": {
+     "bagua": {
+      "text": "震",
+      "wuxing": "木",
+      "color": "green",
+      "cz": [
+       "卯"
+      ],
+      "position": "东方",
+      "xingGe": "正直，善良，有正义感。",
+      "num": "4",
+      "symbol": "☳",
+      "zhangSheng": "病",
+      "wangShuai": "相",
+      "liuQin": "兄"
+     }
+    }
+   },
+   "relations": {
+    "liuhe": {
+     "text": "六合",
+     "pairs": []
+    },
+    "liuchong": {
+     "text": "六冲",
+     "pairs": []
+    },
+    "xing": {
+     "text": "刑",
+     "pairs": [
+      {
+       "cz": [
+        "午",
+        "午"
+       ],
+       "bagua": [
+        [
+         "离"
+        ],
+        [
+         "离"
+        ]
+       ]
+      }
+     ]
+    },
+    "sanhe": {
+     "text": "三合",
+     "groups": []
+    }
+   },
+   "tiYong": {
+    "text": "体生用",
+    "ti": {
+     "bagua": "震",
+     "wuxing": "木"
+    },
+    "yong": {
+     "bagua": "离",
+     "wuxing": "火"
+    }
+   },
+   "directionInfo": {
+    "ji": {
+     "text": "吉方 (生体 - 水)",
+     "directions": [
+      {
+       "bagua": "坎",
+       "position": "北方"
+      }
+     ]
+    },
+    "xiong": {
+     "text": "凶方 (克体 - 金)",
+     "directions": [
+      {
+       "bagua": "乾",
+       "position": "西北方"
+      },
+      {
+       "bagua": "兑",
+       "position": "西方"
+      }
+     ]
+    }
+   },
+   "tongGuan": {
+    "text": "体(木)生用(火)，为泄，取“水”来生体。",
+    "wuxing": "水",
+    "type": "体生用"
+   }
+  }
+ }
+}
