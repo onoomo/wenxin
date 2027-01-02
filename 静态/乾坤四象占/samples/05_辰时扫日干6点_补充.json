@@ -1,0 +1,122 @@
+[
+ {
+  "date": "2026-12-01",
+  "dayGan": "己",
+  "lunar": "二〇二六年十月廿三",
+  "parseResult": {
+   "nian": 7,
+   "yue": 10,
+   "ri": 23,
+   "shi": 5
+  },
+  "shanggua": "兑",
+  "xiagua": "坎",
+  "tiGua": "乾",
+  "yongGua": "艮",
+  "zengyiGua": "乾、巽",
+  "tiandiHexiang": {
+   "topSymbol": "⚊",
+   "bottomSymbol": "⚋"
+  }
+ },
+ {
+  "date": "2026-12-02",
+  "dayGan": "庚",
+  "lunar": "二〇二六年十月廿四",
+  "parseResult": {
+   "nian": 7,
+   "yue": 10,
+   "ri": 24,
+   "shi": 5
+  },
+  "shanggua": "艮",
+  "xiagua": "兑",
+  "tiGua": "艮",
+  "yongGua": "坎",
+  "zengyiGua": "坎、兑",
+  "tiandiHexiang": {
+   "topSymbol": "⚋",
+   "bottomSymbol": "⚋"
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "dayGan": "壬",
+  "lunar": "二〇二六年十月廿六",
+  "parseResult": {
+   "nian": 7,
+   "yue": 10,
+   "ri": 26,
+   "shi": 5
+  },
+  "shanggua": "震",
+  "xiagua": "兑",
+  "tiGua": "坎",
+  "yongGua": "震",
+  "zengyiGua": "坤、震",
+  "tiandiHexiang": {
+   "topSymbol": "⚋",
+   "bottomSymbol": "⚊"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "dayGan": "乙",
+  "lunar": "二〇二六年十月廿九",
+  "parseResult": {
+   "nian": 7,
+   "yue": 10,
+   "ri": 29,
+   "shi": 5
+  },
+  "shanggua": "巽",
+  "xiagua": "坎",
+  "tiGua": "坎",
+  "yongGua": "艮",
+  "zengyiGua": "离、艮",
+  "tiandiHexiang": {
+   "topSymbol": "⚊",
+   "bottomSymbol": "⚊"
+  }
+ },
+ {
+  "date": "2026-12-08",
+  "dayGan": "丙",
+  "lunar": "二〇二六年十月三十",
+  "parseResult": {
+   "nian": 7,
+   "yue": 10,
+   "ri": 30,
+   "shi": 5
+  },
+  "shanggua": "震",
+  "xiagua": "兑",
+  "tiGua": "离",
+  "yongGua": "兑",
+  "zengyiGua": "坤、震",
+  "tiandiHexiang": {
+   "topSymbol": "⚋",
+   "bottomSymbol": "⚊"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "dayGan": "丁",
+  "lunar": "二〇二六年冬月初一",
+  "parseResult": {
+   "nian": 7,
+   "yue": 11,
+   "ri": 1,
+   "shi": 5
+  },
+  "shanggua": "坎",
+  "xiagua": "乾",
+  "tiGua": "艮",
+  "yongGua": "震",
+  "zengyiGua": "坤、震",
+  "tiandiHexiang": {
+   "topSymbol": "⚋",
+   "bottomSymbol": "⚊"
+  }
+ }
+]
