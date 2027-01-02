@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 丁未 壬辰 甲辰",
+  "baZiArray": [
+   "丁未",
+   "丁未",
+   "壬辰",
+   "甲辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "壬辰",
+    "score": 230
+   },
+   {
+    "ganZhi": "甲辰",
+    "score": 220
+   }
+  ],
+  "totalScore": 970,
+  "closestScore": 970,
+  "explanation": "马上英雄展玉鞭，清高名誉世间权。逍遥快乐神仙客，衣紫荣华羡少年。"
+ }
+}

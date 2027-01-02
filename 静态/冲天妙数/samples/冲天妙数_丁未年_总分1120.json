@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 丙午 己巳 己巳",
+  "baZiArray": [
+   "丁未",
+   "丙午",
+   "己巳",
+   "己巳"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "己巳",
+    "score": 290
+   },
+   {
+    "ganZhi": "己巳",
+    "score": 290
+   }
+  ],
+  "totalScore": 1120,
+  "closestScore": 1120,
+  "explanation": "身旺印重，官轻为病；少年不发，中年苦痛。"
+ }
+}

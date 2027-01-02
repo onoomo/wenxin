@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 庚戌 壬申 甲辰",
+  "baZiArray": [
+   "丁未",
+   "庚戌",
+   "壬申",
+   "甲辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "庚戌",
+    "score": 110
+   },
+   {
+    "ganZhi": "壬申",
+    "score": 250
+   },
+   {
+    "ganZhi": "甲辰",
+    "score": 220
+   }
+  ],
+  "totalScore": 840,
+  "closestScore": 840,
+  "explanation": "平地声名乡廓传，身闲心乐有余钱。宦门合显为官职，富贵还须倚仗权。"
+ }
+}

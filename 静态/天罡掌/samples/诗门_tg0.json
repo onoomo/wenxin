@@ -1,0 +1,891 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "date": "2027-01-02",
+  "time": "08:30",
+  "pan": {
+   "solarText": "2027-01-02 08:30",
+   "solarDate": "2027-01-02",
+   "timeStr": "08:30",
+   "lunarText": "丙午年 冬月廿五 · 辰时",
+   "lunarMonth": 11,
+   "isLeapMonth": false,
+   "lunarMonthName": "冬月",
+   "lunarDay": 25,
+   "lunarDayCn": "廿五",
+   "hourDz": "辰",
+   "yearGanZhi": "丙午",
+   "dayGanZhi": "辛巳",
+   "timeGanZhi": "壬辰",
+   "monthStartDz": "卯",
+   "monthStartDzIdx": 3,
+   "dayDz": "卯",
+   "dayDzIdx": 3,
+   "hourGongDz": "未",
+   "hourGongDzIdx": 7,
+   "gangDz": "午",
+   "gangDzIdx": 6,
+   "dengMingDz": "丑",
+   "dengMingDzIdx": 1,
+   "dengMingZhen": false,
+   "shenHouDz": "寅",
+   "shenHouDzIdx": 2,
+   "shenHouZhen": false,
+   "daJiDz": "卯",
+   "daJiDzIdx": 3,
+   "daJiZhen": true,
+   "typeKey": "ji",
+   "typeLabel": "天罡加季",
+   "shortLabel": "加季",
+   "gua": {
+    "key": "ji",
+    "label": "季",
+    "title": "天罡加季",
+    "guaName": "大吉季卦",
+    "jiang": "大吉",
+    "jiangOrder": 10,
+    "wx": "金",
+    "sanhe": "巳酉丑",
+    "yingQiNum": "三六九",
+    "yingQiText": "求财三、六、九日应",
+    "shengXiao": "辰戌丑未",
+    "jueTitle": "大吉第十将总诀",
+    "juePoem": [
+     "遇十占官事不凶，文书吉利晚中营",
+     "遗财失物求西北，商贾行人定起程",
+     "家宅不安兼口舌，病人不吉见忧惊",
+     "求财买卖全无利，只存婚姻百世春"
+    ]
+   },
+   "jiangOrder": [
+    {
+     "name": "天罡",
+     "dz": "午",
+     "benGong": "辰",
+     "order": 1
+    },
+    {
+     "name": "太乙",
+     "dz": "未",
+     "benGong": "巳",
+     "order": 2
+    },
+    {
+     "name": "胜光",
+     "dz": "申",
+     "benGong": "午",
+     "order": 3
+    },
+    {
+     "name": "小吉",
+     "dz": "酉",
+     "benGong": "未",
+     "order": 4
+    },
+    {
+     "name": "传送",
+     "dz": "戌",
+     "benGong": "申",
+     "order": 5
+    },
+    {
+     "name": "从魁",
+     "dz": "亥",
+     "benGong": "酉",
+     "order": 6
+    },
+    {
+     "name": "河魁",
+     "dz": "子",
+     "benGong": "戌",
+     "order": 7
+    },
+    {
+     "name": "登明",
+     "dz": "丑",
+     "benGong": "亥",
+     "order": 8
+    },
+    {
+     "name": "神后",
+     "dz": "寅",
+     "benGong": "子",
+     "order": 9
+    },
+    {
+     "name": "大吉",
+     "dz": "卯",
+     "benGong": "丑",
+     "order": 10
+    }
+   ],
+   "dayXunKong": "申酉",
+   "timeXunKong": "午未",
+   "kongHits": [
+    {
+     "kind": "time",
+     "text": "天罡宫（午）值时上空亡"
+    },
+    {
+     "kind": "time",
+     "text": "占时宫（未）值时上空亡"
+    }
+   ],
+   "palaceCells": [
+    {
+     "dzIdx": 0,
+     "dz": "子",
+     "wx": "水",
+     "wxColor": "#2E6FA8",
+     "jiang": "河魁",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 3
+    },
+    {
+     "dzIdx": 1,
+     "dz": "丑",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "登明",
+     "isSiZhong": false,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 2
+    },
+    {
+     "dzIdx": 2,
+     "dz": "寅",
+     "wx": "木",
+     "wxColor": "#2B8A57",
+     "jiang": "神后",
+     "isSiZhong": false,
+     "isKeyJiang": true,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 1
+    },
+    {
+     "dzIdx": 3,
+     "dz": "卯",
+     "wx": "木",
+     "wxColor": "#2B8A57",
+     "jiang": "大吉",
+     "isSiZhong": true,
+     "isKeyJiang": true,
+     "isMonthStart": true,
+     "isDayGong": true,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": true,
+     "marks": [
+      {
+       "k": "月",
+       "label": "初一"
+      },
+      {
+       "k": "日",
+       "label": "日宫"
+      }
+     ],
+     "row": 3,
+     "col": 1
+    },
+    {
+     "dzIdx": 4,
+     "dz": "辰",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 2,
+     "col": 1
+    },
+    {
+     "dzIdx": 5,
+     "dz": "巳",
+     "wx": "火",
+     "wxColor": "#C9382B",
+     "jiang": "",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 1
+    },
+    {
+     "dzIdx": 6,
+     "dz": "午",
+     "wx": "火",
+     "wxColor": "#C9382B",
+     "jiang": "天罡",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": true,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "罡",
+       "label": "起罡"
+      }
+     ],
+     "row": 1,
+     "col": 2
+    },
+    {
+     "dzIdx": 7,
+     "dz": "未",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "太乙",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": true,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [
+      {
+       "k": "时",
+       "label": "时宫"
+      }
+     ],
+     "row": 1,
+     "col": 3
+    },
+    {
+     "dzIdx": 8,
+     "dz": "申",
+     "wx": "金",
+     "wxColor": "#B8860B",
+     "jiang": "胜光",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 1,
+     "col": 4
+    },
+    {
+     "dzIdx": 9,
+     "dz": "酉",
+     "wx": "金",
+     "wxColor": "#B8860B",
+     "jiang": "小吉",
+     "isSiZhong": true,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 2,
+     "col": 4
+    },
+    {
+     "dzIdx": 10,
+     "dz": "戌",
+     "wx": "土",
+     "wxColor": "#9C6B2E",
+     "jiang": "传送",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 3,
+     "col": 4
+    },
+    {
+     "dzIdx": 11,
+     "dz": "亥",
+     "wx": "水",
+     "wxColor": "#2E6FA8",
+     "jiang": "从魁",
+     "isSiZhong": false,
+     "isKeyJiang": false,
+     "isMonthStart": false,
+     "isDayGong": false,
+     "isHourGong": false,
+     "isGangGong": false,
+     "isFaYongZhen": false,
+     "marks": [],
+     "row": 4,
+     "col": 4
+    }
+   ],
+   "jiangNumMap": {
+    "天罡": "01",
+    "太乙": "02",
+    "胜光": "03",
+    "小吉": "04",
+    "传送": "05",
+    "从魁": "06",
+    "河魁": "07",
+    "登明": "08",
+    "神后": "09",
+    "大吉": "10"
+   }
+  },
+  "askId": "tg0",
+  "poemView": {
+   "poem": {
+    "id": "tg0",
+    "name": "占行人",
+    "group": "行人音信",
+    "meng": "天罡加孟身不動",
+    "zhong": "加仲之時半路來",
+    "ji": "加季之時即便至",
+    "lines": [
+     "天罡加孟身不動，加仲之時半路來",
+     "加季之時即便至，君行須記此三時"
+    ],
+    "special": false,
+    "note": ""
+   },
+   "curText": "加季之時即便至",
+   "rows": [
+    {
+     "isTag": false,
+     "text": "天罡加孟身不動，加仲之時半路來",
+     "segments": [
+      {
+       "t": "天罡加孟身不動，加仲之時半路來",
+       "on": false
+      }
+     ],
+     "hasOn": false
+    },
+    {
+     "isTag": false,
+     "text": "加季之時即便至，君行須記此三時",
+     "segments": [
+      {
+       "t": "加季之時即便至",
+       "on": true
+      },
+      {
+       "t": "，君行須記此三時",
+       "on": false
+      }
+     ],
+     "hasOn": true
+    }
+   ],
+   "key": "ji"
+  },
+  "zongGuaCur": {
+   "key": "meng",
+   "label": "孟",
+   "title": "天罡加孟",
+   "guaName": "登明孟卦",
+   "jiang": "登明",
+   "jiangOrder": 8,
+   "wx": "木",
+   "sanhe": "亥卯未",
+   "yingQiNum": "一五七",
+   "yingQiText": "求财一、五、七日应",
+   "shengXiao": "寅申巳亥",
+   "jueTitle": "登明第八将总诀",
+   "juePoem": [
+    "遇八占官词进身，文书谋望主光荣",
+    "行人未至应无恙，病者虚惊次太平",
+    "家宅安宁财利少，经营未定后还成",
+    "南方失物宜寻觅，若问婚姻说不成"
+   ]
+  },
+  "zongKey": "meng",
+  "poemGroups": [
+   "行人音信",
+   "宴饮食酒",
+   "出行道路",
+   "天时晴雨",
+   "疾病医药",
+   "人事杂占",
+   "射覆杂占",
+   "走失盗贼",
+   "婚姻胎产",
+   "官讼文书",
+   "求财交易",
+   "流年运势",
+   "家宅灵异",
+   "家宅迁居"
+  ],
+  "monthRhyme": "正九寻牛五月鸡，二八须教鼠相叽；三七亥宫君须记，四六寻推便起戌；十月十二寅宫起，十一山中打兔归。",
+  "poemCatalog": [
+   {
+    "id": "tg0",
+    "name": "占行人",
+    "group": "行人音信"
+   },
+   {
+    "id": "tg1",
+    "name": "占人去否",
+    "group": "行人音信"
+   },
+   {
+    "id": "tg2",
+    "name": "占路上等行人",
+    "group": "行人音信"
+   },
+   {
+    "id": "tg3",
+    "name": "占请客来否",
+    "group": "行人音信"
+   },
+   {
+    "id": "tg4",
+    "name": "占人在家否",
+    "group": "行人音信"
+   },
+   {
+    "id": "tg25",
+    "name": "占报信真假",
+    "group": "行人音信"
+   },
+   {
+    "id": "tg5",
+    "name": "占往人家有酒无",
+    "group": "宴饮食酒"
+   },
+   {
+    "id": "tg6",
+    "name": "占酒好否",
+    "group": "宴饮食酒"
+   },
+   {
+    "id": "tg8",
+    "name": "占出行吉凶",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg9",
+    "name": "占出行遇人",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg10",
+    "name": "占合伴",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg11",
+    "name": "占三叉路口",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg12",
+    "name": "占过深山",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg13",
+    "name": "占大水无渡",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg14",
+    "name": "占渡船在岸否",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg15",
+    "name": "占车船损害何处",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg16",
+    "name": "占解店宿泊",
+    "group": "出行道路"
+   },
+   {
+    "id": "tg17",
+    "name": "占天时几时晴",
+    "group": "天时晴雨"
+   },
+   {
+    "id": "tg18",
+    "name": "占祈雨有无",
+    "group": "天时晴雨"
+   },
+   {
+    "id": "tg19",
+    "name": "占天晴雨",
+    "group": "天时晴雨"
+   },
+   {
+    "id": "tg20",
+    "name": "占久雨不晴",
+    "group": "天时晴雨"
+   },
+   {
+    "id": "tg21",
+    "name": "占病轻重",
+    "group": "疾病医药"
+   },
+   {
+    "id": "tg22",
+    "name": "占问病男女",
+    "group": "疾病医药"
+   },
+   {
+    "id": "tg23",
+    "name": "占病人生死",
+    "group": "疾病医药"
+   },
+   {
+    "id": "tg24",
+    "name": "占何方得病",
+    "group": "疾病医药"
+   },
+   {
+    "id": "tg7",
+    "name": "占借物肯否",
+    "group": "人事杂占"
+   },
+   {
+    "id": "tg26",
+    "name": "占手有物无物",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg27",
+    "name": "占猜物虚实",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg28",
+    "name": "占猜手中何物",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg29",
+    "name": "占猜物单双",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg30",
+    "name": "占碗中有水无",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg31",
+    "name": "占使杖倒而不倒",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg32",
+    "name": "占盂仰覆",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg33",
+    "name": "占睡卧仰覆",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg34",
+    "name": "占物在水沉浮",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg35",
+    "name": "占物高低处所",
+    "group": "射覆杂占"
+   },
+   {
+    "id": "tg36",
+    "name": "占走失",
+    "group": "走失盗贼"
+   },
+   {
+    "id": "tg37",
+    "name": "占失物",
+    "group": "走失盗贼"
+   },
+   {
+    "id": "tg38",
+    "name": "占失物何方",
+    "group": "走失盗贼"
+   },
+   {
+    "id": "tg39",
+    "name": "占贼去",
+    "group": "走失盗贼"
+   },
+   {
+    "id": "tg40",
+    "name": "占盗贼",
+    "group": "走失盗贼"
+   },
+   {
+    "id": "tg41",
+    "name": "贼游方",
+    "group": "走失盗贼"
+   },
+   {
+    "id": "tg42",
+    "name": "占婚姻",
+    "group": "婚姻胎产"
+   },
+   {
+    "id": "tg43",
+    "name": "占女貌美丑",
+    "group": "婚姻胎产"
+   },
+   {
+    "id": "tg44",
+    "name": "占胎产迟速",
+    "group": "婚姻胎产"
+   },
+   {
+    "id": "tg45",
+    "name": "占生产男女吉凶",
+    "group": "婚姻胎产"
+   },
+   {
+    "id": "tg46",
+    "name": "占辨生产男女",
+    "group": "婚姻胎产"
+   },
+   {
+    "id": "tg47",
+    "name": "占拜谒贵人",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg48",
+    "name": "占文书",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg49",
+    "name": "占官事急慢",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg50",
+    "name": "占词讼吉凶",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg51",
+    "name": "占避罪",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg52",
+    "name": "占相知犯罪吉凶",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg53",
+    "name": "占漏税",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg54",
+    "name": "占对问有罪无",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg55",
+    "name": "占逃躲是非",
+    "group": "官讼文书"
+   },
+   {
+    "id": "tg56",
+    "name": "占求财有无",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg57",
+    "name": "占讨债得否",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg58",
+    "name": "占买卖利否",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg59",
+    "name": "占交易成否",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg60",
+    "name": "占买物",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg61",
+    "name": "占赌博",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg62",
+    "name": "占博弈立何方",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg63",
+    "name": "占捕猎",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg64",
+    "name": "占猎物左右",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg65",
+    "name": "占捕鱼",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg66",
+    "name": "占讨蚕种",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg67",
+    "name": "占流年否泰",
+    "group": "流年运势"
+   },
+   {
+    "id": "tg68",
+    "name": "占财能",
+    "group": "求财交易"
+   },
+   {
+    "id": "tg69",
+    "name": "占祀神",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg70",
+    "name": "占路见不详",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg71",
+    "name": "占见怪异不祥",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg72",
+    "name": "占雀噪",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg73",
+    "name": "占鸦鸣",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg74",
+    "name": "占鼠如鸭鸣",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg75",
+    "name": "占甑鸣",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg76",
+    "name": "占见蛇相会",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg77",
+    "name": "占蛇入屋",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg78",
+    "name": "占狐狸咬尾",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg79",
+    "name": "占眼跳",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg80",
+    "name": "占耳热",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg81",
+    "name": "占事忧喜何人",
+    "group": "流年运势"
+   },
+   {
+    "id": "tg82",
+    "name": "占住屋吉凶",
+    "group": "家宅灵异"
+   },
+   {
+    "id": "tg83",
+    "name": "占迁居",
+    "group": "家宅迁居"
+   },
+   {
+    "id": "tg84",
+    "name": "占迁坟",
+    "group": "家宅迁居"
+   },
+   {
+    "id": "tg85",
+    "name": "占讨物（原题残缺）",
+    "group": "家宅迁居"
+   }
+  ]
+ }
+}

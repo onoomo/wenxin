@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 癸丑 癸丑 丙辰",
+  "baZiArray": [
+   "丁未",
+   "癸丑",
+   "癸丑",
+   "丙辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "癸丑",
+    "score": 190
+   },
+   {
+    "ganZhi": "癸丑",
+    "score": 190
+   },
+   {
+    "ganZhi": "丙辰",
+    "score": 290
+   }
+  ],
+  "totalScore": 930,
+  "closestScore": 930,
+  "explanation": "微官不就有安排， 爵禄荣显何挂怀。若至官显发达处，自有封号恩阙来。"
+ }
+}

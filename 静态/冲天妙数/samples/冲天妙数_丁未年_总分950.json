@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 庚戌 庚辰 庚辰",
+  "baZiArray": [
+   "丁未",
+   "庚戌",
+   "庚辰",
+   "庚辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "庚戌",
+    "score": 110
+   },
+   {
+    "ganZhi": "庚辰",
+    "score": 290
+   },
+   {
+    "ganZhi": "庚辰",
+    "score": 290
+   }
+  ],
+  "totalScore": 950,
+  "closestScore": 950,
+  "explanation": "朱衣旗棒杰中豪，脱却蓝衫挂锦袍。命载威权多富贵。名播乡邦禄位高。"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "乙巳 己丑 癸未 庚申",
+  "baZiArray": [
+   "乙巳",
+   "己丑",
+   "癸未",
+   "庚申"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "乙巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "己丑",
+    "score": 140
+   },
+   {
+    "ganZhi": "癸未",
+    "score": 190
+   },
+   {
+    "ganZhi": "庚申",
+    "score": 110
+   }
+  ],
+  "totalScore": 610,
+  "closestScore": 610,
+  "explanation": "忧愁过日禄平平，难靠亲人独自成。伏侍上人缘可取，微权近贵有虚名。"
+ }
+}

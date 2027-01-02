@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "乙巳 己丑 丁亥 庚子",
+  "baZiArray": [
+   "乙巳",
+   "己丑",
+   "丁亥",
+   "庚子"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "乙巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "己丑",
+    "score": 140
+   },
+   {
+    "ganZhi": "丁亥",
+    "score": 140
+   },
+   {
+    "ganZhi": "庚子",
+    "score": 140
+   }
+  ],
+  "totalScore": 590,
+  "closestScore": 590,
+  "explanation": "祖业飘零财难管，箱里常空柜不满。心中烦恼未曾说，只嫌臂长衫袖短。"
+ }
+}

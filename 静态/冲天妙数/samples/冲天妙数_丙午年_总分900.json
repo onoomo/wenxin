@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丙午 丁酉 辛丑 壬辰",
+  "baZiArray": [
+   "丙午",
+   "丁酉",
+   "辛丑",
+   "壬辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "丁酉",
+    "score": 140
+   },
+   {
+    "ganZhi": "辛丑",
+    "score": 250
+   },
+   {
+    "ganZhi": "壬辰",
+    "score": 230
+   }
+  ],
+  "totalScore": 900,
+  "closestScore": 900,
+  "explanation": "清秀人物显门槐，福禄悠悠甚有财。美质有权人堪羡，命中有位自然获。"
+ }
+}

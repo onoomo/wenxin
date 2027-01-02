@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丙午 戊戌 己巳 己巳",
+  "baZiArray": [
+   "丙午",
+   "戊戌",
+   "己巳",
+   "己巳"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "戊戌",
+    "score": 250
+   },
+   {
+    "ganZhi": "己巳",
+    "score": 290
+   },
+   {
+    "ganZhi": "己巳",
+    "score": 290
+   }
+  ],
+  "totalScore": 1110,
+  "closestScore": 1110,
+  "explanation": "窗前明月，自似高洁；三杯酒下，才气敏捷。"
+ }
+}

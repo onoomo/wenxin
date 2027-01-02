@@ -1,0 +1,57 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": [
+  {
+   "baZiInfo": {
+    "bazi": {
+     "year": {
+      "gan": "丙",
+      "zhi": "午",
+      "naYin": "天河水"
+     },
+     "month": {
+      "gan": "辛",
+      "zhi": "丑",
+      "naYin": "壁上土"
+     },
+     "day": {
+      "gan": "辛",
+      "zhi": "卯",
+      "naYin": "松柏木",
+      "xunkong": "午未空"
+     },
+     "time": {
+      "gan": "乙",
+      "zhi": "未",
+      "naYin": "沙中金"
+     }
+    },
+    "lunarDate": "二〇二六年腊月初五",
+    "solarDate": "2027-01-12",
+    "lunarToNum": "2026-12-5",
+    "dayXun": "甲申",
+    "jieQi": "小寒"
+   },
+   "info": {
+    "zhu": {
+     "gan28guaText": "巽",
+     "bashen": "龙",
+     "wuxing": "木",
+     "wangshuai": "囚",
+     "wuxingColor": "green"
+    },
+    "ke": {
+     "gan28guaText": "艮",
+     "bashen": "虎",
+     "wuxing": "土",
+     "wangshuai": "旺",
+     "wuxingColor": "brown"
+    },
+    "relationship": "主克客",
+    "jiXiong": "小吉",
+    "zhangsheng": "衰"
+   }
+  }
+ ]
+}

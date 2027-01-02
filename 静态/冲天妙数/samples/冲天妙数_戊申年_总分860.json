@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "戊申 丁巳 癸丑 丙辰",
+  "baZiArray": [
+   "戊申",
+   "丁巳",
+   "癸丑",
+   "丙辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "戊申",
+    "score": 240
+   },
+   {
+    "ganZhi": "丁巳",
+    "score": 140
+   },
+   {
+    "ganZhi": "癸丑",
+    "score": 190
+   },
+   {
+    "ganZhi": "丙辰",
+    "score": 290
+   }
+  ],
+  "totalScore": 860,
+  "closestScore": 860,
+  "explanation": "此数身高人难亲， 或居云外踏红尘。家有银钱共斗数，福禄悠悠自太平。"
+ }
+}

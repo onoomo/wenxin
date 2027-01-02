@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 丁未 甲辰 戊辰",
+  "baZiArray": [
+   "丁未",
+   "丁未",
+   "甲辰",
+   "戊辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "甲辰",
+    "score": 220
+   },
+   {
+    "ganZhi": "戊辰",
+    "score": 220
+   }
+  ],
+  "totalScore": 960,
+  "closestScore": 960,
+  "explanation": "注定奇芳有异名， 四达超群出规行。莫使牢笼图分外。自然天赐福悠悠。"
+ }
+}

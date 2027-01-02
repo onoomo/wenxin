@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 癸丑 辛亥 壬辰",
+  "baZiArray": [
+   "丁未",
+   "癸丑",
+   "辛亥",
+   "壬辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "癸丑",
+    "score": 190
+   },
+   {
+    "ganZhi": "辛亥",
+    "score": 140
+   },
+   {
+    "ganZhi": "壬辰",
+    "score": 230
+   }
+  ],
+  "totalScore": 820,
+  "closestScore": 820,
+  "explanation": "前程注定有家业，须防他乡人口灾。小职名位终有望，迎门财宝自然来。"
+ }
+}

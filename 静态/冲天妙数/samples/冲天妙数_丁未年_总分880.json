@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 庚戌 戊辰 丙辰",
+  "baZiArray": [
+   "丁未",
+   "庚戌",
+   "戊辰",
+   "丙辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "庚戌",
+    "score": 110
+   },
+   {
+    "ganZhi": "戊辰",
+    "score": 220
+   },
+   {
+    "ganZhi": "丙辰",
+    "score": 290
+   }
+  ],
+  "totalScore": 880,
+  "closestScore": 880,
+  "explanation": "此数公门可立身，生有宦相不忧贫。财帛虽有自固有，分宜成受何愧心。"
+ }
+}

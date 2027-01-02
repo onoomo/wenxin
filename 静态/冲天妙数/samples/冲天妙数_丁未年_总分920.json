@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 癸丑 乙卯 庚辰",
+  "baZiArray": [
+   "丁未",
+   "癸丑",
+   "乙卯",
+   "庚辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "癸丑",
+    "score": 190
+   },
+   {
+    "ganZhi": "乙卯",
+    "score": 180
+   },
+   {
+    "ganZhi": "庚辰",
+    "score": 290
+   }
+  ],
+  "totalScore": 920,
+  "closestScore": 920,
+  "explanation": "自有名声不虚传，幼年莫不似英贤。富贵穷通安于命，须学古人足心田。"
+ }
+}

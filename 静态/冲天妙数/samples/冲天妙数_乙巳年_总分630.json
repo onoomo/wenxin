@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "乙巳 戊子 丁丑 庚戌",
+  "baZiArray": [
+   "乙巳",
+   "戊子",
+   "丁丑",
+   "庚戌"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "乙巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "戊子",
+    "score": 200
+   },
+   {
+    "ganZhi": "丁丑",
+    "score": 150
+   },
+   {
+    "ganZhi": "庚戌",
+    "score": 110
+   }
+  ],
+  "totalScore": 630,
+  "closestScore": 630,
+  "explanation": "数中应主受清高，行遍他乡身自陶。偶得上人垂雇点，吉星临遇祸星消。"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 壬寅 辛未 壬辰",
+  "baZiArray": [
+   "丁未",
+   "壬寅",
+   "辛未",
+   "壬辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "壬寅",
+    "score": 240
+   },
+   {
+    "ganZhi": "辛未",
+    "score": 160
+   },
+   {
+    "ganZhi": "壬辰",
+    "score": 230
+   }
+  ],
+  "totalScore": 890,
+  "closestScore": 890,
+  "explanation": "此数之中最为高，欲求进步何须劳。自有贵人相扶助， 到底自然乐滔滔。"
+ }
+}

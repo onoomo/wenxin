@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "己酉 乙亥 庚戌 丁亥",
+  "baZiArray": [
+   "己酉",
+   "乙亥",
+   "庚戌",
+   "丁亥"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "己酉",
+    "score": 180
+   },
+   {
+    "ganZhi": "乙亥",
+    "score": 140
+   },
+   {
+    "ganZhi": "庚戌",
+    "score": 110
+   },
+   {
+    "ganZhi": "丁亥",
+    "score": 140
+   }
+  ],
+  "totalScore": 570,
+  "closestScore": 570,
+  "explanation": "命中却注受孤单，苦薄衣衫任冷寒。幸喜外人来顾代，执离家业受艰难。"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丙午 癸巳 壬寅 甲辰",
+  "baZiArray": [
+   "丙午",
+   "癸巳",
+   "壬寅",
+   "甲辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "癸巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "壬寅",
+    "score": 240
+   },
+   {
+    "ganZhi": "甲辰",
+    "score": 220
+   }
+  ],
+  "totalScore": 910,
+  "closestScore": 910,
+  "explanation": "仙鹤穿林小职名，碧云家业独自成。堪作九流儒士客，雍雍俊雅显门庭。"
+ }
+}

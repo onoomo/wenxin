@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 癸丑 丁巳 甲辰",
+  "baZiArray": [
+   "丁未",
+   "癸丑",
+   "丁巳",
+   "甲辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "癸丑",
+    "score": 190
+   },
+   {
+    "ganZhi": "丁巳",
+    "score": 140
+   },
+   {
+    "ganZhi": "甲辰",
+    "score": 220
+   }
+  ],
+  "totalScore": 810,
+  "closestScore": 810,
+  "explanation": "数内清高主贵妻，钱财广多有盈余。须防囊物人侵取，外患交加当自知。"
+ }
+}

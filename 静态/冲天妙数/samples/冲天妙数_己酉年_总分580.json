@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "己酉 丁卯 丁酉 庚戌",
+  "baZiArray": [
+   "己酉",
+   "丁卯",
+   "丁酉",
+   "庚戌"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "己酉",
+    "score": 180
+   },
+   {
+    "ganZhi": "丁卯",
+    "score": 150
+   },
+   {
+    "ganZhi": "丁酉",
+    "score": 140
+   },
+   {
+    "ganZhi": "庚戌",
+    "score": 110
+   }
+  ],
+  "totalScore": 580,
+  "closestScore": 580,
+  "explanation": "他乡寄旅望相知，却被旁人讲是非。寻得十文去一贯，晨昏不悦强支持。"
+ }
+}

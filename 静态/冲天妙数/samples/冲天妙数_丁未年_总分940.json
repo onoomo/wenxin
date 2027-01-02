@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 壬寅 癸酉 丙辰",
+  "baZiArray": [
+   "丁未",
+   "壬寅",
+   "癸酉",
+   "丙辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "壬寅",
+    "score": 240
+   },
+   {
+    "ganZhi": "癸酉",
+    "score": 150
+   },
+   {
+    "ganZhi": "丙辰",
+    "score": 290
+   }
+  ],
+  "totalScore": 940,
+  "closestScore": 940,
+  "explanation": "英雄豪气显清奇，望登青袍着紫衣。腰系黄金万人上，须当循法免灾异。"
+ }
+}

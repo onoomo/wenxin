@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 丁未 壬寅 甲辰",
+  "baZiArray": [
+   "丁未",
+   "丁未",
+   "壬寅",
+   "甲辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "壬寅",
+    "score": 240
+   },
+   {
+    "ganZhi": "甲辰",
+    "score": 220
+   }
+  ],
+  "totalScore": 980,
+  "closestScore": 980,
+  "explanation": "珠履金门贵莫当，库满珍珠谷满仓。金鞭玉辔英华著，此数登高大醉乡。"
+ }
+}

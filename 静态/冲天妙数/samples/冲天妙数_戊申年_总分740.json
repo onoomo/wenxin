@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "戊申 丁巳 丁酉 甲辰",
+  "baZiArray": [
+   "戊申",
+   "丁巳",
+   "丁酉",
+   "甲辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "戊申",
+    "score": 240
+   },
+   {
+    "ganZhi": "丁巳",
+    "score": 140
+   },
+   {
+    "ganZhi": "丁酉",
+    "score": 140
+   },
+   {
+    "ganZhi": "甲辰",
+    "score": 220
+   }
+  ],
+  "totalScore": 740,
+  "closestScore": 740,
+  "explanation": "性气虽刚数不强，田园纵有岂能长。逍遥快乐云边客，蹭登之时空自忙。"
+ }
+}

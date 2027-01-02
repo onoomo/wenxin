@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "戊申 丁巳 癸卯 丙辰",
+  "baZiArray": [
+   "戊申",
+   "丁巳",
+   "癸卯",
+   "丙辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "戊申",
+    "score": 240
+   },
+   {
+    "ganZhi": "丁巳",
+    "score": 140
+   },
+   {
+    "ganZhi": "癸卯",
+    "score": 180
+   },
+   {
+    "ganZhi": "丙辰",
+    "score": 290
+   }
+  ],
+  "totalScore": 850,
+  "closestScore": 850,
+  "explanation": "独干家园小职名，提携合象贵人钦。他乡并立庄田业，举步踌躇四顾行。"
+ }
+}

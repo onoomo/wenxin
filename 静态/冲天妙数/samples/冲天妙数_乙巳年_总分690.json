@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "乙巳 己丑 辛卯 壬辰",
+  "baZiArray": [
+   "乙巳",
+   "己丑",
+   "辛卯",
+   "壬辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "乙巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "己丑",
+    "score": 140
+   },
+   {
+    "ganZhi": "辛卯",
+    "score": 150
+   },
+   {
+    "ganZhi": "壬辰",
+    "score": 230
+   }
+  ],
+  "totalScore": 690,
+  "closestScore": 690,
+  "explanation": "此数之中可立身，近官近贵有奇文。堪作清闲儒士客，巧妙机关可出群。"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丙午 辛丑 丙午 壬辰",
+  "baZiArray": [
+   "丙午",
+   "辛丑",
+   "丙午",
+   "壬辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "辛丑",
+    "score": 250
+   },
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "壬辰",
+    "score": 230
+   }
+  ],
+  "totalScore": 1040,
+  "closestScore": 1010,
+  "explanation": "日行八百，可称英雄；床头金尽，灰心欠通。"
+ }
+}

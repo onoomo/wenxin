@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丙午 丁酉 丁酉 甲辰",
+  "baZiArray": [
+   "丙午",
+   "丁酉",
+   "丁酉",
+   "甲辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丙午",
+    "score": 280
+   },
+   {
+    "ganZhi": "丁酉",
+    "score": 140
+   },
+   {
+    "ganZhi": "丁酉",
+    "score": 140
+   },
+   {
+    "ganZhi": "甲辰",
+    "score": 220
+   }
+  ],
+  "totalScore": 780,
+  "closestScore": 780,
+  "explanation": "丰衣足食自然有，宅舍兴隆旺人口 。快乐清闲命所致，囊内资财安分守。"
+ }
+}

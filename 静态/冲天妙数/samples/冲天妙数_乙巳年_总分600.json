@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "乙巳 己丑 己丑 丁卯",
+  "baZiArray": [
+   "乙巳",
+   "己丑",
+   "己丑",
+   "丁卯"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "乙巳",
+    "score": 170
+   },
+   {
+    "ganZhi": "己丑",
+    "score": 140
+   },
+   {
+    "ganZhi": "己丑",
+    "score": 140
+   },
+   {
+    "ganZhi": "丁卯",
+    "score": 150
+   }
+  ],
+  "totalScore": 600,
+  "closestScore": 600,
+  "explanation": "胸中烦恼事难全，一旦荣华似一年。欲把青趺强攒积，耗散浑如焚纸钱。"
+ }
+}

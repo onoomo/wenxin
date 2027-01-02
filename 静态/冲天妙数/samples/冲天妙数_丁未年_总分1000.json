@@ -1,0 +1,34 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZi": "丁未 壬寅 戊寅 丙辰",
+  "baZiArray": [
+   "丁未",
+   "壬寅",
+   "戊寅",
+   "丙辰"
+  ],
+  "scoreDetails": [
+   {
+    "ganZhi": "丁未",
+    "score": 260
+   },
+   {
+    "ganZhi": "壬寅",
+    "score": 240
+   },
+   {
+    "ganZhi": "戊寅",
+    "score": 210
+   },
+   {
+    "ganZhi": "丙辰",
+    "score": 290
+   }
+  ],
+  "totalScore": 1000,
+  "closestScore": 1000,
+  "explanation": "偏枯之命，也能兴腾；但是不久，一世难胜。"
+ }
+}
