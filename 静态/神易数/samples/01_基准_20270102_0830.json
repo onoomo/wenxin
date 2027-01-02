@@ -1,0 +1,221 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baseInfo": {
+   "yearGanzhi": "丁未",
+   "secretSys": [
+    [
+     "坎",
+     "离",
+     "艮"
+    ],
+    [
+     "坎",
+     527,
+     "兑"
+    ],
+    [
+     "离",
+     "艮*",
+     "艮"
+    ]
+   ]
+  },
+  "baZiInfo": {
+   "bazi": {
+    "bazi": "丙午 庚子 辛巳 壬辰",
+    "year": {
+     "gan": "丙",
+     "ganColor": "red",
+     "zhi": "午",
+     "zhiColor": "red",
+     "naYin": "天河水",
+     "xunkong": "寅卯"
+    },
+    "month": {
+     "gan": "庚",
+     "ganColor": "yellow",
+     "zhi": "子",
+     "zhiColor": "blue",
+     "naYin": "壁上土",
+     "xunkong": "辰巳"
+    },
+    "day": {
+     "gan": "辛",
+     "ganColor": "yellow",
+     "zhi": "巳",
+     "zhiColor": "red",
+     "naYin": "白蜡金",
+     "xunkong": "申酉"
+    },
+    "time": {
+     "gan": "壬",
+     "ganColor": "blue",
+     "zhi": "辰",
+     "zhiColor": "brown",
+     "naYin": "长流水",
+     "xunkong": "午未"
+    }
+   },
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "dayXun": "甲戌"
+  },
+  "yuanYongJiInfo": {
+   "realMapArray": "卦内 元神(震)与用神(兑) 相冲\r\n卦内 用神(兑)与忌神(巽) 六合\r\n",
+   "yuan": {
+    "wangShuai": "相",
+    "zhangSheng": "病",
+    "shenSha": [
+     [
+      [
+       "天蓬"
+      ],
+      [
+       "天禄",
+       "天财"
+      ],
+      [
+       "飞禄",
+       "天财"
+      ],
+      [
+       "天贵"
+      ]
+     ],
+     [
+      [
+       "天喜",
+       "天猷",
+       "花柳"
+      ],
+      [],
+      [
+       "天猷"
+      ],
+      []
+     ]
+    ],
+    "data": {
+     "cz": [
+      "卯"
+     ],
+     "sh": "亥 卯 未",
+     "month": "十、二、六",
+     "color": "green",
+     "text": "震",
+     "num": 5,
+     "model": "木",
+     "postion": "东"
+    }
+   },
+   "yong": {
+    "wangShuai": "休",
+    "zhangSheng": "长生",
+    "shenSha": [
+     [
+      [
+       "天贵",
+       "天财"
+      ],
+      [
+       "天刃"
+      ],
+      [
+       "正禄"
+      ],
+      [
+       "天蓬"
+      ]
+     ],
+     [
+      [],
+      [
+       "天喜",
+       "天猷",
+       "花柳"
+      ],
+      [
+       "白衣"
+      ],
+      [
+       "天猷",
+       "花柳"
+      ]
+     ]
+    ],
+    "data": {
+     "cz": [
+      "酉"
+     ],
+     "sh": "巳 酉 丑",
+     "month": "四、八、十二",
+     "color": "yellow",
+     "text": "兑",
+     "num": 2,
+     "model": "金",
+     "postion": "西"
+    }
+   },
+   "ji": {
+    "wangShuai": "相",
+    "zhangSheng": "病",
+    "shenSha": [
+     [
+      [
+       "正禄",
+       "魁元"
+      ],
+      [
+       "还元",
+       "天财"
+      ],
+      [
+       "天禄",
+       "天财"
+      ],
+      [
+       "飞禄",
+       "天贵"
+      ]
+     ],
+     [
+      [
+       "天讼",
+       "白衣"
+      ],
+      [
+       "天劫",
+       "白衣"
+      ],
+      [
+       "地禄",
+       "飞马",
+       "天喜"
+      ],
+      [
+       "地禄",
+       "天喜",
+       "天劫"
+      ]
+     ]
+    ],
+    "data": {
+     "cz": [
+      "辰",
+      "巳"
+     ],
+     "sh": "亥 卯 未",
+     "month": "十、二、六",
+     "color": "green",
+     "text": "巽*",
+     "num": 7,
+     "model": "木",
+     "postion": "东南"
+    }
+   }
+  }
+ }
+}

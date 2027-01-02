@@ -1,0 +1,136 @@
+{
+ "说明": "时空神断 num→八卦静态表（已验证与日期无关，含卦象/性格/方位/地支）；注意 num4/5 共性格文本、1/9 同为乾",
+ "表": {
+  "1": {
+   "text": "乾",
+   "wuxing": "金",
+   "color": "yellow",
+   "cz": [
+    "戌",
+    "亥"
+   ],
+   "position": "西北方",
+   "xingGe": "比较讲义气，好面子，比较骄傲。",
+   "num": "1",
+   "symbol": "☰",
+   "zhangSheng": "长生",
+   "wangShuai": "休"
+  },
+  "2": {
+   "text": "兑",
+   "wuxing": "金",
+   "color": "yellow",
+   "cz": [
+    "酉"
+   ],
+   "position": "西方",
+   "xingGe": "比较讲义气，好面子，比较骄傲。",
+   "num": "2",
+   "symbol": "☱",
+   "zhangSheng": "长生",
+   "wangShuai": "休"
+  },
+  "3": {
+   "text": "离",
+   "wuxing": "火",
+   "color": "red",
+   "cz": [
+    "午"
+   ],
+   "position": "南方",
+   "xingGe": "开朗，活泼，性格比较急躁，耐性差。",
+   "num": "3",
+   "symbol": "☲",
+   "zhangSheng": "临官",
+   "wangShuai": "死"
+  },
+  "4": {
+   "text": "震",
+   "wuxing": "木",
+   "color": "green",
+   "cz": [
+    "卯"
+   ],
+   "position": "东方",
+   "xingGe": "正直，善良，有正义感。",
+   "num": "4",
+   "symbol": "☳",
+   "zhangSheng": "病",
+   "wangShuai": "相"
+  },
+  "5": {
+   "text": "巽",
+   "wuxing": "木",
+   "color": "green",
+   "cz": [
+    "辰",
+    "巳"
+   ],
+   "position": "东南方",
+   "xingGe": "正直，善良，有正义感。",
+   "num": "5",
+   "symbol": "☴",
+   "zhangSheng": "病",
+   "wangShuai": "相"
+  },
+  "6": {
+   "text": "坎",
+   "wuxing": "水",
+   "color": "blue",
+   "cz": [
+    "子"
+   ],
+   "position": "北方",
+   "xingGe": "性格比较圆滑，比较好思索，比较聪明。",
+   "num": "6",
+   "symbol": "☵",
+   "zhangSheng": "绝",
+   "wangShuai": "旺"
+  },
+  "7": {
+   "text": "艮",
+   "wuxing": "土",
+   "color": "brown",
+   "cz": [
+    "丑",
+    "寅"
+   ],
+   "position": "东北方",
+   "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+   "num": "7",
+   "symbol": "☶",
+   "zhangSheng": "绝",
+   "wangShuai": "囚"
+  },
+  "8": {
+   "text": "坤",
+   "wuxing": "土",
+   "color": "brown",
+   "cz": [
+    "未",
+    "申"
+   ],
+   "position": "西南方",
+   "xingGe": "忠厚，老实，比较讲诚信，另外也可能会比较古板。",
+   "num": "8",
+   "symbol": "☷",
+   "zhangSheng": "绝",
+   "wangShuai": "囚"
+  },
+  "9": {
+   "text": "乾",
+   "wuxing": "金",
+   "color": "yellow",
+   "cz": [
+    "戌",
+    "亥"
+   ],
+   "position": "西北方",
+   "xingGe": "比较讲义气，好面子，比较骄傲。",
+   "num": "9",
+   "symbol": "☰",
+   "zhangSheng": "长生",
+   "wangShuai": "休"
+  }
+ }
+}

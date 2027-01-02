@@ -1,0 +1,111 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "calendarType": "现代历法",
+  "monthBranch": "午",
+  "lunarDay": "初一",
+  "dayInterval": 1,
+  "dayGan": "庚",
+  "dayZhi": "申",
+  "trigrams": {
+   "D": {
+    "trigram": "震",
+    "auspicious": "少吉",
+    "top": 6,
+    "mid": 6,
+    "down": 7,
+    "topIsChenYao": false,
+    "midIsChenYao": false,
+    "downIsChenYao": true,
+    "isDayTrigram": true,
+    "isChenTrigram": false
+   },
+   "C": {
+    "trigram": "坤",
+    "auspicious": "吉",
+    "top": 6,
+    "mid": 6,
+    "down": 6,
+    "topIsChenYao": false,
+    "midIsChenYao": false,
+    "downIsChenYao": false,
+    "isDayTrigram": false,
+    "isChenTrigram": false
+   },
+   "B": {
+    "trigram": "巽",
+    "auspicious": "少吉",
+    "top": 7,
+    "mid": 7,
+    "down": 6,
+    "topIsChenYao": true,
+    "midIsChenYao": true,
+    "downIsChenYao": false,
+    "isDayTrigram": false,
+    "isChenTrigram": false
+   },
+   "A": {
+    "trigram": "乾",
+    "auspicious": "少吉",
+    "top": 7,
+    "mid": 7,
+    "down": 7,
+    "topIsChenYao": true,
+    "midIsChenYao": true,
+    "downIsChenYao": true,
+    "isDayTrigram": false,
+    "isChenTrigram": false
+   }
+  },
+  "patterns": [
+   "六虚",
+   "妻夫相见（左上、右上）",
+   "妻夫相见（左下、右下）",
+   "昭穆",
+   "上毁",
+   "上毁",
+   "见遂日"
+  ],
+  "yaoXiang": [
+   "无"
+  ],
+  "lunarDate": "二〇二六年五月初一",
+  "solarDate": "2026-06-15",
+  "lunarToNum": "2026-5-1",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "沙中金",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "申",
+    "zhiColor": "yellow",
+    "naYin": "石榴木",
+    "xunkong": "子丑"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "杨柳木",
+    "xunkong": "申酉"
+   }
+  }
+ }
+}

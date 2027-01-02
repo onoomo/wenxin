@@ -1,0 +1,700 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "gender": "男",
+  "dayun": "丙午",
+  "liunian": "",
+  "liuyue": "",
+  "bazi": "丙午 庚子 辛巳 壬辰",
+  "innateNumber": 1227,
+  "acquiredNumber": 225,
+  "totalRangeNumber": 1452,
+  "meetingNumber": 1452,
+  "initialLimit": 1452,
+  "middleLimit": 1641,
+  "finalLimit": 1677,
+  "grandCycleNumber": 1529,
+  "annualNumber": null,
+  "monthlyNumber": null,
+  "innateShenSha": {
+   "number": 1227,
+   "name": "Innate",
+   "ganZhi": "庚子",
+   "items": [
+    {
+     "digit": "1",
+     "type": "gan",
+     "component": "庚",
+     "auspicious": [
+      "天数还元七",
+      "节度贵",
+      "遁飞禄",
+      "贵印",
+      "天合",
+      "太极贵"
+     ],
+     "inauspicious": [
+      "墓绝"
+     ]
+    },
+    {
+     "digit": "1",
+     "type": "zhi",
+     "component": "子",
+     "auspicious": [
+      "天富",
+      "天喜"
+     ],
+     "inauspicious": [
+      "三刑",
+      "地劫"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "gan",
+     "component": "庚",
+     "auspicious": [
+      "旺局",
+      "文星贵",
+      "喜神"
+     ],
+     "inauspicious": [
+      "羊刃"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "zhi",
+     "component": "子",
+     "auspicious": [
+      "天旌",
+      "飞马",
+      "天节",
+      "文星"
+     ],
+     "inauspicious": [
+      "耗杀",
+      "支害"
+     ]
+    }
+   ]
+  },
+  "innateJiGe": [
+   "奇偶数",
+   "三元秀气"
+  ],
+  "innateXiongGe": [],
+  "acquiredShenSha": {
+   "number": 225,
+   "name": "Acquired",
+   "ganZhi": "辛巳",
+   "items": [
+    {
+     "digit": "2",
+     "type": "gan",
+     "component": "辛",
+     "auspicious": [
+      "得位",
+      "旺局",
+      "得局",
+      "正禄",
+      "文星贵",
+      "建寅"
+     ],
+     "inauspicious": []
+    },
+    {
+     "digit": "2",
+     "type": "zhi",
+     "component": "巳",
+     "auspicious": [
+      "月德",
+      "合数"
+     ],
+     "inauspicious": [
+      "天符",
+      "地哭",
+      "撞门",
+      "三刑",
+      "孤辰"
+     ]
+    },
+    {
+     "digit": "5",
+     "type": "gan",
+     "component": "辛",
+     "auspicious": [
+      "贵禄会元",
+      "飞禄",
+      "天财",
+      "喜神"
+     ],
+     "inauspicious": [
+      "白虎"
+     ]
+    }
+   ]
+  },
+  "acquiredJiGe": [],
+  "acquiredXiongGe": [],
+  "totalRangeShenSha": {
+   "number": 1452,
+   "name": "TotalRange",
+   "ganZhi": "庚子",
+   "items": [
+    {
+     "digit": "1",
+     "type": "gan",
+     "component": "庚",
+     "auspicious": [
+      "天数还元七",
+      "节度贵",
+      "遁飞禄",
+      "贵印",
+      "天合",
+      "太极贵"
+     ],
+     "inauspicious": [
+      "墓绝"
+     ]
+    },
+    {
+     "digit": "1",
+     "type": "zhi",
+     "component": "子",
+     "auspicious": [
+      "天富",
+      "天喜"
+     ],
+     "inauspicious": [
+      "三刑",
+      "地劫"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "gan",
+     "component": "庚",
+     "auspicious": [
+      "旺局",
+      "文星贵",
+      "喜神"
+     ],
+     "inauspicious": [
+      "羊刃"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "zhi",
+     "component": "子",
+     "auspicious": [
+      "天旌",
+      "飞马",
+      "天节",
+      "文星"
+     ],
+     "inauspicious": [
+      "耗杀",
+      "支害"
+     ]
+    },
+    {
+     "digit": "4",
+     "type": "gan",
+     "component": "庚",
+     "auspicious": [
+      "福星贵",
+      "生数"
+     ],
+     "inauspicious": [
+      "天伐",
+      "阴刃",
+      "沐浴"
+     ]
+    },
+    {
+     "digit": "5",
+     "type": "gan",
+     "component": "庚",
+     "auspicious": [
+      "得位",
+      "天财",
+      "天禄",
+      "天合"
+     ],
+     "inauspicious": [
+      "飞刃",
+      "天刑"
+     ]
+    }
+   ]
+  },
+  "totalRangeJiGe": [],
+  "totalRangeXiongGe": [],
+  "meetingShenSha": {
+   "number": 1452,
+   "name": "Meeting",
+   "ganZhi": "丙午",
+   "items": [
+    {
+     "digit": "1",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "天禄",
+      "得位",
+      "河图归元七",
+      "福星贵",
+      "长生"
+     ],
+     "inauspicious": [
+      "泄"
+     ]
+    },
+    {
+     "digit": "1",
+     "type": "zhi",
+     "component": "午",
+     "auspicious": [
+      "天月德",
+      "地财",
+      "河图归元"
+     ],
+     "inauspicious": [
+      "月空",
+      "劫",
+      "地五鬼"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "贵禄会元",
+      "贵禄",
+      "财贵",
+      "天合",
+      "生数"
+     ],
+     "inauspicious": [
+      "耗死"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "zhi",
+     "component": "午",
+     "auspicious": [
+      "天钺",
+      "马",
+      "地合"
+     ],
+     "inauspicious": [
+      "孤辰"
+     ]
+    },
+    {
+     "digit": "4",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "贵禄会元",
+      "得位",
+      "旺局",
+      "文星贵",
+      "建贵"
+     ],
+     "inauspicious": [
+      "羊刃"
+     ]
+    },
+    {
+     "digit": "5",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "印",
+      "喜神"
+     ],
+     "inauspicious": [
+      "沐浴",
+      "阴刃"
+     ]
+    }
+   ]
+  },
+  "meetingJiGe": [],
+  "meetingXiongGe": [],
+  "initialLimitShenSha": {
+   "number": 1452,
+   "name": "InitialLimit",
+   "ganZhi": "丙午",
+   "items": [
+    {
+     "digit": "1",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "天禄",
+      "得位",
+      "河图归元七",
+      "福星贵",
+      "长生"
+     ],
+     "inauspicious": [
+      "泄"
+     ]
+    },
+    {
+     "digit": "1",
+     "type": "zhi",
+     "component": "午",
+     "auspicious": [
+      "天月德",
+      "地财",
+      "河图归元"
+     ],
+     "inauspicious": [
+      "月空",
+      "劫",
+      "地五鬼"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "贵禄会元",
+      "贵禄",
+      "财贵",
+      "天合",
+      "生数"
+     ],
+     "inauspicious": [
+      "耗死"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "zhi",
+     "component": "午",
+     "auspicious": [
+      "天钺",
+      "马",
+      "地合"
+     ],
+     "inauspicious": [
+      "孤辰"
+     ]
+    },
+    {
+     "digit": "4",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "贵禄会元",
+      "得位",
+      "旺局",
+      "文星贵",
+      "建贵"
+     ],
+     "inauspicious": [
+      "羊刃"
+     ]
+    },
+    {
+     "digit": "5",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "印",
+      "喜神"
+     ],
+     "inauspicious": [
+      "沐浴",
+      "阴刃"
+     ]
+    }
+   ]
+  },
+  "initialLimitJiGe": [],
+  "initialLimitXiongGe": [],
+  "middleLimitShenSha": {
+   "number": 1641,
+   "name": "MiddleLimit",
+   "ganZhi": "辛巳",
+   "items": [
+    {
+     "digit": "1",
+     "type": "gan",
+     "component": "辛",
+     "auspicious": [
+      "河图归元七",
+      "太极贵",
+      "节度贵",
+      "贵印",
+      "天合"
+     ],
+     "inauspicious": [
+      "墓绝"
+     ]
+    },
+    {
+     "digit": "1",
+     "type": "zhi",
+     "component": "巳",
+     "auspicious": [
+      "月德",
+      "红鸾",
+      "马"
+     ],
+     "inauspicious": [
+      "死符",
+      "耗杀",
+      "地五鬼",
+      "鬼门",
+      "冲"
+     ]
+    },
+    {
+     "digit": "4",
+     "type": "gan",
+     "component": "辛",
+     "auspicious": [
+      "洛书归元",
+      "演禄",
+      "遁禄",
+      "天贵",
+      "生数"
+     ],
+     "inauspicious": [
+      "血刃",
+      "天伐",
+      "沐浴"
+     ]
+    },
+    {
+     "digit": "6",
+     "type": "gan",
+     "component": "辛",
+     "auspicious": [
+      "得位",
+      "暗禄",
+      "天禄",
+      "天合",
+      "天喜",
+      "天才",
+      "贵禄会元",
+      "福星贵",
+      "长生"
+     ],
+     "inauspicious": [
+      "飞刃",
+      "天空"
+     ]
+    }
+   ]
+  },
+  "middleLimitJiGe": [],
+  "middleLimitXiongGe": [],
+  "finalLimitShenSha": {
+   "number": 1677,
+   "name": "FinalLimit",
+   "ganZhi": "壬辰",
+   "items": [
+    {
+     "digit": "1",
+     "type": "gan",
+     "component": "壬",
+     "auspicious": [
+      "暗禄",
+      "洛书归元",
+      "金舆",
+      "文昌",
+      "生数"
+     ],
+     "inauspicious": [
+      "困失",
+      "天伐",
+      "衰病",
+      "天空"
+     ]
+    },
+    {
+     "digit": "1",
+     "type": "zhi",
+     "component": "辰",
+     "auspicious": [
+      "天月德",
+      "暗马",
+      "红鸾"
+     ],
+     "inauspicious": [
+      "天符",
+      "耗杀",
+      "鬼门",
+      "冲"
+     ]
+    },
+    {
+     "digit": "6",
+     "type": "gan",
+     "component": "壬",
+     "auspicious": [
+      "飞禄",
+      "天贵",
+      "福星贵",
+      "河图归元"
+     ],
+     "inauspicious": [
+      "泄气",
+      "墓绝"
+     ]
+    }
+   ]
+  },
+  "finalLimitJiGe": [],
+  "finalLimitXiongGe": [],
+  "grandCycleShenSha": {
+   "number": 1529,
+   "name": "GrandCycle",
+   "ganZhi": "丙午",
+   "items": [
+    {
+     "digit": "1",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "天禄",
+      "得位",
+      "河图归元七",
+      "福星贵",
+      "长生"
+     ],
+     "inauspicious": [
+      "泄"
+     ]
+    },
+    {
+     "digit": "1",
+     "type": "zhi",
+     "component": "午",
+     "auspicious": [
+      "天月德",
+      "地财",
+      "河图归元"
+     ],
+     "inauspicious": [
+      "月空",
+      "劫",
+      "地五鬼"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "贵禄会元",
+      "贵禄",
+      "财贵",
+      "天合",
+      "生数"
+     ],
+     "inauspicious": [
+      "耗死"
+     ]
+    },
+    {
+     "digit": "2",
+     "type": "zhi",
+     "component": "午",
+     "auspicious": [
+      "天钺",
+      "马",
+      "地合"
+     ],
+     "inauspicious": [
+      "孤辰"
+     ]
+    },
+    {
+     "digit": "5",
+     "type": "gan",
+     "component": "丙",
+     "auspicious": [
+      "印",
+      "喜神"
+     ],
+     "inauspicious": [
+      "沐浴",
+      "阴刃"
+     ]
+    },
+    {
+     "digit": "9",
+     "type": "zhi",
+     "component": "午",
+     "auspicious": [
+      "天月德",
+      "地财",
+      "河图归元"
+     ],
+     "inauspicious": [
+      "月空",
+      "劫",
+      "地五鬼"
+     ]
+    }
+   ]
+  },
+  "grandCycleJiGe": [],
+  "grandCycleXiongGe": [],
+  "grandCycleWarnings": [],
+  "annualShenSha": null,
+  "annualJiGe": [],
+  "annualXiongGe": [],
+  "annualWarnings": [],
+  "monthlyShenSha": null,
+  "monthlyJiGe": [],
+  "monthlyXiongGe": [],
+  "lunarDate": "二〇二六年冬月廿五",
+  "solarDate": "2027-01-02",
+  "lunarToNum": "2026-11-25",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "xunkong": "午未"
+   }
+  }
+ }
+}

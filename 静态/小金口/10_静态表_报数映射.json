@@ -1,0 +1,68 @@
+{
+ "说明": "小金口 num→报数静态表（已验证与日期无关，num=5 在 2027-01-02 与 2026-06-15 结果一致）",
+ "表": {
+  "1": {
+   "number": "1",
+   "zhi": "子",
+   "yinYang": "阳",
+   "color": "blue",
+   "wuxing": "水"
+  },
+  "2": {
+   "number": "2",
+   "zhi": "丑",
+   "yinYang": "阴",
+   "color": "brown",
+   "wuxing": "土"
+  },
+  "3": {
+   "number": "3",
+   "zhi": "寅",
+   "yinYang": "阳",
+   "color": "green",
+   "wuxing": "木"
+  },
+  "4": {
+   "number": "4",
+   "zhi": "卯",
+   "yinYang": "阴",
+   "color": "green",
+   "wuxing": "木"
+  },
+  "5": {
+   "number": "5",
+   "zhi": "辰",
+   "yinYang": "阳",
+   "color": "brown",
+   "wuxing": "土"
+  },
+  "6": {
+   "number": "6",
+   "zhi": "巳",
+   "yinYang": "阴",
+   "color": "red",
+   "wuxing": "火"
+  },
+  "7": {
+   "number": "7",
+   "zhi": "午",
+   "yinYang": "阳",
+   "color": "red",
+   "wuxing": "火"
+  },
+  "8": {
+   "number": "8",
+   "zhi": "未",
+   "yinYang": "阴",
+   "color": "brown",
+   "wuxing": "土"
+  },
+  "9": {
+   "number": "9",
+   "zhi": "申",
+   "yinYang": "阳",
+   "color": "yellow",
+   "wuxing": "金"
+  }
+ }
+}

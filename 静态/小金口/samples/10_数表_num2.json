@@ -1,0 +1,57 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": [
+  {
+   "baZiInfo": {
+    "bazi": "丙午 庚子 辛巳 壬辰",
+    "lunarDate": "二〇二六年冬月廿五",
+    "solarDate": "2027-01-02",
+    "lunarToNum": "2026-11-25",
+    "dayXun": "甲戌",
+    "jieQi": "冬至",
+    "year": {
+     "gan": "丙",
+     "ganColor": "red",
+     "zhi": "午",
+     "zhiColor": "red",
+     "naYin": "天河水",
+     "xunkong": "寅卯"
+    },
+    "month": {
+     "gan": "庚",
+     "ganColor": "yellow",
+     "zhi": "子",
+     "zhiColor": "blue",
+     "naYin": "壁上土",
+     "xunkong": "辰巳"
+    },
+    "day": {
+     "gan": "辛",
+     "ganColor": "yellow",
+     "zhi": "巳",
+     "zhiColor": "red",
+     "naYin": "白蜡金",
+     "xunkong": "申酉"
+    },
+    "time": {
+     "gan": "壬",
+     "ganColor": "blue",
+     "zhi": "辰",
+     "zhiColor": "brown",
+     "naYin": "长流水",
+     "xunkong": "午未"
+    }
+   },
+   "xiaojinkouInfo": {
+    "one": {
+     "number": "2",
+     "zhi": "丑",
+     "yinYang": "阴",
+     "color": "brown",
+     "wuxing": "土"
+    }
+   }
+  }
+ ]
+}

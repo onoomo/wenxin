@@ -1,0 +1,99 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZiInfo": {
+   "nianGanZhi": {
+    "gan": {
+     "gan": "丙",
+     "yinYang": "阳",
+     "color": "red",
+     "wuxing": "火"
+    },
+    "zhi": {
+     "zhi": "午",
+     "yinYang": "阳",
+     "color": "red",
+     "wuxing": "火"
+    }
+   },
+   "yueGanZhi": {
+    "gan": {
+     "gan": "甲",
+     "yinYang": "阳",
+     "color": "green",
+     "wuxing": "木"
+    },
+    "zhi": {
+     "zhi": "午",
+     "yinYang": "阳",
+     "color": "red",
+     "wuxing": "火"
+    }
+   },
+   "riGanZhi": {
+    "gan": {
+     "gan": "庚",
+     "yinYang": "阳",
+     "color": "yellow",
+     "wuxing": "金"
+    },
+    "zhi": {
+     "zhi": "申",
+     "yinYang": "阳",
+     "color": "yellow",
+     "wuxing": "金"
+    }
+   },
+   "shiGanZhi": {
+    "gan": {
+     "gan": "壬",
+     "yinYang": "阳",
+     "color": "blue",
+     "wuxing": "水"
+    },
+    "zhi": {
+     "zhi": "午",
+     "yinYang": "阳",
+     "color": "red",
+     "wuxing": "火"
+    }
+   }
+  },
+  "lunar": {
+   "num": "2026-5-1",
+   "detail": {
+    "year": 2026,
+    "month": 5,
+    "day": 1,
+    "time": "午"
+   },
+   "riKongWang": "甲寅旬 子丑空"
+  },
+  "solar": {
+   "num": "2026-6-15",
+   "detail": {
+    "year": 2026,
+    "month": 6,
+    "day": 15
+   }
+  },
+  "time": "12:00:00",
+  "sex": "乾",
+  "palacesRes": {
+   "子": "官禄宫",
+   "丑": "田宅宫",
+   "寅": "福德宫",
+   "卯": "父母宫",
+   "辰": "命宫",
+   "巳": "兄弟宫",
+   "午": "夫妻宫",
+   "未": "子女宫",
+   "申": "财帛宫",
+   "酉": "疾厄宫",
+   "戌": "迁移宫",
+   "亥": "交友宫"
+  },
+  "mingGong": "辰"
+ }
+}

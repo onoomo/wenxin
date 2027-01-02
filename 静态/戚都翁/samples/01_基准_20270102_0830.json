@@ -1,0 +1,71 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baZiInfo": {
+   "bazi": "丙午 庚子 辛巳 壬辰",
+   "lunarDate": "二〇二六年冬月廿五",
+   "solarDate": "2027-01-02",
+   "lunarToNum": "2026-11-25",
+   "xunkong": "申酉",
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  },
+  "yongInfo": {
+   "currentYongText": "土",
+   "wuXing": "土",
+   "wuxingColor": "brown",
+   "state": "囚"
+  },
+  "tiInfo": {
+   "currentTiText": "辰",
+   "wuXing": "土",
+   "wuxingColor": "brown",
+   "state": "囚"
+  },
+  "tiXiangYi": {
+   "xingti": "头圆、面阔、鼻大、口方、面色黄，眉毛淡而不秀，背厚腰粗，声音重浊，常缄默，静多动少",
+   "xinqing": "稳重、忠诚、孝顺、守信、心胸宽广、有度量、敬信神佛、自信、喜安静、坚忍、有耐心、随和",
+   "buwei": "肚腹、脾胃、肠、鼻面、皮肤、唇、胁、后背",
+   "zhiye": "建筑、地产、土地买卖、农畜产品、饲料、水泥厂、石雕、石器、瓷器、防水物料、丧葬、经济人、企业顾问、管理、秘书、设计、基础设施"
+  },
+  "yongXiangYi": {
+   "xingti": "头圆、面阔、鼻大、口方、面色黄，眉毛淡而不秀，背厚腰粗，声音重浊，常缄默，静多动少",
+   "xinqing": "稳重、忠诚、孝顺、守信、心胸宽广、有度量、敬信神佛、自信、喜安静、坚忍、有耐心、随和",
+   "buwei": "肚腹、脾胃、肠、鼻面、皮肤、唇、胁、后背",
+   "zhiye": "建筑、地产、土地买卖、农畜产品、饲料、水泥厂、石雕、石器、瓷器、防水物料、丧葬、经济人、企业顾问、管理、秘书、设计、基础设施"
+  },
+  "relationship": "体用比和",
+  "finalJiXiong": "次吉"
+ }
+}

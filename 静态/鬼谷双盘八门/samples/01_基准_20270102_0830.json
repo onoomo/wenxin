@@ -1,0 +1,134 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "bazi": "丙午庚子辛巳壬辰",
+  "yinyang": "阴遁",
+  "gender": "男",
+  "zhishi": "后天坤宫",
+  "kongwang": "午未空",
+  "yima": "寅",
+  "xunshou": "甲申",
+  "grid": [
+   [
+    {
+     "palace": "四",
+     "shen": "九天",
+     "houDoor": "生门",
+     "xianDoor": "景门",
+     "changsheng": "墓绝"
+    },
+    {
+     "palace": "九",
+     "shen": "九地",
+     "houDoor": "休门",
+     "xianDoor": "杜门",
+     "changsheng": " 胎 "
+    },
+    {
+     "palace": "二",
+     "shen": "太阴",
+     "houDoor": "开门",
+     "xianDoor": "开门",
+     "changsheng": "养长"
+    }
+   ],
+   [
+    {
+     "palace": "三",
+     "shen": "值符",
+     "houDoor": "伤门",
+     "xianDoor": "死门",
+     "changsheng": " 死 "
+    },
+    {
+     "palace": "五",
+     "shen": "",
+     "houDoor": "",
+     "xianDoor": "",
+     "changsheng": ""
+    },
+    {
+     "palace": "七",
+     "shen": "六合",
+     "houDoor": "惊门",
+     "xianDoor": "休门",
+     "changsheng": " 沐 "
+    }
+   ],
+   [
+    {
+     "palace": "八",
+     "shen": "腾蛇",
+     "houDoor": "杜门",
+     "xianDoor": "惊门",
+     "changsheng": "衰病"
+    },
+    {
+     "palace": "一",
+     "shen": "玄武",
+     "houDoor": "景门",
+     "xianDoor": "伤门",
+     "changsheng": " 帝 "
+    },
+    {
+     "palace": "六",
+     "shen": "白虎",
+     "houDoor": "死门",
+     "xianDoor": "生门",
+     "changsheng": "冠临"
+    }
+   ]
+  ],
+  "calculations": {
+   "zhishiSum": 23,
+   "zhishiMod9": 5,
+   "total": 50,
+   "mod9": 5,
+   "mod8": 2,
+   "shenSum": 27,
+   "shenMod8": 3
+  },
+  "directions": {
+   "doorDirection": "逆时针",
+   "shenDirection": "逆排"
+  },
+  "lunarDate": "二〇二六年冬月廿五",
+  "solarDate": "2027-01-02",
+  "lunarToNum": "2026-11-25",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  }
+ }
+}

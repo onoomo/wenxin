@@ -1,0 +1,140 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "sixiangResults": [
+   {
+    "position": "第一象①",
+    "symbol": "⚋",
+    "tianshen": "腾蛇"
+   },
+   {
+    "position": "第一象②",
+    "symbol": "⚋",
+    "tianshen": "勾陈"
+   },
+   {
+    "position": "第二象①",
+    "symbol": "⚊",
+    "tianshen": "朱雀"
+   },
+   {
+    "position": "第二象②",
+    "symbol": "⚊",
+    "tianshen": "六合"
+   },
+   {
+    "position": "第三象①",
+    "symbol": "⚊",
+    "tianshen": "青龙"
+   },
+   {
+    "position": "第三象②",
+    "symbol": "⚊",
+    "tianshen": "玄武"
+   },
+   {
+    "position": "第四象①",
+    "symbol": "⚊",
+    "tianshen": "天空"
+   },
+   {
+    "position": "第四象②",
+    "symbol": "⚋",
+    "tianshen": "白虎"
+   }
+  ],
+  "tiandiHexiang": {
+   "topSymbol": "⚋",
+   "bottomSymbol": "⚋"
+  },
+  "zengyiGua": "坎、兑",
+  "shanggua": "兑",
+  "xiagua": "乾",
+  "tiGua": "离",
+  "yongGua": "坤",
+  "tiProcess": [
+   "兑(庚)★",
+   "坤(辛)★",
+   "离(壬)★"
+  ],
+  "yongProcess": [
+   "乾(申)★",
+   "兑(酉)★",
+   "坤(戌)★",
+   "离(亥)★",
+   "巽(子)★",
+   "震(丑)★",
+   "艮(寅)★",
+   "坎(卯)★",
+   "乾(辰)★",
+   "兑(巳)★",
+   "坤(午)★"
+  ],
+  "tiLiushen": "朱雀",
+  "yongLiushen": "朱雀",
+  "tiLiushenFull": [
+   "兑(六合)★",
+   "坤(朱雀)★",
+   "离(勾陈)",
+   "巽(腾蛇)",
+   "震(白虎)",
+   "艮(天空)",
+   "坎(玄武)",
+   "乾(青龙)"
+  ],
+  "yongLiushenFull": [
+   "乾(玄武)★",
+   "兑(青龙)★",
+   "坤(六合)★",
+   "离(朱雀)★",
+   "巽(勾陈)",
+   "震(腾蛇)",
+   "艮(白虎)",
+   "坎(天空)"
+  ],
+  "parseResult": {
+   "nian": 7,
+   "yue": 5,
+   "ri": 1,
+   "shi": 7
+  },
+  "lunarDate": "二〇二六年五月初一",
+  "solarDate": "2026-06-15",
+  "lunarToNum": "2026-5-1",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "甲",
+    "ganColor": "green",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "沙中金",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "申",
+    "zhiColor": "yellow",
+    "naYin": "石榴木",
+    "xunkong": "子丑"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "杨柳木",
+    "xunkong": "申酉"
+   }
+  }
+ }
+}

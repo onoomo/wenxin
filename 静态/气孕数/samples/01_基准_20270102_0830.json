@@ -1,0 +1,683 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "bazi": "丙午庚子辛巳壬辰",
+  "gender": "男",
+  "extraGanzhi": null,
+  "nayin": {
+   "year": "天河水",
+   "month": "壁上土",
+   "day": "白蜡金",
+   "hour": "长流水",
+   "extra": null
+  },
+  "yuan": 3789,
+  "ying": 7165,
+  "palaceValues": [
+   2,
+   7,
+   1,
+   4,
+   8,
+   1,
+   8,
+   5
+  ],
+  "baseFourPositions": [
+   9,
+   6,
+   0,
+   3
+  ],
+  "minggong": {
+   "name": "翡",
+   "index": 3,
+   "value": 4
+  },
+  "dayun": [
+   {
+    "palace": "翡",
+    "value": 4,
+    "wuxing": "金",
+    "start": 1,
+    "end": 4
+   },
+   {
+    "palace": "乳",
+    "value": 8,
+    "wuxing": "木",
+    "start": 5,
+    "end": 14
+   },
+   {
+    "palace": "养",
+    "value": 1,
+    "wuxing": "水",
+    "start": 15,
+    "end": 24
+   },
+   {
+    "palace": "鬼",
+    "value": 8,
+    "wuxing": "木",
+    "start": 25,
+    "end": 34
+   },
+   {
+    "palace": "基",
+    "value": 5,
+    "wuxing": "土",
+    "start": 35,
+    "end": 44
+   },
+   {
+    "palace": "伦",
+    "value": 2,
+    "wuxing": "火",
+    "start": 45,
+    "end": 54
+   },
+   {
+    "palace": "己",
+    "value": 7,
+    "wuxing": "火",
+    "start": 55,
+    "end": 64
+   },
+   {
+    "palace": "雁",
+    "value": 1,
+    "wuxing": "水",
+    "start": 65,
+    "end": 74
+   },
+   {
+    "palace": "翡",
+    "value": 4,
+    "wuxing": "金",
+    "start": 75,
+    "end": 84
+   },
+   {
+    "palace": "乳",
+    "value": 8,
+    "wuxing": "木",
+    "start": 85,
+    "end": 94
+   },
+   {
+    "palace": "养",
+    "value": 1,
+    "wuxing": "水",
+    "start": 95,
+    "end": 104
+   },
+   {
+    "palace": "鬼",
+    "value": 8,
+    "wuxing": "木",
+    "start": 105,
+    "end": 114
+   },
+   {
+    "palace": "基",
+    "value": 5,
+    "wuxing": "土",
+    "start": 115,
+    "end": 124
+   }
+  ],
+  "xiaoyun": [
+   {
+    "age": 1,
+    "palace": "翡",
+    "value": 4,
+    "wuxing": "金"
+   },
+   {
+    "age": 2,
+    "palace": "乳",
+    "value": 8,
+    "wuxing": "木"
+   },
+   {
+    "age": 3,
+    "palace": "养",
+    "value": 1,
+    "wuxing": "水"
+   },
+   {
+    "age": 4,
+    "palace": "鬼",
+    "value": 8,
+    "wuxing": "木"
+   },
+   {
+    "age": 5,
+    "palace": "基",
+    "value": 5,
+    "wuxing": "土"
+   },
+   {
+    "age": 6,
+    "palace": "伦",
+    "value": 2,
+    "wuxing": "火"
+   },
+   {
+    "age": 7,
+    "palace": "己",
+    "value": 7,
+    "wuxing": "火"
+   },
+   {
+    "age": 8,
+    "palace": "雁",
+    "value": 1,
+    "wuxing": "水"
+   },
+   {
+    "age": 9,
+    "palace": "翡",
+    "value": 4,
+    "wuxing": "金"
+   },
+   {
+    "age": 10,
+    "palace": "乳",
+    "value": 8,
+    "wuxing": "木"
+   }
+  ],
+  "yearsData": [
+   {
+    "age": 1,
+    "liunian": "丙午",
+    "liunianGua": "无",
+    "dayun": "翡",
+    "xiaoyun": "翡",
+    "baguaTimian": {
+     "text": "离",
+     "guaSymbol": "☲",
+     "type": "本卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 8,
+    "total": 18,
+    "allWuXing": "金水土木",
+    "wuXing": "木",
+    "allZhangSheng": "败胎胎死",
+    "zhangsheng": "死",
+    "yuanShiZhi": [
+     9,
+     6,
+     0,
+     3
+    ],
+    "divisible": true,
+    "xianHouGua": [
+     {
+      "text": "艮",
+      "guaSymbol": "☶"
+     },
+     {
+      "text": "震",
+      "guaSymbol": "☳"
+     }
+    ],
+    "shangXiaShu": [
+     5,
+     3
+    ],
+    "yingGua": {
+     "mainGuaName": "雷水解",
+     "changeGuaName": "火水未济",
+     "moveYao": 6
+    }
+   },
+   {
+    "age": 2,
+    "liunian": "丁未",
+    "liunianGua": "无",
+    "dayun": "翡",
+    "xiaoyun": "乳",
+    "baguaTimian": {
+     "text": "巽",
+     "guaSymbol": "☴",
+     "type": "变卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 8,
+    "total": 18,
+    "allWuXing": "水金火水",
+    "wuXing": "木",
+    "allZhangSheng": "养冠衰养",
+    "zhangsheng": "墓",
+    "yuanShiZhi": [
+     1,
+     9,
+     2,
+     6
+    ],
+    "divisible": true,
+    "xianHouGua": [
+     {
+      "text": "巽",
+      "guaSymbol": "☴"
+     },
+     {
+      "text": "艮",
+      "guaSymbol": "☶"
+     }
+    ],
+    "shangXiaShu": [
+     0,
+     8
+    ],
+    "yingGua": {
+     "mainGuaName": "山火贲",
+     "changeGuaName": "地火明夷",
+     "moveYao": 6
+    }
+   },
+   {
+    "age": 3,
+    "liunian": "戊申",
+    "liunianGua": "无",
+    "dayun": "翡",
+    "xiaoyun": "养",
+    "baguaTimian": {
+     "text": "震",
+     "guaSymbol": "☳",
+     "type": "本卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 7,
+    "total": 27,
+    "allWuXing": "火木木金",
+    "wuXing": "火",
+    "allZhangSheng": "病胞胞官",
+    "zhangsheng": "病",
+    "yuanShiZhi": [
+     2,
+     8,
+     8,
+     9
+    ],
+    "divisible": true,
+    "xianHouGua": [
+     {
+      "text": "坤",
+      "guaSymbol": "☷"
+     },
+     {
+      "text": "震",
+      "guaSymbol": "☳"
+     }
+    ],
+    "shangXiaShu": [
+     0,
+     7
+    ],
+    "yingGua": {
+     "mainGuaName": "火地晋",
+     "changeGuaName": "火山旅",
+     "moveYao": 3
+    }
+   },
+   {
+    "age": 4,
+    "liunian": "己酉",
+    "liunianGua": "无",
+    "dayun": "翡",
+    "xiaoyun": "鬼",
+    "baguaTimian": {
+     "text": "离",
+     "guaSymbol": "☲",
+     "type": "本卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 8,
+    "total": 18,
+    "allWuXing": "木木金木",
+    "wuXing": "木",
+    "allZhangSheng": "胎胎旺胎",
+    "zhangsheng": "胎",
+    "yuanShiZhi": [
+     3,
+     8,
+     4,
+     3
+    ],
+    "divisible": false,
+    "xianHouGua": [
+     {
+      "text": "艮",
+      "guaSymbol": "☶"
+     },
+     {
+      "text": "震",
+      "guaSymbol": "☳"
+     }
+    ],
+    "shangXiaShu": [
+     1,
+     7
+    ],
+    "yingGua": {
+     "mainGuaName": "水雷屯",
+     "changeGuaName": "风雷益",
+     "moveYao": 6
+    }
+   },
+   {
+    "age": 5,
+    "liunian": "庚戌",
+    "liunianGua": "无",
+    "dayun": "乳",
+    "xiaoyun": "基",
+    "baguaTimian": {
+     "text": "坤",
+     "guaSymbol": "☷",
+     "type": "本卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 8,
+    "total": 18,
+    "allWuXing": "金木土水",
+    "wuXing": "木",
+    "allZhangSheng": "衰养冠冠",
+    "zhangsheng": "养",
+    "yuanShiZhi": [
+     4,
+     8,
+     0,
+     6
+    ],
+    "divisible": false,
+    "xianHouGua": [
+     {
+      "text": "坤",
+      "guaSymbol": "☷"
+     },
+     {
+      "text": "坤",
+      "guaSymbol": "☷"
+     }
+    ],
+    "shangXiaShu": [
+     2,
+     6
+    ],
+    "yingGua": {
+     "mainGuaName": "泽地萃",
+     "changeGuaName": "天地否",
+     "moveYao": 6
+    }
+   },
+   {
+    "age": 6,
+    "liunian": "辛亥",
+    "liunianGua": "无",
+    "dayun": "乳",
+    "xiaoyun": "伦",
+    "baguaTimian": {
+     "text": "离",
+     "guaSymbol": "☲",
+     "type": "变卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 7,
+    "total": 27,
+    "allWuXing": "土火水金",
+    "wuXing": "火",
+    "allZhangSheng": "官胞官病",
+    "zhangsheng": "胞",
+    "yuanShiZhi": [
+     5,
+     7,
+     6,
+     9
+    ],
+    "divisible": false,
+    "xianHouGua": [
+     {
+      "text": "巽",
+      "guaSymbol": "☴"
+     },
+     {
+      "text": "离",
+      "guaSymbol": "☲"
+     }
+    ],
+    "shangXiaShu": [
+     2,
+     5
+    ],
+    "yingGua": {
+     "mainGuaName": "水风井",
+     "changeGuaName": "坎为水",
+     "moveYao": 3
+    }
+   },
+   {
+    "age": 7,
+    "liunian": "壬子",
+    "liunianGua": "无",
+    "dayun": "乳",
+    "xiaoyun": "己",
+    "baguaTimian": {
+     "text": "兑",
+     "guaSymbol": "☱",
+     "type": "变卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 8,
+    "total": 18,
+    "allWuXing": "水火火木",
+    "wuXing": "木",
+    "allZhangSheng": "旺胎胎败",
+    "zhangsheng": "败",
+    "yuanShiZhi": [
+     6,
+     7,
+     2,
+     3
+    ],
+    "divisible": false,
+    "xianHouGua": [
+     {
+      "text": "坎",
+      "guaSymbol": "☵"
+     },
+     {
+      "text": "离",
+      "guaSymbol": "☲"
+     }
+    ],
+    "shangXiaShu": [
+     3,
+     5
+    ],
+    "yingGua": {
+     "mainGuaName": "乾为天",
+     "changeGuaName": "泽天夬",
+     "moveYao": 6
+    }
+   },
+   {
+    "age": 8,
+    "liunian": "癸丑",
+    "liunianGua": "无",
+    "dayun": "乳",
+    "xiaoyun": "雁",
+    "baguaTimian": {
+     "text": "艮",
+     "guaSymbol": "☶",
+     "type": "本卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 7,
+    "total": 27,
+    "allWuXing": "火水木水",
+    "wuXing": "火",
+    "allZhangSheng": "养衰冠衰",
+    "zhangsheng": "养",
+    "yuanShiZhi": [
+     7,
+     6,
+     8,
+     6
+    ],
+    "divisible": false,
+    "xianHouGua": [
+     {
+      "text": "艮",
+      "guaSymbol": "☶"
+     },
+     {
+      "text": "坤",
+      "guaSymbol": "☷"
+     }
+    ],
+    "shangXiaShu": [
+     3,
+     4
+    ],
+    "yingGua": {
+     "mainGuaName": "风水涣",
+     "changeGuaName": "巽为风",
+     "moveYao": 3
+    }
+   },
+   {
+    "age": 9,
+    "liunian": "甲寅",
+    "liunianGua": "无",
+    "dayun": "乳",
+    "xiaoyun": "翡",
+    "baguaTimian": {
+     "text": "震",
+     "guaSymbol": "☳",
+     "type": "本卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 7,
+    "total": 27,
+    "allWuXing": "木水金金",
+    "wuXing": "火",
+    "allZhangSheng": "官病胞胞",
+    "zhangsheng": "生",
+    "yuanShiZhi": [
+     8,
+     6,
+     4,
+     9
+    ],
+    "divisible": true,
+    "xianHouGua": [
+     {
+      "text": "坤",
+      "guaSymbol": "☷"
+     },
+     {
+      "text": "震",
+      "guaSymbol": "☳"
+     }
+    ],
+    "shangXiaShu": [
+     4,
+     3
+    ],
+    "yingGua": {
+     "mainGuaName": "天泽履",
+     "changeGuaName": "乾为天",
+     "moveYao": 3
+    }
+   },
+   {
+    "age": 10,
+    "liunian": "乙卯",
+    "liunianGua": "兑",
+    "dayun": "乳",
+    "xiaoyun": "乳",
+    "baguaTimian": {
+     "text": "离",
+     "guaSymbol": "☲",
+     "type": "本卦"
+    },
+    "junChenMinKe": "尾",
+    "num": 8,
+    "total": 18,
+    "allWuXing": "金水土木",
+    "wuXing": "木",
+    "allZhangSheng": "胎死死旺",
+    "zhangsheng": "旺",
+    "yuanShiZhi": [
+     9,
+     6,
+     0,
+     3
+    ],
+    "divisible": false,
+    "xianHouGua": [
+     {
+      "text": "艮",
+      "guaSymbol": "☶"
+     },
+     {
+      "text": "震",
+      "guaSymbol": "☳"
+     }
+    ],
+    "shangXiaShu": [
+     5,
+     3
+    ],
+    "yingGua": {
+     "mainGuaName": "雷水解",
+     "changeGuaName": "火水未济",
+     "moveYao": 6
+    }
+   }
+  ],
+  "lunarDate": "二〇二六年冬月廿五",
+  "solarDate": "2027-01-02",
+  "lunarToNum": "2026-11-25",
+  "baZiInfo": {
+   "year": {
+    "gan": "丙",
+    "ganColor": "red",
+    "zhi": "午",
+    "zhiColor": "red",
+    "naYin": "天河水",
+    "xunkong": "寅卯"
+   },
+   "month": {
+    "gan": "庚",
+    "ganColor": "yellow",
+    "zhi": "子",
+    "zhiColor": "blue",
+    "naYin": "壁上土",
+    "xunkong": "辰巳"
+   },
+   "day": {
+    "gan": "辛",
+    "ganColor": "yellow",
+    "zhi": "巳",
+    "zhiColor": "red",
+    "naYin": "白蜡金",
+    "xunkong": "申酉"
+   },
+   "time": {
+    "gan": "壬",
+    "ganColor": "blue",
+    "zhi": "辰",
+    "zhiColor": "brown",
+    "naYin": "长流水",
+    "xunkong": "午未"
+   }
+  }
+ }
+}

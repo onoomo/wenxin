@@ -1,0 +1,113 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": [
+  {
+   "baZiInfo": {
+    "bazi": "丙午 甲午 庚申 壬午",
+    "year": {
+     "gan": "丙",
+     "ganColor": "red",
+     "zhi": "午",
+     "zhiColor": "red",
+     "naYin": "天河水",
+     "xunkong": "寅卯"
+    },
+    "month": {
+     "gan": "甲",
+     "ganColor": "green",
+     "zhi": "午",
+     "zhiColor": "red",
+     "naYin": "沙中金",
+     "xunkong": "辰巳"
+    },
+    "day": {
+     "gan": "庚",
+     "ganColor": "yellow",
+     "zhi": "申",
+     "zhiColor": "yellow",
+     "naYin": "石榴木",
+     "xunkong": "子丑"
+    },
+    "time": {
+     "gan": "壬",
+     "ganColor": "blue",
+     "zhi": "午",
+     "zhiColor": "red",
+     "naYin": "杨柳木",
+     "xunkong": "申酉"
+    },
+    "week": "一",
+    "lunarDate": "二〇二六年五月初一",
+    "solarDate": "2026-06-15",
+    "lunarToNum": "2026-5-1",
+    "dayXun": "甲寅"
+   },
+   "zhiqinInfo": {
+    "dayZhi": "申",
+    "week": 1,
+    "hourZhi": "午",
+    "dayGan": "庚",
+    "riQin": "毕",
+    "riGanXingXiu": [
+     "申",
+     "参"
+    ],
+    "riZhiXingXiu": [
+     "申",
+     "参"
+    ],
+    "hourXingXiuMap": {
+     "0": [
+      "午",
+      "毕"
+     ],
+     "1": [
+      "未",
+      "觜"
+     ],
+     "2": [
+      "申",
+      "参"
+     ],
+     "3": [
+      "酉",
+      "井"
+     ],
+     "4": [
+      "戌",
+      "鬼"
+     ],
+     "5": [
+      "亥",
+      "柳"
+     ],
+     "6": [
+      "子",
+      "星"
+     ],
+     "7": [
+      "丑",
+      "张"
+     ],
+     "8": [
+      "寅",
+      "翌"
+     ],
+     "9": [
+      "卯",
+      "轸"
+     ],
+     "10": [
+      "辰",
+      "角"
+     ],
+     "11": [
+      "巳",
+      "亢"
+     ]
+    }
+   }
+  }
+ ]
+}

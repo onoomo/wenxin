@@ -1,0 +1,221 @@
+{
+ "errno": 0,
+ "errmsg": "",
+ "data": {
+  "baseInfo": {
+   "yearGanzhi": "丙午",
+   "secretSys": [
+    [
+     "巽*",
+     "坤",
+     "震"
+    ],
+    [
+     "艮",
+     360,
+     "巽"
+    ],
+    [
+     "艮*",
+     "离",
+     "坎"
+    ]
+   ]
+  },
+  "baZiInfo": {
+   "bazi": {
+    "bazi": "丙午 甲午 庚申 壬午",
+    "year": {
+     "gan": "丙",
+     "ganColor": "red",
+     "zhi": "午",
+     "zhiColor": "red",
+     "naYin": "天河水",
+     "xunkong": "寅卯"
+    },
+    "month": {
+     "gan": "甲",
+     "ganColor": "green",
+     "zhi": "午",
+     "zhiColor": "red",
+     "naYin": "沙中金",
+     "xunkong": "辰巳"
+    },
+    "day": {
+     "gan": "庚",
+     "ganColor": "yellow",
+     "zhi": "申",
+     "zhiColor": "yellow",
+     "naYin": "石榴木",
+     "xunkong": "子丑"
+    },
+    "time": {
+     "gan": "壬",
+     "ganColor": "blue",
+     "zhi": "午",
+     "zhiColor": "red",
+     "naYin": "杨柳木",
+     "xunkong": "申酉"
+    }
+   },
+   "lunarDate": "二〇二六年五月初一",
+   "solarDate": "2026-06-15",
+   "lunarToNum": "2026-5-1",
+   "dayXun": "甲寅"
+  },
+  "yuanYongJiInfo": {
+   "realMapArray": "卦内 用神(巽)与忌神(艮) 相刑\r\n卦外 日支(申)与元神(坎)、用神(巽) 三合\r\n卦外 日支(申)与用神(巽) 六合\r\n卦外 日支(申)与忌神(艮) 相冲\r\n",
+   "yuan": {
+    "wangShuai": "囚",
+    "zhangSheng": "长生",
+    "shenSha": [
+     [
+      [
+       "还元",
+       "血刃"
+      ],
+      [
+       "天蓬"
+      ],
+      [
+       "血刃",
+       "血光"
+      ],
+      [
+       "魁元",
+       "天刃"
+      ]
+     ],
+     [
+      [
+       "白虎"
+      ],
+      [
+       "白虎"
+      ],
+      [],
+      [
+       "白虎"
+      ]
+     ]
+    ],
+    "data": {
+     "cz": [
+      "子"
+     ],
+     "sh": "申 子 辰",
+     "month": "七、十一、三",
+     "color": "blue",
+     "text": "坎",
+     "num": 3,
+     "model": "水",
+     "postion": "北"
+    }
+   },
+   "yong": {
+    "wangShuai": "休",
+    "zhangSheng": "绝",
+    "shenSha": [
+     [
+      [
+       "正禄",
+       "魁元"
+      ],
+      [
+       "血光"
+      ],
+      [
+       "还元",
+       "天财"
+      ],
+      [
+       "飞禄",
+       "天贵"
+      ]
+     ],
+     [
+      [
+       "天讼",
+       "白衣"
+      ],
+      [
+       "天讼",
+       "白衣"
+      ],
+      [
+       "天劫"
+      ],
+      [
+       "天讼",
+       "白衣"
+      ]
+     ]
+    ],
+    "data": {
+     "cz": [
+      "辰",
+      "巳"
+     ],
+     "sh": "亥 卯 未",
+     "month": "十、二、六",
+     "color": "green",
+     "text": "巽",
+     "num": 6,
+     "model": "木",
+     "postion": "东南"
+    }
+   },
+   "ji": {
+    "wangShuai": "相",
+    "zhangSheng": "长生",
+    "shenSha": [
+     [
+      [
+       "天禄"
+      ],
+      [
+       "正禄",
+       "天贵",
+       "还元",
+       "天赦",
+       "天财"
+      ],
+      [
+       "飞禄",
+       "天贵"
+      ],
+      []
+     ],
+     [
+      [
+       "飞马"
+      ],
+      [
+       "飞马"
+      ],
+      [
+       "天马",
+       "天喜"
+      ],
+      [
+       "飞马"
+      ]
+     ]
+    ],
+    "data": {
+     "cz": [
+      "丑",
+      "寅"
+     ],
+     "sh": "申 子 辰",
+     "month": "七、十一、三",
+     "color": "brown",
+     "text": "艮*",
+     "num": 0,
+     "model": "土",
+     "postion": "东北"
+    }
+   }
+  }
+ }
+}
