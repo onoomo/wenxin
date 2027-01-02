@@ -1,0 +1,82 @@
+[
+ {
+  "date": "2027-01-10",
+  "time": "11:30",
+  "bazi": "丙午辛丑己丑庚午",
+  "xunshou": "甲子",
+  "zhishi": "后天兑宫",
+  "calc": {
+   "zhishiSum": 34,
+   "zhishiMod9": 7,
+   "total": 58,
+   "mod9": 4,
+   "mod8": 2,
+   "shenSum": 24,
+   "shenMod8": 8
+  },
+  "k": 7,
+  "j": 5,
+  "A1": "生",
+  "dr": "顺时针"
+ },
+ {
+  "date": "2027-01-10",
+  "time": "17:30",
+  "bazi": "丙午辛丑己丑癸酉",
+  "xunshou": "甲子",
+  "zhishi": "后天坎宫",
+  "calc": {
+   "zhishiSum": 37,
+   "zhishiMod9": 1,
+   "total": 64,
+   "mod9": 1,
+   "mod8": 8,
+   "shenSum": 27,
+   "shenMod8": 3
+  },
+  "k": 5,
+  "j": 0,
+  "A1": "杜",
+  "dr": "顺时针"
+ },
+ {
+  "date": "2027-01-11",
+  "time": "04:30",
+  "bazi": "丙午辛丑庚寅戊寅",
+  "xunshou": "甲戌",
+  "zhishi": "后天坎宫",
+  "calc": {
+   "zhishiSum": 19,
+   "zhishiMod9": 1,
+   "total": 42,
+   "mod9": 6,
+   "mod8": 2,
+   "shenSum": 23,
+   "shenMod8": 7
+  },
+  "k": 6,
+  "j": 5,
+  "A1": "惊",
+  "dr": "逆时针"
+ },
+ {
+  "date": "2027-01-10",
+  "time": "23:30",
+  "bazi": "丙午辛丑庚寅丙子",
+  "xunshou": "甲戌",
+  "zhishi": "后天坤宫",
+  "calc": {
+   "zhishiSum": 29,
+   "zhishiMod9": 2,
+   "total": 50,
+   "mod9": 5,
+   "mod8": 2,
+   "shenSum": 21,
+   "shenMod8": 5
+  },
+  "k": 7,
+  "j": 3,
+  "A1": "开",
+  "dr": "逆时针"
+ }
+]
